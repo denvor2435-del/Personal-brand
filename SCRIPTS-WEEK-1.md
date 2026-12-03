@@ -17,13 +17,13 @@ Documenting every day till I quit my 9–5
 
 ## Day 1: Intro (D1)
 **On screen:** Day 1
-> Today is day one of posting every day for seven days as a 21-year-old who works in a hospitality kitchen, building an agency that helps sell kitchens. Zero clients.
+> Today is day one of posting every day for seven days as a 21-year-old who works in a hospitality kitchen, building an agency for epoxy flooring companies. Zero clients.
 > I'm starting this because I know I've got way too much potential to waste it on a kitchen line. I'm going to show you every step until I quit. First goal: one paying client.
 > Personally, I'm scared people I know will see this and think I've lost the plot.
 > So if you've got that same fear of what people will think, join me. Do it anyway.
 > See you tomorrow for day two.
 
-**Caption:** Day 1. Working in kitchens → selling them. Road to quitting my 9–5. #quitmyjob
+**Caption:** Day 1. Scrubbing kitchen floors → selling epoxy ones. Road to quitting my 9–5. #quitmyjob
 
 ---
 
@@ -32,12 +32,12 @@ Documenting every day till I quit my 9–5
 > If you're stuck picking a business idea, this is how I picked mine in one week.
 > Last week I sat at my desk with a list of twenty industries. Restaurants, gyms, roofers, dentists.
 > Restaurants looked easy. Everyone knows a restaurant.
-> Then I asked one question: what's one new customer worth to them? A meal is a few quid. A new kitchen is thousands.
-> That's when it clicked. I'm helping kitchen fitters in Surrey and Herts.
+> Then I asked one question: what's one new customer worth to them? A meal is a few quid. A full resin floor is worth far more. [real $ from research calls]
+> That's when it clicked. I'm helping epoxy flooring companies in America. From my bedroom in the UK.
 > Pick the business where one customer is worth a lot, not the one that feels easy.
-> So tomorrow I start ringing kitchen companies to find out what a job's really worth. Follow to see what they say.
+> So tomorrow I start ringing epoxy companies to find out what a job's really worth. Follow to see what they say.
 
-**Caption:** Day 2: why I picked kitchen fitters #businessideas
+**Caption:** Day 2: why I picked epoxy flooring #businessideas
 
 ---
 
@@ -70,7 +70,7 @@ Documenting every day till I quit my 9–5
 ## Day 5: Unscripted (D5)
 **On screen:** Day 5
 No script. Answer these on camera, phone close, in one go:
-1. **Hook:** "I rang [X] kitchen companies today to ask one question."
+1. **Hook:** "I rang [X] epoxy flooring companies today to ask one question."
 2. What happened? (the best or worst call)
 3. What did I learn? Make it specific, not "work harder".
 4. "If you're scared of picking up the phone, ___."
@@ -87,7 +87,7 @@ No script. Answer these on camera, phone close, in one go:
 > Now I know you're thinking: "Just do what you're passionate about."
 > Passion doesn't pay the bills if one customer is worth £20.
 > Ask three things. What's one customer worth? How much do they keep after costs? Can they afford to pay you from one extra job a month?
-> If the answer's no, move on. That's why I picked kitchen fitters over restaurants.
+> If the answer's no, move on. That's why I picked epoxy flooring over restaurants.
 > Pick the idea where the numbers work first.
 
 **Caption:** Day 6: do this maths before you start anything
@@ -97,7 +97,7 @@ No script. Answer these on camera, phone close, in one go:
 ## Day 7: Recap
 **On screen:** Day 7
 > Seven days ago I'd never posted a video.
-> Since then: [X] videos, [X] calls to kitchen companies, [X] followers, [X] people told me no.
+> Since then: [X] videos, [X] calls to epoxy companies, [X] followers, [X] people told me no.
 > Biggest lesson: [one honest thing].
 > Day 1 me was scared people would laugh. [What actually happened.]
 > If you've watched all week and still haven't started, today's your day one.
@@ -107,12 +107,14 @@ No script. Answer these on camera, phone close, in one go:
 
 ---
 
-## Your story hooks (strongest angle: you work in kitchens, now you sell them)
-- I work in a hospitality kitchen. Now I'm building an agency that sells kitchens.
-- I cook in kitchens for a living. Soon I'll be getting other people's kitchens fitted.
-- From washing pans to getting kitchen fitters clients. Day [N].
+## Your story hooks (strongest angle: you scrub kitchen floors, now you sell epoxy ones)
+- I mop kitchen floors for a living. Now I'm building an agency that sells epoxy floors.
+- From scrubbing floors at work to selling floors that never need scrubbing. Day [N].
+- From washing pans to getting epoxy companies clients. Day [N].
 - Everyone in my kitchen thinks I'm mad. Here's why.
 - I finish a 10-hour shift, then I make cold calls.
+- I cold call Americans at 9pm from my bedroom in the UK.
+- A UK kitchen worker trying to sign an American client. Day [N].
 - I'm a kitchen worker who wants a Lamborghini. Laugh now.
 - My head chef has no idea I'm doing this.
 

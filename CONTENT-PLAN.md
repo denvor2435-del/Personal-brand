@@ -8,7 +8,7 @@ The single source of truth for content. Every video comes from something that re
 
 ## 📍 Current position
 - **Stage:** Pre-launch. Starting from zero on both platforms. No videos posted yet.
-- **Agency stage being documented:** Niche locked (kitchen fitters, Surrey + Herts). Next: research calls.
+- **Agency stage being documented:** Niche: US epoxy flooring companies (2026-12-03). Calls happen UK afternoons/evenings. Next: research calls.
 - **Next action:** Pick your ideal viewer persona (one real person, T2) and answer the D1 four questions (below), then film and post **Day 1** in CapCut.
 - **Growth phase:** 1 (Fries): goal is 1,000 views per video consistently
 - **Posting streak:** 0 days · **Volume engine** is live (daily minimums below, logged in `DAILY-SCOREBOARD.md`)
@@ -27,6 +27,16 @@ Neither course promises a guaranteed result. Both say the same thing about getti
 | Creator reviews / genuine comments | **1** | D1, D2 |
 | B-roll clips captured | **3** (0.5x working, laptop screen, time-lapse of a calling block) | P2 |
 | Comments replied to | **all**, within the first hour | *My notes* |
+
+**Stretch target: 6 uploads a day** (my coaching; Mino's 1/day stays the floor):
+2 short videos a day × 3 platforms (Reels, Shorts, TikTok) = 6 uploads. Batch-film on your day off.
+| Slot | Stage | Video | Example |
+|---|---|---|---|
+| A | TOFU / MOFU | **Journey video** (Day N, story or vlog) | Day 5: what an epoxy installer told me on a research call |
+| B | TOFU | **Motivation video** (`MOTIVATION-VIDEOS.md`, ~15 min to make) | "10-hour shift. Then cold calls." |
+Once a week, make slot B a **BOFU-style ask** for your audience: "Comment DAY1 if you're starting with me." (No offer to sell them yet; that comes in Mino's phase 4.)
+
+> **My notes:** The personal account's audience is aspiring entrepreneurs (decided 2026-11-23). Client-facing content lives on the DNV Leads account. Don't judge results before 30 days (Mino H5).
 
 **Rules that protect the streak:**
 1. **Busy day = minimum viable vlog** (D5), about 20 minutes. The streak never breaks for "no time".
@@ -50,9 +60,9 @@ For scale: Mino's member who hit 10K followers had posted 66 times in ~60 days (
 ---
 
 ## 🎯 Positioning (confirmed 2026-11-23)
-- **Who you are on camera:** A UK hospitality kitchen worker building a lead-gen agency that helps sell kitchens, from zero, out in the open, with real numbers. **That kitchen-to-kitchens twist is your purple cow (H4).**
+- **Who you are on camera:** A UK hospitality kitchen worker building a lead-gen agency for epoxy flooring companies, from zero, out in the open, with real numbers. **The "mops kitchen floors, sells epoxy floors" twist is your purple cow (H4).**
 - **Your why (your words):** "I know I have way too much potential and I don't want to waste it working hospitality kitchens… I see myself living the Lamborghini lifestyle." Say the Lambo dream with a self-roast, not a flex (S6), until you've earned the results.
-- **Who it's for:** Aspiring entrepreneurs: people who want to start an online business or agency but are stuck at "thinking about it". Many have jobs, little money and no audience. Kitchen-company owners are *not* the target audience.
+- **Who it's for:** Aspiring entrepreneurs: people who want to start an online business or agency but are stuck at "thinking about it". Many have jobs, little money and no audience. Epoxy-company owners are *not* the target audience (they get the DNV Leads account).
 - **On camera:** Talking head, straight to the viewer (Mino's whole strategy is talking-head videos about your life, P1).
 - **How you help people (D4 Q1, draft):** "Show people stuck on step one that you can start a real business from zero, and get them to take one step today."
 - **Ideal viewer persona (T2): one real person you know**, e.g. a friend or colleague who keeps saying they want to start a business but hasn't. Name: **[user to pick]**. Write down their problems, beliefs, what they watch, and their 3 biggest objections ("I've got no money", "I've got a job", "who'd listen to me?"). Every script answers one of those objections. Picture this person before every recording.
@@ -135,7 +145,7 @@ Mino's main growth hack is a **specific, binary goal** you document every day: "
 | Day | Mino module | Your video | Comes from |
 |---|---|---|---|
 | 1 | D1 intro (4 questions) | "Day 1 of posting every day for 7 days as a [age]-year-old agency owner with zero clients" | Today |
-| 2 | D2 personal story | Why I picked kitchen fitters over restaurants (and how it felt to choose) | Niche decision |
+| 2 | D2 personal story | Why I picked epoxy flooring over restaurants (and how it felt to choose) | Niche decision |
 | 3 | D3 younger self | Message to you from a year ago: something you've done this year that past-you would be hyped about | Your life |
 | 4 | D4 life brand | "Day 4 of the road to £10K/month. Now why £10K?" + set up the bio | Series launch |
 | 5 | D5 unscripted | Whatever happened today: research call, first dials, GHL setup | Agency work |
@@ -176,7 +186,7 @@ Mino: "You can't skip steps." 6 months in phases 1–2 is normal.
 ## 💡 Idea bank (add as things happen)
 - First cold call ever (your side only, or with consent)
 - Worst rejection of the week → younger-self lesson
-- What a kitchen fitter told me about where their jobs come from (no names)
+- What an epoxy installer told me about where their jobs come from (no names)
 - My 2-hour calling block, time-lapse (P2 B-roll)
 - Dials / meetings tracker filmed on the laptop screen (P2)
 - "Day 30 vs Day 1" on the phone
@@ -193,7 +203,7 @@ Weekly review: which hooks beat your average? Do more of those.
 | Date | Decision | Why |
 |---|---|---|
 | 2026-11-23 | Build-in-public on IG + YouTube, documenting the DNV Leads agency build | Real journey = endless honest material; motivates and educates at once |
-| 2026-11-23 | Audience: aspiring entrepreneurs (not kitchen fitters). Face-to-camera. Starting from zero | User's choice |
+| 2026-11-23 | Audience: aspiring entrepreneurs (not business owners). Face-to-camera. Starting from zero | User's choice |
 | 2026-11-23 | Personal handle on own name, not the agency brand | Personal brand outlives any one agency or niche; Mino: no numbers in username (D4) |
 | 2026-11-23 | Mino Lee's course is the content method; plan rewritten to match | User is taking his course; course wins over Claude's generic plan |
 | 2026-11-23 | Daily short-form (Reels + Shorts) replaces 4×/week + weekly long-form | Mino: minimum one post a day (P1); long-form parked |
@@ -202,3 +212,6 @@ Weekly review: which hooks beat your average? Do more of those.
 | 2026-11-23 | "Day N" moves to on-screen text/cover; every video opens with a real hook. Daily hook-bank habit from week 2 | Mino's hooks masterclass (H1–H5) |
 | 2026-11-23 | Added the 15-mistakes pre-post check and angle (casual UK beginner, real numbers) | Mino's 15-mistakes video (M) |
 | 2026-11-23 | 5-stage story is the main format for journey moments; earned CTA tied to tomorrow's episode; "friend, not guru" tone | Mino's storytelling video (S) |
+| 2026-12-03 | Niche switched to **epoxy flooring** (Surrey + Herts). DNV Leads account, ICP and week 1 scripts rewritten. New purple cow: mops kitchen floors, sells epoxy floors | User's choice |
+| 2026-12-03 | Market moved to the **US (whole country)** for epoxy. Client content uses $, US wording. New story angle: UK kitchen worker selling to American floor companies | User's choice |
+| 2026-12-03 | DNV Leads account: **8 videos/day** (5 TOFU, 2 MOFU, 1 BOFU) for US garage coating owners. Loss aversion, not features. Plan in `DNV-LEADS-WEEKLY-CONTENT.md` | User's choice |

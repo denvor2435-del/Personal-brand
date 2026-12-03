@@ -36,10 +36,11 @@ Built around your kitchen shifts and US calling hours. **Content never touches d
 
 | When | What | Videos | Time |
 |---|---|---|---|
-| **Day off: Batch A** | Talking heads: all T1, T4, T5, M2 and B1 for the week (one outfit per day so it looks like 7 days) | 35 | ~3 hrs ESTIMATE |
-| **Second day: Batch B** | POV skits (T2) + screen-recorded teardowns (M1) | 14 | ~1.5 hrs ESTIMATE |
+| **Saturday 8:30–11:30am: Batch A** (before football) | Talking heads: all T1, T4, T5, M2 and B1 for the week (one outfit per day so it looks like 7 days) | 35 | ~3 hrs ESTIMATE |
+| **Sunday 1–2:30pm: Batch B** (after church) | POV skits (T2) + screen-recorded teardowns (M1) | 14 | ~1.5 hrs ESTIMATE |
 | **Every calling session** | Phone on a tripod films you while you dial: that's the T3 cold-call diary. No extra time | 7 | 0 |
-| **UK mornings (US is asleep)** | Edit with one CapCut template + auto captions, then schedule | 8/day | ~40 min/day ESTIMATE |
+| **Sunday 2:30–5:30pm** | Edit the week with one CapCut template + auto captions, then schedule all 56 | 56 | ~3 hrs ESTIMATE |
+| **Sunday 5:30–5:45pm** | Weekly review (below) | | 15 min |
 | **Before dialing** | Reply to every comment and DM (5 min) | | 5 min |
 
 Schedule posts in Meta Business Suite (IG + FB), TikTok's desktop scheduler and YouTube Studio. Spread the 8 through the US day.

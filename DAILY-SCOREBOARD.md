@@ -8,7 +8,7 @@ Fill in one row a day. Also log calling numbers in `Dnvleads-niche/AGENCY-PLAN.m
 | | Daily minimum | Source |
 |---|---|---|
 | **Agency:** research calls (now, Module 3) | **5–10 this week** | AGENCY-PLAN next action |
-| **Agency:** dials (once Module 4 starts) | **150**, 6 days a week (3 hrs at 50/hour) | Launch Lab 1.5, 4.9 |
+| **Agency:** dials (once Module 4 starts) | **90** on work days (Mon, Wed, Thu, Fri: 2–3:50pm), **200** on Tuesday (two 2-hr blocks). About 550 a week | 50/hour (Launch Lab 4.9); my schedule fit around your shifts. Course founders' pace is 150/day (1.5) |
 | **Agency:** owners who said no | **10** | Launch Lab 4.7 |
 | **Content:** videos posted | **1** | Mino P1 |
 | **Content:** hooks banked | **10** (from week 2) | Mino H2 |

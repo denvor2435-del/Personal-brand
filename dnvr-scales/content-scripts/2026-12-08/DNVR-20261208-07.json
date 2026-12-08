@@ -1,0 +1,72 @@
+{
+  "video_id": "DNVR-20261208-07",
+  "date": "2026-12-08",
+  "slot": 7,
+  "funnel_stage": "MOFU",
+  "niche": "snow-removal",
+  "format": "screen-tutorial",
+  "inspiration": {
+    "url": "https://www.upperinc.com/blog/stop-snow-removal-customer-calls-during-a-storm.md",
+    "platform": "web article",
+    "creator": "Upper",
+    "found_via": "search: snow removal companies lose leads missed calls during storms marketing",
+    "accessed_at": "2026-12-08",
+    "metrics": {
+      "verified": false
+    }
+  },
+  "why_it_works": "A useful, copyable asset (the auto-reply text) gets saved and shared, and demonstrates the system without selling it.",
+  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
+  "title": "Copy my storm auto-reply text (steal this)",
+  "hook": {
+    "spoken": "Here's the text your phone should send when you can't answer mid-storm.",
+    "on_screen_text": "Steal this storm auto-reply",
+    "visual_hook": "Screen: a text message typing itself out."
+  },
+  "script": [
+    {
+      "section": "hook",
+      "line": "Here's the text your phone should send when you can't answer mid-storm."
+    },
+    {
+      "section": "story",
+      "line": "Most business phone apps let you set an automatic reply to missed calls. Few plow companies use it. So here's one you can copy."
+    },
+    {
+      "section": "lesson",
+      "line": "It says: Hi, this is the team at your company name. We're out plowing right now and saw your call. Reply with your address and whether it's a home or a business, and we'll get back to you today."
+    },
+    {
+      "section": "lesson",
+      "line": "Why it works: they know you're real, they know you're busy, and you get the details you need to quote before you even call back."
+    },
+    {
+      "section": "action",
+      "line": "Screenshot it. Change the name. Set it up tonight. And follow for the next one."
+    }
+  ],
+  "shot_list": [
+    {
+      "description": "Screen recording: notes app with the message being typed",
+      "framing": "screen capture, zoomed"
+    },
+    {
+      "description": "Face-cam corner for the hook",
+      "framing": "small circle overlay or cut"
+    }
+  ],
+  "broll": [],
+  "editing_instructions": "Screen-tutorial template. Zoom in on the message text so it's readable. Hold the full message on screen for at least 3 seconds. Don't show any real phone numbers.",
+  "estimated_duration_s": 38,
+  "caption": "Free storm auto-reply. Copy it, change the name, set it up tonight. 📲",
+  "hashtags": [
+    "#snowremoval",
+    "#snowplowing",
+    "#commercialsnowremoval",
+    "#icemanagement"
+  ],
+  "cta": "Screenshot it and follow",
+  "end_card_text": "Screenshot this",
+  "business_outcome": "Saves and shares (reach plus trust; positions the AI receptionist offer without pitching it).",
+  "claims": []
+}

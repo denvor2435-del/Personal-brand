@@ -1,0 +1,76 @@
+{
+  "video_id": "DNVR-20261208-05",
+  "date": "2026-12-08",
+  "slot": 5,
+  "funnel_stage": "MOFU",
+  "niche": "snow-removal",
+  "format": "website-audit",
+  "inspiration": {
+    "url": "https://ecommerceparadise.com/how-to-turn-a-local-business-website-audit-into-a-sales-conversation/",
+    "platform": "web article",
+    "creator": "Ecommerce Paradise",
+    "found_via": "search: website audit reel format agency owner short form video home service business",
+    "accessed_at": "2026-12-08",
+    "metrics": {
+      "verified": false
+    }
+  },
+  "why_it_works": "A visible customer-path gap beats an opinion about design; shows expertise without claiming results.",
+  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
+  "title": "What a property manager sees on your website at night",
+  "hook": {
+    "spoken": "If a property manager finds your website tonight, here's what they see.",
+    "on_screen_text": "Would a property manager hire you from this?",
+    "visual_hook": "Phone held to camera showing a snow removal homepage on mobile."
+  },
+  "script": [
+    {
+      "section": "hook",
+      "line": "If a property manager finds your website tonight, here's what they see."
+    },
+    {
+      "section": "story",
+      "line": "I opened a snow removal company's site on my phone, the way a property manager would after a long day. Name and logo blurred, because this isn't about them."
+    },
+    {
+      "section": "lesson",
+      "line": "Problem one: there's no way to ask for a quote without calling. Problem two: nothing on the first screen says they do commercial lots. Problem three: the phone number is buried at the very bottom."
+    },
+    {
+      "section": "lesson",
+      "line": "A property manager comparing three companies picks the one that makes it easy. That's not about price. It's about friction."
+    },
+    {
+      "section": "action",
+      "line": "Want me to record one of these for your site? Comment AUDIT and I'll send it over, free."
+    }
+  ],
+  "shot_list": [
+    {
+      "description": "Hook holding phone to camera",
+      "framing": "medium close-up"
+    },
+    {
+      "description": "Screen recording of the site on mobile",
+      "framing": "screen capture"
+    },
+    {
+      "description": "Close to camera with CTA",
+      "framing": "medium close-up"
+    }
+  ],
+  "broll": [],
+  "editing_instructions": "Website-audit template. Use a real public site but BLUR the name, logo and phone number. Circle each problem as it's named. Only list problems that are actually on the site you record; swap the three above if they differ.",
+  "estimated_duration_s": 36,
+  "caption": "Your website is your night-shift salesperson. Here's what I'd fix first. Comment AUDIT for a free teardown of yours.",
+  "hashtags": [
+    "#snowremoval",
+    "#snowplowing",
+    "#commercialsnowremoval",
+    "#icemanagement"
+  ],
+  "cta": "Comment AUDIT for a free teardown",
+  "end_card_text": "Comment AUDIT",
+  "business_outcome": "Qualified DMs asking for an audit (lead magnet).",
+  "claims": []
+}

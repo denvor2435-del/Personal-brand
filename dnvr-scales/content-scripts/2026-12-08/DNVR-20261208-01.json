@@ -1,0 +1,91 @@
+{
+  "video_id": "DNVR-20261208-01",
+  "date": "2026-12-08",
+  "slot": 1,
+  "funnel_stage": "TOFU",
+  "niche": "snow-removal",
+  "format": "talking-head",
+  "inspiration": {
+    "url": "https://www.upperinc.com/blog/stop-snow-removal-customer-calls-during-a-storm.md",
+    "platform": "web article",
+    "creator": "Upper",
+    "found_via": "search: snow removal companies lose leads missed calls during storms marketing",
+    "accessed_at": "2026-12-08",
+    "metrics": {
+      "verified": false
+    }
+  },
+  "why_it_works": "Names the exact moment owners feel it: the phone rings hardest when they can't pick up. Relatable, no pitch.",
+  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
+  "title": "Your phone rings loudest when you can't answer it",
+  "hook": {
+    "spoken": "Your phone rings the most when you physically can't answer it.",
+    "on_screen_text": "The storm paradox",
+    "visual_hook": "Phone buzzing face-up on a truck dashboard, wipers going."
+  },
+  "script": [
+    {
+      "section": "hook",
+      "line": "Your phone rings the most when you physically can't answer it."
+    },
+    {
+      "section": "story",
+      "line": "Think about it. Nobody calls a snow removal company on a sunny Tuesday. They call at night, mid-storm, when the lot's already covered. And where are you? In the truck. Plowing."
+    },
+    {
+      "section": "lesson",
+      "line": "So the busiest hour for new business is the exact hour you're least able to take it. That's not a you problem. That's how this business is built. But it means the company that wins the job usually isn't the best one. It's the one that answered."
+    },
+    {
+      "section": "action",
+      "line": "So before the next storm, ask yourself one question. When I can't pick up, what happens to that call? If the answer is voicemail, follow me. I'll show you what to do about it."
+    }
+  ],
+  "shot_list": [
+    {
+      "description": "Hook to camera, close",
+      "framing": "medium close-up, eye level"
+    },
+    {
+      "description": "Story beats to camera",
+      "framing": "medium"
+    },
+    {
+      "description": "Point at camera on 'what happens to that call?'",
+      "framing": "close-up"
+    }
+  ],
+  "broll": [
+    {
+      "description": "Phone ringing on a truck dashboard at night",
+      "tags": [
+        "phone",
+        "call",
+        "storm"
+      ],
+      "source": "own footage or licensed stock"
+    },
+    {
+      "description": "Plow clearing a car park at night",
+      "tags": [
+        "plowing",
+        "lot",
+        "truck"
+      ],
+      "source": "own footage or licensed stock"
+    }
+  ],
+  "editing_instructions": "Talking-head template. Cut to the phone b-roll on 'in the truck. Plowing.' Keep the pause before 'It's the one that answered.'",
+  "estimated_duration_s": 45,
+  "caption": "Nobody calls a plow company on a sunny day. They call mid-storm, while you're in the truck. What happens to those calls?",
+  "hashtags": [
+    "#snowremoval",
+    "#snowplowing",
+    "#commercialsnowremoval",
+    "#icemanagement"
+  ],
+  "cta": "Follow for the fix",
+  "end_card_text": "Follow for the fix",
+  "business_outcome": "Reach and follows from snow removal owners; sets up MOFU videos on missed calls.",
+  "claims": []
+}

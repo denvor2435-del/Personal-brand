@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-08",
+  "queries": [
+    "snow removal business owner viral reel tiktok commercial plowing contracts",
+    "snow removal companies lose leads missed calls during storms marketing",
+    "website audit reel format agency owner short form video home service business"
+  ],
+  "references": [
+    {
+      "url": "https://www.upperinc.com/blog/stop-snow-removal-customer-calls-during-a-storm.md",
+      "platform": "web article",
+      "creator": "Upper",
+      "found_via": "search: snow removal companies lose leads missed calls during storms marketing",
+      "format": "article",
+      "hook_text": "Stop snow removal customer calls during a storm",
+      "structure": "problem (call flood mid-storm) then fix (ETA texts)",
+      "retention_techniques": "n/a (article)",
+      "why_it_works": "Names the exact moment owners feel the pain: phone ringing while plowing.",
+      "metrics": {
+        "verified": false
+      }
+    },
+    {
+      "url": "https://www.getjobber.com/academy/snow-removal/snow-removal-ads/",
+      "platform": "web article",
+      "creator": "Jobber",
+      "found_via": "search: snow removal companies lose leads missed calls during storms marketing",
+      "format": "article",
+      "hook_text": "Snow Removal Ads to Attract Customers and Generate Leads",
+      "structure": "tips list",
+      "retention_techniques": "n/a",
+      "why_it_works": "Says speed of response wins time-sensitive snow jobs.",
+      "metrics": {
+        "verified": false
+      }
+    },
+    {
+      "url": "https://www.getjobber.com/academy/snow-removal/snow-removal-contract/",
+      "platform": "web article",
+      "creator": "Jobber",
+      "found_via": "search: snow removal business owner viral reel tiktok commercial plowing contracts",
+      "format": "article",
+      "hook_text": "Snow removal contract guide",
+      "structure": "explainer of seasonal / per-push / per-inch",
+      "retention_techniques": "n/a",
+      "why_it_works": "Contract type is a live debate for owners; good commentary angle.",
+      "metrics": {
+        "verified": false
+      }
+    },
+    {
+      "url": "https://durable.com/guides/how-to-start-a-snow-removal-business",
+      "platform": "web article",
+      "creator": "Durable",
+      "found_via": "search: snow removal business owner viral reel tiktok commercial plowing contracts",
+      "format": "article",
+      "hook_text": "How to Start a Snow Removal Business in 5 Steps",
+      "structure": "steps",
+      "retention_techniques": "n/a",
+      "why_it_works": "Notes flat-rate contracts can lose money in heavy-snow years.",
+      "metrics": {
+        "verified": false
+      }
+    },
+    {
+      "url": "https://ecommerceparadise.com/how-to-turn-a-local-business-website-audit-into-a-sales-conversation/",
+      "platform": "web article",
+      "creator": "Ecommerce Paradise",
+      "found_via": "search: website audit reel format agency owner short form video home service business",
+      "format": "article",
+      "hook_text": "How to turn a local business website audit into a sales conversation",
+      "structure": "one visible customer-path gap per audit",
+      "retention_techniques": "n/a",
+      "why_it_works": "Owners can argue with taste, not with a visible gap. Basis for the audit videos.",
+      "metrics": {
+        "verified": false
+      }
+    },
+    {
+      "url": "https://blitzmetrics.com/how-we-audit-a-home-services-website-in-5-minutes-flat/",
+      "platform": "web article",
+      "creator": "BlitzMetrics",
+      "found_via": "search: website audit reel format agency owner short form video home service business",
+      "format": "article",
+      "hook_text": "How We Audit a Home Services Website in 5 Minutes Flat",
+      "structure": "fast audit of service, city and contact pages",
+      "retention_techniques": "n/a",
+      "why_it_works": "Quick-audit framing suits a short video.",
+      "metrics": {
+        "verified": false
+      }
+    }
+  ],
+  "trends": [
+    "Mid-season: storms are live now, so storm-night pain lands today",
+    "Audit-as-video is an established lead-magnet format among home-service marketers",
+    "Contract type (seasonal vs per-push) is an evergreen owner debate"
+  ],
+  "notes": "No short-form videos with verifiable metrics were found by search (platforms block fetching). All references are articles; formats are adapted, not copied. No metrics recorded."
+}

@@ -1,0 +1,78 @@
+{
+  "video_id": "DNVR-20261208-04",
+  "date": "2026-12-08",
+  "slot": 4,
+  "funnel_stage": "TOFU",
+  "niche": "snow-removal",
+  "format": "text-over-broll",
+  "inspiration": {
+    "url": "https://www.upperinc.com/blog/stop-snow-removal-customer-calls-during-a-storm.md",
+    "platform": "web article",
+    "creator": "Upper",
+    "found_via": "search: snow removal companies lose leads missed calls during storms marketing",
+    "accessed_at": "2026-12-08",
+    "metrics": {
+      "verified": false
+    }
+  },
+  "why_it_works": "POV text over moody plow footage is low-effort to make and instantly relatable; the cards carry the story without talking.",
+  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
+  "title": "POV: it's 2am, it's snowing, and your phone won't stop",
+  "hook": {
+    "spoken": "POV: it's 2am, it's snowing, and your phone won't stop.",
+    "on_screen_text": "POV: 2am. Snowing. Phone won't stop.",
+    "visual_hook": "Night plow footage, headlights through heavy snow."
+  },
+  "script": [
+    {
+      "section": "hook",
+      "line": "POV: it's 2am, it's snowing, and your phone won't stop."
+    },
+    {
+      "section": "story",
+      "line": "You're three lots in. Two calls you can't take. One voicemail you'll never listen to."
+    },
+    {
+      "section": "story",
+      "line": "By morning, that property manager already booked someone else."
+    },
+    {
+      "section": "lesson",
+      "line": "Not because they were better. Because they answered."
+    },
+    {
+      "section": "action",
+      "line": "Follow if you've lived this."
+    }
+  ],
+  "shot_list": [
+    {
+      "description": "Night plow footage, steady",
+      "framing": "wide, from the cab or the kerb"
+    }
+  ],
+  "broll": [
+    {
+      "description": "Plow at night in heavy snow, headlights",
+      "tags": [
+        "plow",
+        "night",
+        "snow"
+      ],
+      "source": "own footage or licensed stock (needed: no talking head)"
+    }
+  ],
+  "editing_instructions": "Text-over-broll template. Needs night plow footage: film your own or use licensed stock. Music forward, minimal. Flag: card timing to the beat.",
+  "estimated_duration_s": 16,
+  "caption": "Every plow owner knows this night. 🌨️📞",
+  "hashtags": [
+    "#snowremoval",
+    "#snowplowing",
+    "#commercialsnowremoval",
+    "#icemanagement"
+  ],
+  "cta": "Follow if you've lived this",
+  "end_card_text": "Follow",
+  "business_outcome": "Shares and saves among owners (reach to new snow removal accounts).",
+  "claims": []
+}

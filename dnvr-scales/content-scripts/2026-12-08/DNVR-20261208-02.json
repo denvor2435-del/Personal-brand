@@ -1,0 +1,87 @@
+{
+  "video_id": "DNVR-20261208-02",
+  "date": "2026-12-08",
+  "slot": 2,
+  "funnel_stage": "TOFU",
+  "niche": "snow-removal",
+  "format": "founder-documentary",
+  "inspiration": {
+    "url": null,
+    "note": "Original founder-journey idea; no source video.",
+    "metrics": {
+      "verified": false
+    }
+  },
+  "why_it_works": "Founder-journey framed as an outsider's view of their industry: curiosity hook, and the lesson is useful to the owner.",
+  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
+  "title": "Why a guy in England is studying American snow plow companies",
+  "hook": {
+    "spoken": "You're probably wondering why a guy in England cares about your snow.",
+    "on_screen_text": "Why is a UK guy studying US snow plowing?",
+    "visual_hook": "Grey English street, no snow, then cut to a US storm clip on a laptop screen."
+  },
+  "script": [
+    {
+      "section": "hook",
+      "line": "You're probably wondering why a guy in England cares about your snow."
+    },
+    {
+      "section": "story",
+      "line": "I'm building a lead generation agency from scratch, and I picked snow removal and plowing companies in the US. Not because it's glamorous. Because when I looked at how these businesses get work, I saw something odd."
+    },
+    {
+      "section": "lesson",
+      "line": "The work is brutal, the trucks are expensive, and the window to win contracts is short. But a lot of the marketing I see is a phone number, a Facebook page and hope. The service is serious. The way it gets sold often isn't."
+    },
+    {
+      "section": "action",
+      "line": "I'm documenting all of it here: what I learn, what I get wrong, and what actually brings in work. If you run a plow company, follow along and tell me where I'm wrong."
+    }
+  ],
+  "shot_list": [
+    {
+      "description": "Walking shot, UK street, voiceover start",
+      "framing": "wide, handheld"
+    },
+    {
+      "description": "Laptop with US storm footage",
+      "framing": "over-the-shoulder"
+    },
+    {
+      "description": "Sit-down to camera for lesson and CTA",
+      "framing": "medium, soft side light"
+    }
+  ],
+  "broll": [
+    {
+      "description": "UK street on a grey morning",
+      "tags": [
+        "england",
+        "street"
+      ],
+      "source": "own footage"
+    },
+    {
+      "description": "Laptop showing snow storm footage / plow company websites (names blurred)",
+      "tags": [
+        "laptop",
+        "website",
+        "research"
+      ],
+      "source": "own footage"
+    }
+  ],
+  "editing_instructions": "Founder-documentary template. Slow pacing, music forward. Blur any company names on the laptop. Flag: choose the opening shot.",
+  "estimated_duration_s": 38,
+  "caption": "Building a lead gen agency from the UK for US snow removal companies. Documenting all of it. Tell me where I'm wrong 👇",
+  "hashtags": [
+    "#snowremoval",
+    "#snowplowing",
+    "#commercialsnowremoval",
+    "#icemanagement"
+  ],
+  "cta": "Follow along, and tell me where I'm wrong",
+  "end_card_text": "Follow the build",
+  "business_outcome": "Follows and comments from owners (engagement and trust in the founder).",
+  "claims": []
+}

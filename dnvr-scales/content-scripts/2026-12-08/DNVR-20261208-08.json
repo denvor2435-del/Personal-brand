@@ -1,0 +1,68 @@
+{
+  "video_id": "DNVR-20261208-08",
+  "date": "2026-12-08",
+  "slot": 8,
+  "funnel_stage": "BOFU",
+  "niche": "snow-removal",
+  "format": "direct-response",
+  "inspiration": {
+    "url": "https://ecommerceparadise.com/how-to-turn-a-local-business-website-audit-into-a-sales-conversation/",
+    "platform": "web article",
+    "creator": "Ecommerce Paradise",
+    "found_via": "search: website audit reel format agency owner short form video home service business",
+    "accessed_at": "2026-12-08",
+    "metrics": {
+      "verified": false
+    }
+  },
+  "why_it_works": "A clear, free, low-risk offer aimed only at owners; uses the audit lead magnet from config.",
+  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
+  "title": "I'll audit your snow removal website for free",
+  "hook": {
+    "spoken": "If you run a snow removal company, I'll audit your website for free.",
+    "on_screen_text": "Free website audit for plow companies",
+    "visual_hook": "Founder points at camera, phone showing a recorded audit in hand."
+  },
+  "script": [
+    {
+      "section": "hook",
+      "line": "If you run a snow removal company, I'll audit your website for free."
+    },
+    {
+      "section": "story",
+      "line": "Here's how it works. You send me your website. I record a short video going through it the way a property manager or homeowner would, mid-storm, on their phone."
+    },
+    {
+      "section": "lesson",
+      "line": "I'll show you exactly where people drop off: where they can't find your number, where they can't ask for a quote, where they can't tell you do commercial work. No pitch in the video. Just what I'd fix."
+    },
+    {
+      "section": "action",
+      "line": "Comment AUDIT or send me the word AUDIT, and I'll send yours over."
+    }
+  ],
+  "shot_list": [
+    {
+      "description": "Direct to camera, energetic but calm",
+      "framing": "medium close-up"
+    },
+    {
+      "description": "Insert: phone showing a recorded audit (blurred)",
+      "framing": "close-up"
+    }
+  ],
+  "broll": [],
+  "editing_instructions": "Direct-response template. Bold captions. End card 'DM me AUDIT' held for the full 3.5s. Flag: confirm the CTA keyword matches whatever you use in DMs.",
+  "estimated_duration_s": 30,
+  "caption": "Free website audit for snow removal and plow companies. Comment or DM AUDIT. I'll record a teardown of your site. No pitch.",
+  "hashtags": [
+    "#snowremoval",
+    "#snowplowing",
+    "#commercialsnowremoval",
+    "#icemanagement"
+  ],
+  "cta": "Comment or DM AUDIT",
+  "end_card_text": "DM me AUDIT",
+  "business_outcome": "Qualified DMs from owners, then a booked call.",
+  "claims": []
+}

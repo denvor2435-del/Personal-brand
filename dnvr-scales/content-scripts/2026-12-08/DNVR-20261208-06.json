@@ -1,0 +1,72 @@
+{
+  "video_id": "DNVR-20261208-06",
+  "date": "2026-12-08",
+  "slot": 6,
+  "funnel_stage": "MOFU",
+  "niche": "snow-removal",
+  "format": "whiteboard",
+  "inspiration": {
+    "url": "https://www.getjobber.com/academy/snow-removal/snow-removal-ads/",
+    "platform": "web article",
+    "creator": "Jobber",
+    "found_via": "search: snow removal companies lose leads missed calls during storms marketing",
+    "accessed_at": "2026-12-08",
+    "metrics": {
+      "verified": false
+    }
+  },
+  "why_it_works": "Diagrams make an invisible problem visible; owners save it to come back to before the next storm.",
+  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
+  "title": "The 3 places your storm leads leak",
+  "hook": {
+    "spoken": "You're not short of storm leads. You're leaking them in three places.",
+    "on_screen_text": "3 leaks in your storm leads",
+    "visual_hook": "Whiteboard with a bucket drawn, three holes marked 1, 2, 3."
+  },
+  "script": [
+    {
+      "section": "hook",
+      "line": "You're not short of storm leads. You're leaking them in three places."
+    },
+    {
+      "section": "lesson",
+      "line": "Leak one: the unanswered call. They ring once, hit voicemail, and ring the next company. Most people don't leave a message."
+    },
+    {
+      "section": "lesson",
+      "line": "Leak two: no text back. If you can't answer, a quick automatic text saying you got their call and when you'll reply keeps them from calling around."
+    },
+    {
+      "section": "lesson",
+      "line": "Leak three: no way to ask online. Some buyers would rather fill in a form at night than call. If your site doesn't let them, they find a site that does."
+    },
+    {
+      "section": "action",
+      "line": "Plug the cheapest one first: the text back. Save this, and check all three before the next storm."
+    }
+  ],
+  "shot_list": [
+    {
+      "description": "At the whiteboard, drawing the bucket",
+      "framing": "medium, whiteboard and you in frame"
+    },
+    {
+      "description": "Close on each hole as it's labelled",
+      "framing": "close-up on board"
+    }
+  ],
+  "broll": [],
+  "editing_instructions": "Whiteboard template. Don't cut the drawing pauses too tight. Number each leak on screen as you say it.",
+  "estimated_duration_s": 34,
+  "caption": "Not a lead problem. A leak problem. Save this and check all 3 before the next storm 🪣",
+  "hashtags": [
+    "#snowremoval",
+    "#snowplowing",
+    "#commercialsnowremoval",
+    "#icemanagement"
+  ],
+  "cta": "Save this for the next storm",
+  "end_card_text": "Save this",
+  "business_outcome": "Saves and profile visits (trust; owners check the profile, then DM).",
+  "claims": []
+}

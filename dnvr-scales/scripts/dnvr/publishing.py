@@ -98,11 +98,13 @@ def write_queue_files():
                       "platforms": ["instagram_reels", *config.brand()["posting"]["secondary_platforms"]]})
     paths.CALENDAR.mkdir(exist_ok=True)
     (paths.CALENDAR / "publishing-queue.json").write_text(json.dumps({"generated_at": db.now(), "items": items}, indent=2, ensure_ascii=False) + "\n")
-    md = ["# Publishing queue", "",
-          "Manual mode: upload each file in Meta Business Suite (Planner > Create reel > Schedule) at the time shown,",
-          "then run `./dnvr published <video_id> --url <reel url>`. Post the same file to TikTok and YouTube Shorts.", ""]
+    md = ["# Publishing queue (you post these yourself)", "",
+          "For each video: post or schedule it on Instagram (Meta Business Suite > Planner > Create reel > Schedule),",
+          "then TikTok and YouTube Shorts with the same file and caption. Once it's live, mark it published:",
+          "`./dnvr published <video_id> --url <reel url>` or the Mark published button in the dashboard.", ""]
     for it in items:
         md += [f"## {it['when']}", f"**{it['video_id']}** · {it['funnel']} · {it['title']}", f"- File: `{it['file']}`",
+               "- [ ] Instagram Reels  - [ ] TikTok  - [ ] YouTube Shorts  - [ ] Marked published",
                "- Caption:", "", "```", it["caption"], "```", ""]
     (paths.CALENDAR / "publishing-queue.md").write_text("\n".join(md), encoding="utf-8")
     return items
@@ -127,7 +129,9 @@ def mark_published(vid, url=None, media_id=None, actor="founder"):
 
 # ---------- Instagram Graph API (automatic mode) ----------
 def auto_enabled():
-    return bool(config.brand()["posting"].get("auto_publish")) and os.environ.get("DNVR_AUTO_PUBLISH", "").lower() == "true"
+    p = config.brand()["posting"]
+    return (p.get("publishing_mode", "manual") == "auto" and bool(p.get("auto_publish"))
+            and os.environ.get("DNVR_AUTO_PUBLISH", "").lower() == "true")
 
 
 def _creds():
@@ -208,7 +212,7 @@ def publish_due():
         return {"mode": "auto" if auto_enabled() else "manual", "due": []}
     if not auto_enabled():
         return {"mode": "manual", "due": [r["id"] for r in due],
-                "message": "Automatic publishing is OFF. Post these manually, then run ./dnvr published <id> --url <url>."}
+                "message": "Due now: post these yourself, then run ./dnvr published <id> --url <url> (or use the dashboard)."}
     results = []
     for r in due:
         try:

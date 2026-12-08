@@ -165,7 +165,7 @@ async function review(m) {
 async function calendar(m) {
   const c = await api("/api/calendar");
   m.replaceChildren(h("div", {class: "row"}, h("h2", {}, "Calendar"), h("button", {class: "b blue", onclick: async () => { const r = await post("/api/queue"); toast(`Scheduled ${r.scheduled.length}`); render(); }}, "Schedule approved videos")),
-    h("p", {class: "muted"}, `Publishing mode: ${c.auto_publish ? "AUTOMATIC (Instagram API)" : "manual queue (Meta Business Suite)"} · calendar data age: ${c.busy_age_hours == null ? "never synced" : c.busy_age_hours.toFixed(1) + "h"}`),
+    h("p", {class: "muted"}, `Publishing: you post these yourself (mark each one published after posting) · calendar data age: ${c.busy_age_hours == null ? "never synced" : c.busy_age_hours.toFixed(1) + "h"}`),
     c.dst_mismatch.length ? h("div", {class: "flag"}, "UK/US clocks out of step on: " + c.dst_mismatch.join(", ")) : "",
     ...c.filming.warnings.map(w => h("div", {class: "flag"}, w)),
     h("div", {class: "two"},

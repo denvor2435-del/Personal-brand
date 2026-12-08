@@ -42,7 +42,7 @@ In Claude Code (opened at the repo root or in `dnvr-scales/`): `/run-daily`, `/g
 | Generate 8 scripts | `/generate-scripts [date]` → `./dnvr brief import --date <d>` validates them |
 | Process raw footage | `./dnvr process` (all) · `./dnvr process <id>` · `./dnvr watch` |
 | Daily briefing | `./dnvr briefing` · `/daily-briefing` (also syncs the calendar) |
-| Publishing queue | `./dnvr queue build` · `./dnvr publish-due` · `./dnvr published <id> --url ...` |
+| Publishing queue (you post) | `./dnvr queue build` → `calendar/publishing-queue.md` · `./dnvr publish-due` (what's due now) · `./dnvr published <id> --url ...` |
 | Review performance | `./dnvr analyse` · `./dnvr report` · `/review-performance` |
 | Whole daily workflow | `./dnvr run-daily` · `/run-daily` |
 | Change niche | `./dnvr niche set <slug>` · `./dnvr niche new <slug>` · `/change-niche` · dashboard Niche tab |
@@ -67,12 +67,12 @@ In Claude Code (opened at the repo root or in `dnvr-scales/`): `/run-daily`, `/g
 | Footage matching by transcript similarity | ⚠️ Needs faster-whisper; filename matching works |
 | Google Calendar (read via connector) → busy times → filming plan + .ics | ✅ Tested on your real calendar (read only) |
 | Creating calendar events | 🔒 Off until you approve (`calendar.auto_create_events`) |
-| Manual publishing queue (Meta Business Suite) | ✅ Working, tested |
-| Instagram Graph API publish + Insights | ⚠️ Written, **untested**: needs your credentials. Off by default (two locks) |
+| Publishing: **you post everything yourself** (`publishing_mode: "manual"`). The system prepares a checklist queue with file, caption and UK/ET/CT time | ✅ Working, tested |
+| Instagram API publisher | 💤 Dormant by your choice: code kept but never runs in manual mode |
+| Instagram Insights fetch (optional, read-only stats) | ⚠️ Untested: needs credentials. Manual metric entry works without it |
 | Dashboard (videos, scripts, approve/reject, upload, preview, calendar, analytics, leads, niche, references, briefing) | ✅ Working, API tested + browser screenshot |
 | Headless `--with-claude` automation | ⚠️ Untested: uses your Claude plan when run |
 | Remotion | ❌ Not used. FFmpeg + libass covers the templates with no Node/Chromium render step. Can be added for motion graphics later |
-| TikTok / YouTube Shorts auto-posting | ❌ Not built. Same file goes in the manual queue |
 
 Run the tests: `python3 -m unittest discover -s tests -v` (20 tests, about 1 minute).
 
@@ -82,10 +82,11 @@ Run the tests: `python3 -m unittest discover -s tests -v` (20 tests, about 1 min
 3. **Licensed music:** add tracks to `editing-assets/music/` and list each one with its licence in `licenses.json`.
 4. **B-roll:** your own clips in `editing-assets/broll/`, tagged in `index.json`.
 5. **Confirm schedule:** the weekday 10:00–13:30 filming window and Tuesday 17:00–20:30 in `config/schedule.json`.
-6. **Instagram API (optional, for auto-publish and insights):** an Instagram Professional account → a Meta developer app (free) using *Instagram API with Instagram Login*, with permissions `instagram_business_basic`, `instagram_business_content_publish` and `instagram_business_manage_insights` → a long-lived token → `IG_ACCESS_TOKEN` and `IG_USER_ID` in `.env`. Then set `posting.auto_publish: true` **and** `DNVR_AUTO_PUBLISH=true`. Note that the machine must be on at post time (cron `publish-due`), because the API doesn't take a future publish time.
-7. **Niche facts:** any number VIRAL may say on camera goes in `config/niches/snow-removal.json` → `facts` with its source.
+6. **Publishing:** nothing to set up. After you post a video, mark it published (dashboard or `./dnvr published <id> --url <reel url>`) so its metrics and leads attach to it.
+7. **Instagram stats (optional):** to pull stats automatically instead of typing them in, set up a Meta developer app with `instagram_business_basic` + `instagram_business_manage_insights`, then put `IG_ACCESS_TOKEN` and `IG_USER_ID` in `.env`.
+8. **Niche facts:** any number VIRAL may say on camera goes in `config/niches/snow-removal.json` → `facts` with its source.
 
 ## Safety
-Secrets only in `.env` (gitignored). The dashboard listens on 127.0.0.1 and requires the `X-DNVR-Client` header (blocks cross-site requests). Uploads can't overwrite files or escape `raw-footage/`. Leads, metrics, the calendar and media stay local (gitignored). Nothing paid is installed and nothing is published without your approval.
+Secrets only in `.env` (gitignored). The dashboard listens on 127.0.0.1 and requires the `X-DNVR-Client` header (blocks cross-site requests). Uploads can't overwrite files or escape `raw-footage/`. Leads, metrics, the calendar and media stay local (gitignored). Nothing paid is installed, and the system never publishes: you post everything yourself.
 
 Scheduling: see `workflows/scheduling.md`.

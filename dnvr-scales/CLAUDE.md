@@ -22,7 +22,7 @@ Statuses: IDEA → SCRIPTED → READY_TO_FILM → FILMED → EDITING → REVIEW 
 - **Business owners are the audience**, not aspiring agency owners. Leads and revenue matter more than followers.
 - **Protect cold-calling and sales windows** (`config/schedule.json`). Dials come before content.
 - **Time zones:** show UK | ET | CT and use zoneinfo, never fixed offsets.
-- **Nothing is published without approval.** Auto-publish needs `posting.auto_publish` AND `DNVR_AUTO_PUBLISH=true`.
+- **The founder publishes everything personally.** Never post, schedule or upload to Instagram, TikTok or YouTube. Prepare the queue (`./dnvr queue build`) and stop there.
 - **Never delete or overwrite `raw-footage/`.**
 - **Ask before** installing paid services, anything that costs money, or creating calendar events (unless `calendar.auto_create_events` is true).
 - Secrets live only in `.env` (gitignored). Never print or commit them.
@@ -30,4 +30,4 @@ Statuses: IDEA → SCRIPTED → READY_TO_FILM → FILMED → EDITING → REVIEW 
 - The niche lives in `config/niches/`; change it with `./dnvr niche set` or `/change-niche`, never by editing prompts.
 
 ## Working vs placeholder
-See README, section "Status: what works". Untested integrations (Instagram Graph API publish/insights, faster-whisper on a real machine, the headless `--with-claude` mode) must be described as untested until they've been run.
+See README, section "Status: what works". Untested integrations (Instagram Insights fetch, faster-whisper on a real machine, the headless `--with-claude` mode) must be described as untested until they've been run.

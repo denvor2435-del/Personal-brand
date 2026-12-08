@@ -258,8 +258,11 @@ class T05EndToEnd(unittest.TestCase):
         q = json.loads((TMP / "calendar" / "publishing-queue.json").read_text())
         self.assertEqual(q["items"][0]["video_id"], vid)
         self.assertIn("ET", q["items"][0]["when"])
+        os.environ["DNVR_AUTO_PUBLISH"] = "true"   # even with the env lock open, manual mode never posts
         r = publishing.publish_due()
+        os.environ.pop("DNVR_AUTO_PUBLISH")
         self.assertEqual(r["mode"], "manual")
+        self.assertIn("Marked published", (TMP / "calendar" / "publishing-queue.md").read_text())
 
         publishing.mark_published(vid, url="https://www.instagram.com/reel/TEST/")
         self.assertTrue(list((TMP / "published-videos").glob(f"{vid}_*.mp4")))

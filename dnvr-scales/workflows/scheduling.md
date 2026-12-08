@@ -9,7 +9,7 @@ All times below are **UK local** (set your machine to Europe/London). Cron uses 
 DNVR=/path/to/Personal-brand/dnvr-scales
 # 07:05 daily: run/resume the workflow (no AI calls; marks human steps WAITING) and write the briefing
 5 7 * * *    cd $DNVR && ./dnvr run-daily >> logs/cron.log 2>&1
-# Every 15 min: process new footage, then publish due posts (auto mode) or list them (manual mode)
+# Every 15 min: edit new footage, then log which posts are due for you to publish
 */15 * * * * cd $DNVR && ./dnvr process >> logs/cron.log 2>&1 && ./dnvr publish-due >> logs/cron.log 2>&1
 # Sunday 18:10: weekly report
 10 18 * * 0  cd $DNVR && ./dnvr report >> logs/cron.log 2>&1

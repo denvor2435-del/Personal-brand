@@ -125,6 +125,7 @@ def analyse(write=True):
             m, l = dict(mets.get(v["id"], {})), leads.get(v["id"], empty_leads)
             br = db.brief_of(v)
             per_video.append({"video_id": v["id"], "title": v["title"], "funnel": v["funnel"], "template": v["template"],
+                              "service": br.get("service", "unassigned"), "awareness": br.get("awareness_level"),
                               "hook": (br.get("hook") or {}).get("spoken"), "inspiration": (br.get("inspiration") or {}).get("url"),
                               "has_metrics": bool(m), **{k: m.get(k, 0) for k in db.METRIC_FIELDS}, **l,
                               "business_score": score(m, l, w)})
@@ -133,7 +134,7 @@ def analyse(write=True):
                 if age >= cfg["analyse_after_hours"]:
                     db.transition(con, v["id"], "ANALYSED", "analytics", f"analysed after {age:.0f}h")
     groups = {}
-    for key in ("funnel", "template"):
+    for key in ("funnel", "template", "service"):
         agg = defaultdict(lambda: defaultdict(float))
         for p in per_video:
             if not p["has_metrics"]:
@@ -161,6 +162,9 @@ def analyse(write=True):
     if not ranked:
         recs.append("No performance data yet. Log metrics (./dnvr metrics add or CSV) 24-72h after each post.")
     else:
+        if groups["service"]:
+            best_s = next(iter(groups["service"]))
+            recs.append(f"Service pillar with the best business score: {best_s}. Weight next week's pillar mix towards it if the calls agree.")
         if groups["template"]:
             best = next(iter(groups["template"]))
             recs.append(f"Best format by business score: {best}. Make more of it in the next batch.")
@@ -171,7 +175,7 @@ def analyse(write=True):
             recs.append(f"Lowest: {low['video_id']} ('{low['title']}'). Don't repeat that angle without a new hook.")
         if totals["views"] and not totals["qualified_dms"]:
             recs.append("Views but no qualified DMs: strengthen MOFU/BOFU CTAs and make sure DMs are being logged as leads.")
-    out = {"generated_at": db.now(), "totals": dict(totals), "by_funnel": groups["funnel"], "by_template": groups["template"],
+    out = {"generated_at": db.now(), "totals": dict(totals), "by_funnel": groups["funnel"], "by_template": groups["template"], "by_service": groups["service"],
            "top": ranked[:5], "bottom": ranked[-5:][::-1] if len(ranked) > 5 else [], "videos": per_video,
            "recommendations": recs, "unattributed_leads": leads.get("_unattributed", empty_leads)}
     if write:

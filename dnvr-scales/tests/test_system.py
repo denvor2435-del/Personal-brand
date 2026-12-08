@@ -27,12 +27,14 @@ _sch["filming"]["preferred_windows"] = [
 (TMP / "config" / "schedule.json").write_text(json.dumps(_sch))
 for d in ("raw-footage", "editing-assets/music", "editing-assets/broll", "content-scripts", "research"):
     (TMP / d).mkdir(parents=True, exist_ok=True)
+shutil.copy(SRC / "research" / "pain-points.json", TMP / "research" / "pain-points.json")
 os.environ["DNVR_ROOT"] = str(TMP)
 os.environ["DNVR_DB"] = str(TMP / "data" / "test.db")
 os.environ.pop("DNVR_AUTO_PUBLISH", None)
 sys.path.insert(0, str(SRC / "scripts"))
 
-from dnvr import analytics, briefing, briefs, calendar_ops, config, db, paths, publishing, research, tz, workflow  # noqa: E402
+from dnvr import analytics, briefing, briefs, calendar_ops, config, db, painpoints, paths, publishing, research, tz, workflow  # noqa: E402
+from dnvr.editor import pipeline  # noqa: E402
 from dnvr.editor import cuts, ff, ingest, qc  # noqa: E402
 
 DAY = "2026-12-10"
@@ -365,6 +367,80 @@ class T08Dashboard(unittest.TestCase):
         kind = "finished" if f.parent.name == "finished-videos" else "published"
         code, body = self.req(f"/media/{kind}/{f.name}", headers={"Range": "bytes=0-99"})
         self.assertEqual((code, len(body)), (206, 100))
+
+
+V2_EXAMPLE = json.loads((SRC / "workflows" / "brief-example-v2.json").read_text())
+
+
+def v2(**over):
+    b = json.loads(json.dumps(V2_EXAMPLE))
+    b.update(over)
+    return b
+
+
+class TestStrategyV2(unittest.TestCase):
+    def test_example_is_valid(self):
+        errors, warnings = briefs.validate(v2())
+        self.assertEqual(errors, [])
+
+    def test_banned_hook(self):
+        b = v2()
+        b["script"][0]["line"] = "Want more customers this winter?"
+        b["hook"]["spoken"] = b["script"][0]["line"]
+        self.assertTrue(any("hook" in e for e in briefs.validate(b)[0]))
+
+    def test_plcua_order_enforced(self):
+        b = v2()
+        b["script"][1], b["script"][2] = b["script"][2], b["script"][1]
+        self.assertTrue(briefs.validate(b)[0])
+
+    def test_stage_direction_in_script_rejected(self):
+        b = v2()
+        b["script"][1]["line"] = "[cut to phone] " + b["script"][1]["line"]
+        self.assertTrue(briefs.validate(b)[0])
+
+    def test_qc_below_pass_mark_rejected(self):
+        b = v2()
+        b["qc"]["scores"]["pain_depth"] = 10
+        b["qc"]["total"] = sum(b["qc"]["scores"].values())
+        self.assertTrue(any("85" in e or "pass" in e for e in briefs.validate(b)[0]))
+
+    def test_auto_reject_blocks(self):
+        b = v2()
+        b["qc"]["auto_reject"]["artificial_urgency"] = True
+        self.assertTrue(any("auto-reject" in e for e in briefs.validate(b)[0]))
+
+    def test_unlabelled_number_rejected(self):
+        b = v2()
+        b["script"][1]["line"] += " That costs you 400 dollars a storm."
+        self.assertTrue(briefs.validate(b)[0])
+
+    def test_unknown_pain_point_rejected(self):
+        b = v2()
+        b["pain"]["pain_point_id"] = "PP-does-not-exist"
+        self.assertTrue(briefs.validate(b)[0])
+
+    def test_too_long_rejected(self):
+        self.assertTrue(briefs.validate(v2(estimated_duration_s=60))[0])
+
+    def test_pain_database_valid(self):
+        r = painpoints.check()
+        self.assertTrue(r["ok"], r["errors"])
+
+    def test_on_screen_text_placed_at_section_start(self):
+        b = v2()
+        words, t = [], 0.0
+        for part in b["script"]:
+            for w in part["line"].split():
+                words.append({"word": w, "start": t, "end": t + 0.35})
+                t += 0.4
+        overlays, missing = pipeline.place_on_screen_text(b, words, hook_s=3.0, end_s=t)
+        self.assertEqual(missing, [])
+        loss_start = len(b["script"][0]["line"].split()) * 0.4
+        loss = [o for o in overlays if o[2] == next(x["text"] for x in b["on_screen_text"] if x["section"] == "loss")]
+        self.assertAlmostEqual(loss[0][0], max(loss_start, 3.0), places=2)
+        for a, c in zip(overlays, overlays[1:]):
+            self.assertLessEqual(a[1], c[0] + 1e-6)
 
 
 if __name__ == "__main__":

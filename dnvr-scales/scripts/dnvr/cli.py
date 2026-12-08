@@ -299,6 +299,27 @@ def cmd_tz(a):
     print(f"UK-ET gap {tz.uk_us_gap_hours(d):.0f}h" + (" (DST mismatch week)" if tz.dst_mismatch(d) else ""))
 
 
+def cmd_pains(a):
+    from . import painpoints
+    if a.action == "check":
+        r = painpoints.check()
+        p(r)
+        sys.exit(0 if r["ok"] else 1)
+    for x in painpoints.load()["pain_points"]:
+        lv = ",".join(sorted({e.get("level", "?") for e in x.get("evidence", [])}))
+        print(f"{x['id']:<28} {x['service']:<22} [{lv}] {x['pain_point']}")
+
+
+def cmd_pillars(a):
+    from . import painpoints
+    r = painpoints.pillar_report(_date(a.date))
+    print(f"{r['from']} to {r['to']}: {r['videos']} videos")
+    for s_, v in r["services"].items():
+        print(f"  {s_:<22} {v['count']:>3}  actual {v['actual']:.0%}  target {v['target']:.0%}")
+    if r["unassigned"]:
+        print(f"  unassigned (old schema) {r['unassigned']}")
+
+
 def cmd_dashboard(a):
     sys.path.insert(0, str(paths.ROOT / "dashboard"))
     import server
@@ -361,6 +382,8 @@ def main(argv=None):
     s = add("workflow", cmd_workflow, "workflow status/reset"); s.add_argument("action", choices=["status", "reset"])
     s.add_argument("--date"); s.add_argument("--step")
     s = add("tz", cmd_tz, "show a time in UK/ET/CT"); s.add_argument("time"); s.add_argument("--zone", default="Europe/London"); s.add_argument("--date")
+    s = add("pains", cmd_pains, "pain point database: list/check"); s.add_argument("action", choices=["list", "check"])
+    s = add("pillars", cmd_pillars, "last 7 days of briefs by service vs target mix"); s.add_argument("--date")
     s = add("dashboard", cmd_dashboard, "start the local dashboard"); s.add_argument("--port", type=int, default=8765)
 
     a = ap.parse_args(argv)

@@ -45,8 +45,144 @@ def _valid_url(u):
         return False
 
 
+REQUIRED_V2 = ["video_id", "date", "slot", "funnel_stage", "awareness_level", "target_audience", "service",
+               "pain", "supporting_research", "psychological_shift", "format", "title", "hook", "script",
+               "on_screen_text", "broll", "editing_instructions", "estimated_duration_s", "caption", "cta",
+               "business_outcome", "qc"]
+PLCUA = ["problem", "loss", "cause", "urgency", "action"]
+STAGE_DIRECTIONS = re.compile(r"\[|\]|\((?:cut|pause|beat|b-roll|zoom|on screen)|\bcut to\b|\bb-roll\b|\bon-screen\b|\bon screen:", re.I)
+HYPOTHETICAL_WORDS = re.compile(r"\b(say|let's say|for example|imagine|hypothetical|hypothetically|if you)\b", re.I)
+
+
+def _strategy():
+    return json.loads((paths.CONFIG / "content-strategy.json").read_text())
+
+
+def validate_v2(brief, has_clients=False):
+    """Schema 2: DNVRLEADS PLCUA framework, service alignment, pain depth and QC score."""
+    errors, warnings = [], []
+    st = _strategy()
+    for k in REQUIRED_V2:
+        if k not in brief or brief[k] in (None, "", [], {}):
+            if k == "broll" and brief.get(k) == []:
+                continue
+            errors.append(f"missing field: {k}")
+    if errors:
+        return errors, warnings
+    m = ID_RE.match(str(brief["video_id"]))
+    if not m or m.group(1) != brief["date"].replace("-", "") or int(m.group(2)) != int(brief["slot"]):
+        errors.append("video_id must be DNVR-YYYYMMDD-NN matching date and slot")
+    if brief["funnel_stage"] not in FUNNELS:
+        errors.append(f"funnel_stage must be one of {FUNNELS}")
+    if brief["format"] not in TEMPLATES:
+        errors.append(f"format must be one of {TEMPLATES}")
+    if brief["awareness_level"] not in st["awareness_levels"]:
+        errors.append(f"awareness_level must be one of {st['awareness_levels']}")
+    if brief["service"] not in st["services"]:
+        errors.append(f"service must be one of {list(st['services'])}")
+    pain = brief["pain"]
+    for k in ("pain_point", "root_cause", "financial_consequence", "seasonal_urgency"):
+        if not (isinstance(pain, dict) and pain.get(k)):
+            errors.append(f"pain.{k} required")
+    if isinstance(pain, dict) and pain.get("pain_point_id"):
+        from . import painpoints
+        if pain["pain_point_id"] not in painpoints.by_id():
+            errors.append(f"pain.pain_point_id {pain['pain_point_id']} not in research/pain-points.json")
+    for i, r in enumerate(brief["supporting_research"]):
+        if not isinstance(r, dict) or not r.get("summary") or not (r.get("url") or r.get("pain_point_id") or r.get("source")):
+            errors.append(f"supporting_research[{i}] needs summary and url / pain_point_id / source")
+        elif r.get("url") and not _valid_url(r["url"]):
+            errors.append(f"supporting_research[{i}] url invalid")
+
+    # hook
+    hook = brief["hook"]
+    if not isinstance(hook, dict) or not hook.get("spoken") or not hook.get("visual_hook"):
+        errors.append("hook.spoken and hook.visual_hook required")
+    else:
+        hl = hook["spoken"].lower()
+        for bad in st["hooks"]["banned_patterns"]:
+            if bad in hl:
+                errors.append(f"generic hook pattern '{bad}' is banned")
+        if len(hook["spoken"].split()) > 15:
+            warnings.append("spoken hook is over 15 words")
+
+    # PLCUA script
+    script = brief["script"]
+    if not isinstance(script, list):
+        errors.append("script must be a list of {section, line}")
+    else:
+        secs = [x.get("section") for x in script if isinstance(x, dict)]
+        order = [s_ for i, s_ in enumerate(secs) if i == 0 or secs[i - 1] != s_]
+        if order != PLCUA:
+            errors.append(f"script sections must run problem, loss, cause, urgency, action in that order (got {order})")
+        if script and isinstance(hook, dict) and hook.get("spoken") and script[0].get("line", "").strip() != hook["spoken"].strip():
+            warnings.append("first problem line differs from hook.spoken")
+        for i, x in enumerate(script):
+            if STAGE_DIRECTIONS.search(x.get("line", "")):
+                errors.append(f"script[{i}] contains a production instruction; keep it out of the spoken words")
+    text = script_text(brief)
+    words = len(text.split())
+    dur = brief["estimated_duration_s"]
+    lo, hi = st["duration_s"]["min"], st["duration_s"]["max"]
+    if not isinstance(dur, (int, float)) or not lo <= dur <= hi:
+        errors.append(f"estimated_duration_s must be {lo}-{hi}s")
+    elif words and not (0.75 * dur <= words / WORDS_PER_SECOND <= 1.3 * dur):
+        warnings.append(f"script reads in ~{words / WORDS_PER_SECOND:.0f}s but estimated_duration_s is {dur}")
+
+    # evidence and claims
+    all_text = " ".join([text, brief.get("caption", ""), hook.get("spoken", "") if isinstance(hook, dict) else ""])
+    if not has_clients and RESULT_CLAIMS.search(all_text):
+        errors.append(f"client-result language found ('{RESULT_CLAIMS.search(all_text).group(0)}') but there are no clients yet")
+    nums = [n for n in NUMBER_RE.findall(text) if not re.fullmatch(r"[1-9]", n.strip())]
+    claims = brief.get("claims") or []
+    if nums and not claims:
+        errors.append(f"script contains numbers {nums[:5]} but no 'claims' list with sources")
+    for c in claims:
+        if not isinstance(c, dict) or not c.get("claim") or not c.get("source"):
+            errors.append("each claim needs 'claim' and 'source'")
+        elif c.get("hypothetical") and not HYPOTHETICAL_WORDS.search(text):
+            errors.append("hypothetical financial example must be labelled out loud (say / for example / imagine)")
+    if brief.get("inspiration"):
+        insp = brief["inspiration"]
+        met = (insp or {}).get("metrics") or {}
+        if any(isinstance(v, (int, float)) and not isinstance(v, bool) for v in met.values()) and met.get("verified") is not True:
+            errors.append("inspiration metrics have numbers but verified is not true")
+        if insp.get("url") and not _valid_url(insp["url"]):
+            errors.append("inspiration.url invalid")
+
+    # on-screen text for CUT
+    for i, o in enumerate(brief["on_screen_text"]):
+        if not isinstance(o, dict) or not o.get("text") or o.get("section") not in PLCUA:
+            errors.append(f"on_screen_text[{i}] needs text and a PLCUA section")
+
+    # QC
+    qc = brief["qc"]
+    rub = st["quality_rubric"]
+    sc = (qc or {}).get("scores") or {}
+    for k, mx in rub.items():
+        v = sc.get(k)
+        if not isinstance(v, (int, float)) or not 0 <= v <= mx:
+            errors.append(f"qc.scores.{k} must be 0-{mx}")
+    total = sum(v for v in sc.values() if isinstance(v, (int, float)))
+    if qc.get("total") != total:
+        errors.append(f"qc.total {qc.get('total')} != sum of scores {total}")
+    if total < st["pass_mark"]:
+        errors.append(f"QC score {total} below pass mark {st['pass_mark']}: rewrite")
+    rej = qc.get("auto_reject") or {}
+    if len(rej) < len(st["auto_reject"]):
+        errors.append("qc.auto_reject must answer every auto-reject check (true = fails)")
+    failed = [k for k, v in rej.items() if v]
+    if failed:
+        errors.append(f"auto-reject triggered: {failed}")
+    if not qc.get("niche_specific_reason"):
+        errors.append("qc.niche_specific_reason required (why this couldn't apply to any industry)")
+    return errors, warnings
+
+
 def validate(brief: dict, has_clients=False):
     """Return (errors, warnings). Errors block import."""
+    if int(brief.get("schema", 1)) >= 2:
+        return validate_v2(brief, has_clients)
     errors, warnings = [], []
     for k in REQUIRED:
         if k not in brief or brief[k] in (None, "", []):
@@ -226,6 +362,8 @@ def _has_clients():
 
 
 def render_markdown(br, out: Path):
+    if int(br.get("schema", 1)) >= 2:
+        return render_v2(br, out)
     insp = br["inspiration"]
     met = insp.get("metrics") or {}
     if met.get("verified"):
@@ -272,3 +410,26 @@ def render_markdown(br, out: Path):
         lines += ["", "## Claims and sources"]
         lines += [f"- {c['claim']} — {c['source']}" for c in br["claims"]]
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def render_v2(br, out: Path):
+    st = _strategy()
+    p, qc = br["pain"], br["qc"]
+    L = [f"# {br['video_id']} · {br['funnel_stage']} · {br['title']}", "",
+         f"**Service:** {st['services'][br['service']]['name']} · **Awareness:** {br['awareness_level']} · **Format:** {br['format']} · **~{br['estimated_duration_s']}s** · **QC {qc['total']}/100**",
+         f"**Target customer:** {br['target_audience']}", "",
+         "## Pain", f"- **Pain point:** {p['pain_point']}", f"- **Root cause:** {p['root_cause']}",
+         f"- **Financial consequence:** {p['financial_consequence']}", f"- **Seasonal urgency:** {p['seasonal_urgency']}",
+         f"- **Psychological shift:** {br['psychological_shift']}", "",
+         "## Hook", f"- **Say:** {br['hook']['spoken']}", f"- **Visual hook:** {br['hook']['visual_hook']}", "",
+         "## Script (word for word)"]
+    for x in br["script"]:
+        L += [f"**{x['section'].upper()}:** {x['line']}", ""]
+    L += ["## On-screen text"] + [f"- ({o['section']}) {o['text']}" for o in br["on_screen_text"]]
+    L += ["", "## B-roll (optional)"] + [f"- {b if isinstance(b, str) else b.get('description', '')}" for b in br["broll"] or ["none"]]
+    L += ["", "## Editing", br["editing_instructions"], "", "## Caption", br["caption"] + (" " + " ".join(br.get("hashtags", [])) if br.get("hashtags") else ""),
+          "", f"**CTA:** {br['cta']}", f"**Business outcome:** {br['business_outcome']}", "", "## Supporting research"]
+    L += [f"- {r['summary']}" + (f" ({r['url']})" if r.get("url") else "") + (f" [{r.get('level')}]" if r.get("level") else "") for r in br["supporting_research"]]
+    L += ["", "## QC", " · ".join(f"{k} {v}" for k, v in qc["scores"].items()) + f" = **{qc['total']}**",
+          f"- Niche-specific because: {qc['niche_specific_reason']}"] + ([f"- Notes: {qc['notes']}"] if qc.get("notes") else [])
+    out.write_text("\n".join(L) + "\n", encoding="utf-8")

@@ -1,72 +1,113 @@
 {
+  "schema": 2,
   "video_id": "DNVR-20261208-04",
   "date": "2026-12-08",
   "slot": 4,
   "funnel_stage": "TOFU",
+  "awareness_level": "unaware",
   "niche": "snow-removal",
-  "format": "talking-head",
-  "inspiration": {
-    "url": "https://www.upperinc.com/blog/stop-snow-removal-customer-calls-during-a-storm.md",
-    "platform": "web article",
-    "creator": "Upper",
-    "found_via": "search: snow removal companies lose leads missed calls during storms marketing",
-    "accessed_at": "2026-12-08",
-    "metrics": {
-      "verified": false
-    }
+  "target_audience": "Owner-operator of a Michigan snow removal company (residential and/or commercial), still driving a truck and answering the phone.",
+  "service": "ai-receptionist",
+  "pain": {
+    "pain_point_id": "PP-owner-dependence",
+    "pain_point": "The whole business depends on the owner being available to answer.",
+    "root_cause": "Owner-operated: sales, dispatch and service all run through one phone.",
+    "financial_consequence": "Any week the owner can't answer (sick, injured, stuck plowing) is a week of lost enquiries.",
+    "operational_consequence": "No one else can qualify or book work.",
+    "personal_consequence": "Can't take a day off in winter; burnout.",
+    "seasonal_urgency": "Winter is when absence costs the most."
   },
-  "why_it_works": "POV text over moody plow footage is low-effort to make and instantly relatable; the cards carry the story without talking.",
-  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
-  "title": "It's 2am, it's snowing, and your phone won't stop",
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-owner-dependence",
+      "summary": "Vendor framing: owner can't answer while operating equipment.",
+      "level": "search_snippet",
+      "url": "https://risacare-demo.duckdns.org/snow-removal-answering-service"
+    },
+    {
+      "pain_point_id": "PP-owner-dependence",
+      "summary": "Founder hypothesis: validate on calls (ask: 'who answers when you're plowing?').",
+      "level": "unverified"
+    }
+  ],
+  "psychological_shift": "From 'I'm the business and that's fine' to 'one bad week could cost me a season of customers'.",
+  "format": "talking-head",
+  "title": "If you got sick for a week in January, who answers your phone?",
   "hook": {
-    "spoken": "It's 2am, it's snowing, and your phone won't stop ringing.",
-    "on_screen_text": "2am. Snowing. Phone won't stop.",
-    "visual_hook": "Dim room, your face lit only by a phone screen."
+    "spoken": "If you got sick for a week in January, who answers your phone?",
+    "on_screen_text": "Sick for a week in January. Who answers?",
+    "visual_hook": "You put your phone face-down on the table and slide it away from you."
   },
   "script": [
     {
-      "section": "hook",
-      "line": "It's 2am, it's snowing, and your phone won't stop ringing."
+      "section": "problem",
+      "line": "If you got sick for a week in January, who answers your phone?"
     },
     {
-      "section": "story",
-      "line": "You're three lots in. Two calls you couldn't take. One voicemail you'll never listen to."
+      "section": "loss",
+      "line": "Not who plows. Who answers. Because the calls don't stop. New customers, regulars asking when you're coming, property managers chasing you. Every one that goes to voicemail is someone deciding whether to wait or call somebody else."
     },
     {
-      "section": "story",
-      "line": "By the morning, that property manager has already booked someone else."
+      "section": "cause",
+      "line": "In most owner-run snow businesses, the phone is the owner. Sales, scheduling and service all run through one person who's also driving the truck."
     },
     {
-      "section": "lesson",
-      "line": "Not because they were better than you. Because they answered."
+      "section": "urgency",
+      "line": "Winter's the worst time for that to break. One bad week mid-season and you feel it for the rest of the year."
     },
     {
       "section": "action",
-      "line": "If you've lived this night, follow. I'm going to show you how to stop losing those calls."
+      "line": "Be honest. If you couldn't touch your phone for three days, what would happen to the business? If that answer scares you, that's the problem to fix first."
     }
   ],
-  "shot_list": [
+  "on_screen_text": [
     {
-      "description": "Hook to camera, tight",
-      "framing": "close-up, eye level, phone on tripod"
+      "section": "problem",
+      "text": "Sick for a week in January. Who answers?"
     },
     {
-      "description": "Rest of the script to camera",
-      "framing": "medium close-up"
+      "section": "cause",
+      "text": "The phone is the owner"
+    },
+    {
+      "section": "action",
+      "text": "3 days without your phone. What happens?"
     }
   ],
   "broll": [],
-  "editing_instructions": "Talking-head template. Film it as a quiet, late-night confession: low light, phone close to your face. Caption every line.",
-  "estimated_duration_s": 20,
-  "caption": "Every plow owner knows this night. 🌨️📞",
+  "editing_instructions": "Talking-head template. Jump cuts only, no B-roll needed. Burn in on-screen text at the start of each section as listed.",
+  "estimated_duration_s": 39,
+  "caption": "In a lot of snow businesses, the phone IS the owner. What happens to yours if you can't touch it for 3 days?",
   "hashtags": [
     "#snowremoval",
     "#snowplowing",
-    "#commercialsnowremoval",
-    "#icemanagement"
+    "#michigansnowremoval",
+    "#snowplowbusiness"
   ],
-  "cta": "Follow if you've lived this",
-  "end_card_text": "Follow",
-  "business_outcome": "Shares and saves among owners (reach to new snow removal accounts).",
-  "claims": []
+  "cta": "Comment what would happen",
+  "end_card_text": "What would happen?",
+  "business_outcome": "Comments from owners admitting the risk; warms them to the AI receptionist.",
+  "claims": [],
+  "qc": {
+    "scores": {
+      "pain_depth": 22,
+      "audience_relevance": 19,
+      "seasonal_urgency": 17,
+      "hook": 14,
+      "credibility": 7,
+      "commercial_purpose": 8
+    },
+    "total": 87,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Tied to January mid-season and an owner who drives the truck and runs the phone; not a generic 'business owner' risk.",
+    "notes": "Credibility 7: owner-dependence is mostly a founder hypothesis plus vendor framing. Test it on your next calls."
+  }
 }

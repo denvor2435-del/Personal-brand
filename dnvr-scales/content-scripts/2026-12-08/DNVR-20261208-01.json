@@ -1,68 +1,124 @@
 {
+  "schema": 2,
   "video_id": "DNVR-20261208-01",
   "date": "2026-12-08",
   "slot": 1,
   "funnel_stage": "TOFU",
+  "awareness_level": "unaware",
   "niche": "snow-removal",
-  "format": "talking-head",
-  "inspiration": {
-    "url": "https://www.upperinc.com/blog/stop-snow-removal-customer-calls-during-a-storm.md",
-    "platform": "web article",
-    "creator": "Upper",
-    "found_via": "search: snow removal companies lose leads missed calls during storms marketing",
-    "accessed_at": "2026-12-08",
-    "metrics": {
-      "verified": false
-    }
+  "target_audience": "Owner-operator of a Michigan snow removal company (residential and/or commercial), still driving a truck and answering the phone.",
+  "service": "lead-generation",
+  "pain": {
+    "pain_point_id": "PP-idle-capacity-fixed-costs",
+    "pain_point": "Truck, plow, insurance and loan payments continue whether or not the route is full.",
+    "root_cause": "Fixed costs are monthly; revenue only comes when trucks are working routes that are full.",
+    "financial_consequence": "Every snow event with spare capacity is revenue that can't be recovered.",
+    "operational_consequence": "Trucks and crew under-used; pressure to take bad-fit jobs.",
+    "personal_consequence": "Cash-flow stress; owner covers gaps personally.",
+    "seasonal_urgency": "Each storm passes once; unfilled capacity on that storm is gone."
   },
-  "why_it_works": "Names the exact moment owners feel it: the phone rings hardest when they can't pick up. Relatable, no pitch.",
-  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
-  "title": "Your phone rings loudest when you can't answer it",
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-idle-capacity-fixed-costs",
+      "summary": "SIMA (search result summary): a snow business can look profitable on paper and still run out of cash. Page itself blocked from this environment.",
+      "level": "search_snippet",
+      "url": "https://resources.sima.org/snow-and-ice-resource-center/5-tips-for-managing-winter-cash-flow"
+    },
+    {
+      "pain_point_id": "PP-idle-capacity-fixed-costs",
+      "summary": "Local news (2023): Metro Detroit snow plow companies struggled in a mild winter.",
+      "level": "search_snippet",
+      "url": "https://www.clickondetroit.com/news/local/2023/01/19/snow-plow-companies-struggle-amid-mild-winter-in-metro-detroit"
+    },
+    {
+      "pain_point_id": "PP-idle-capacity-fixed-costs",
+      "summary": "Adjacent trade: buying equipment before the slow season means months of payments before it earns.",
+      "level": "search_snippet",
+      "url": "https://theasphaltpro.com/articles/cashflow-management-tips-for-paving-seasonality/"
+    }
+  ],
+  "psychological_shift": "From 'my route is fine' to 'every storm with spare capacity is money I can't get back'.",
+  "format": "talking-head",
+  "title": "Your truck payments don't stop when the snow does",
   "hook": {
-    "spoken": "Your phone rings the most when you physically can't answer it.",
-    "on_screen_text": "The storm paradox",
-    "visual_hook": "You hold your phone up to the lens, screen lit with a missed call."
+    "spoken": "Your truck payments don't stop when the snow does.",
+    "on_screen_text": "Truck payments don't stop when the snow does",
+    "visual_hook": "You hold up a truck payment statement (or your banking app) to the lens."
   },
   "script": [
     {
-      "section": "hook",
-      "line": "Your phone rings the most when you physically can't answer it."
+      "section": "problem",
+      "line": "Your truck payments don't stop when the snow does."
     },
     {
-      "section": "story",
-      "line": "Think about it. Nobody calls a snow removal company on a sunny Tuesday. They call at night, mid-storm, when the lot's already covered. And where are you? In the truck. Plowing."
+      "section": "loss",
+      "line": "The loan, the plow, the insurance. They come out every month. If your trucks could have done more on the last storm, that extra work is gone. You can't sell yesterday's snow."
     },
     {
-      "section": "lesson",
-      "line": "So the busiest hour for new business is the exact hour you're least able to take it. That's not a you problem. That's how this business is built. But it means the company that wins the job usually isn't the best one. It's the one that answered."
+      "section": "cause",
+      "line": "Most routes get built from referrals and whoever called last year. That fills a route once. It doesn't fill the gaps when they open up."
+    },
+    {
+      "section": "urgency",
+      "line": "It's December. Every storm this winter comes once. Spare capacity on that storm is revenue you never get back."
     },
     {
       "section": "action",
-      "line": "So before the next storm, ask yourself one question. When I can't pick up, what happens to that call? If the answer is voicemail, follow me. I'll show you what to do about it."
+      "line": "So ask yourself one thing. On the last snow, how many more stops could your truck have done? That gap is what you're losing."
     }
   ],
-  "shot_list": [
+  "on_screen_text": [
     {
-      "description": "Hook to camera, tight",
-      "framing": "close-up, eye level, phone on tripod"
+      "section": "problem",
+      "text": "Truck payments don't stop when the snow does"
     },
     {
-      "description": "Rest of the script to camera",
-      "framing": "medium close-up"
+      "section": "loss",
+      "text": "You can't sell yesterday's snow"
+    },
+    {
+      "section": "urgency",
+      "text": "Every storm comes once"
+    },
+    {
+      "section": "action",
+      "text": "How many more stops could you have done?"
     }
   ],
   "broll": [],
-  "editing_instructions": "Talking-head template. Jump cuts only. Punch-in zoom on 'It's the one that answered.'",
-  "estimated_duration_s": 45,
-  "caption": "Nobody calls a plow company on a sunny day. They call mid-storm, while you're in the truck. What happens to those calls?",
+  "editing_instructions": "Talking-head template. Jump cuts only, no B-roll needed. Burn in on-screen text at the start of each section as listed. Punch-in zoom on 'You can't sell yesterday's snow.'",
+  "estimated_duration_s": 34,
+  "caption": "Your fixed costs run every month. Your revenue only runs when the route is full. How many more stops could your truck have done on the last snow?",
   "hashtags": [
     "#snowremoval",
     "#snowplowing",
-    "#commercialsnowremoval",
-    "#icemanagement"
+    "#michigansnowremoval",
+    "#snowplowbusiness"
   ],
-  "cta": "Follow for the fix",
-  "end_card_text": "Follow for the fix",
-  "business_outcome": "Reach and follows from snow removal owners; sets up MOFU videos on missed calls.",
-  "claims": []
+  "cta": "Comment the number: how many more stops could you have done?",
+  "end_card_text": "How many more stops?",
+  "business_outcome": "Owner comments and DMs about filling routes; positions lead generation.",
+  "claims": [],
+  "qc": {
+    "scores": {
+      "pain_depth": 22,
+      "audience_relevance": 19,
+      "seasonal_urgency": 18,
+      "hook": 14,
+      "credibility": 8,
+      "commercial_purpose": 9
+    },
+    "total": 90,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Truck/plow payments vs storm-by-storm capacity is specific to snow operations; 'yesterday's snow' can't be swapped to another trade.",
+    "notes": "Credibility 8: SIMA cash-flow point seen only as a search summary; no numbers used."
+  }
 }

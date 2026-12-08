@@ -1,72 +1,118 @@
 {
+  "schema": 2,
   "video_id": "DNVR-20261208-07",
   "date": "2026-12-08",
   "slot": 7,
   "funnel_stage": "MOFU",
+  "awareness_level": "problem-aware",
   "niche": "snow-removal",
-  "format": "talking-head",
-  "inspiration": {
-    "url": "https://www.upperinc.com/blog/stop-snow-removal-customer-calls-during-a-storm.md",
-    "platform": "web article",
-    "creator": "Upper",
-    "found_via": "search: snow removal companies lose leads missed calls during storms marketing",
-    "accessed_at": "2026-12-08",
-    "metrics": {
-      "verified": false
-    }
+  "target_audience": "Michigan landscaper who adds snow removal in winter, owner runs a plow truck.",
+  "service": "quote-follow-up",
+  "pain": {
+    "pain_point_id": "PP-quotes-no-follow-up",
+    "pain_point": "Quotes sent, never followed up; prospects hire whoever followed up first.",
+    "root_cause": "Quoting happens between storms; follow-up depends on the owner remembering.",
+    "financial_consequence": "Time spent estimating is wasted; the job goes elsewhere.",
+    "operational_consequence": "Conversations buried in texts; no pipeline view.",
+    "personal_consequence": "Midnight 'I forgot to text them back' moments.",
+    "seasonal_urgency": "An open quote loses value fast once they hire someone else."
   },
-  "why_it_works": "A useful, copyable asset (the auto-reply text) gets saved and shared, and demonstrates the system without selling it.",
-  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
-  "title": "Copy my storm auto-reply text",
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-quotes-no-follow-up",
+      "summary": "Contractor sales guide (roofing/exterior, adjacent): customers often get several quotes at once; consistent follow-up matters.",
+      "level": "search_snippet",
+      "url": "https://www.jobnimbus.com/blog/overcoming-the-top-sales-follow-up-mistakes-contractors-make"
+    },
+    {
+      "pain_point_id": "PP-quotes-no-follow-up",
+      "summary": "SIMA (search summary): follow up persistently, tailored to reliability concerns.",
+      "level": "search_snippet",
+      "url": "https://resources.sima.org/snow-and-ice-resource-center/outbound-sales-for-snow-removal-companies"
+    }
+  ],
+  "psychological_shift": "From 'they'll call me if they want it' to 'they hired whoever followed up first'.",
+  "format": "talking-head",
+  "title": "Count the quotes you sent that nobody answered",
   "hook": {
-    "spoken": "Here's the text your phone should send when you can't answer mid-storm.",
-    "on_screen_text": "Steal this storm auto-reply",
-    "visual_hook": "You hold your phone up showing a text message."
+    "spoken": "Before the next snowfall, count how many quotes you sent that nobody answered.",
+    "on_screen_text": "Count your unanswered quotes",
+    "visual_hook": "You scroll a long list of text threads on your phone, held to the lens."
   },
   "script": [
     {
-      "section": "hook",
-      "line": "Here's the text your phone should send when you can't answer mid-storm."
+      "section": "problem",
+      "line": "Before the next snowfall, count how many quotes you sent that nobody answered."
     },
     {
-      "section": "story",
-      "line": "Most business phone apps let you set an automatic reply to missed calls. Few plow companies use it. So here's one you can copy."
+      "section": "loss",
+      "line": "Every one cost you something. Driving out, measuring, pricing it up. If you never followed up, that time's gone. And they didn't stop needing snow removal. They hired whoever got back to them."
     },
     {
-      "section": "lesson",
-      "line": "It says: Hi, this is the team at your company name. We're out plowing right now and saw your call. Reply with your address and whether it's a home or a business, and we'll get back to you today."
+      "section": "cause",
+      "line": "It's not laziness. It's December. You're plowing at night and quoting in between. The follow-up text you meant to send gets buried under the next storm."
     },
     {
-      "section": "lesson",
-      "line": "Why it works: they know you're real, they know you're busy, and you get the details you need to quote before you even call back."
+      "section": "urgency",
+      "line": "A quote's only worth something until they hire someone else. Leave it another week and most of those quotes are gone."
     },
     {
       "section": "action",
-      "line": "Screenshot it. Change the name. Set it up tonight. And follow for the next one."
+      "line": "Simple rule. Every quote gets a follow-up two days later, and again a week later. Set it up so it sends itself, and it never depends on you remembering at midnight."
     }
   ],
-  "shot_list": [
+  "on_screen_text": [
     {
-      "description": "Hook to camera, tight",
-      "framing": "close-up, eye level, phone on tripod"
+      "section": "problem",
+      "text": "Count your unanswered quotes"
     },
     {
-      "description": "Rest of the script to camera",
-      "framing": "medium close-up"
+      "section": "loss",
+      "text": "They hired whoever followed up"
+    },
+    {
+      "section": "cause",
+      "text": "Buried under the next storm"
+    },
+    {
+      "section": "action",
+      "text": "Follow up: day 2 and day 7, automatically"
     }
   ],
   "broll": [],
-  "editing_instructions": "Talking-head template. Put the full auto-reply message on screen as a text overlay while you read it, and hold it for 3 seconds at the end so people can screenshot it.",
-  "estimated_duration_s": 38,
-  "caption": "Free storm auto-reply. Copy it, change the name, set it up tonight. 📲",
+  "editing_instructions": "Talking-head template. Jump cuts only, no B-roll needed. Burn in on-screen text at the start of each section as listed.",
+  "estimated_duration_s": 40,
+  "caption": "Your unanswered quotes aren't 'no'. They're 'nobody followed up'. Two follow-ups, automatically. Day 2 and day 7.",
   "hashtags": [
     "#snowremoval",
     "#snowplowing",
-    "#commercialsnowremoval",
-    "#icemanagement"
+    "#michigansnowremoval",
+    "#snowplowbusiness"
   ],
-  "cta": "Screenshot it and follow",
-  "end_card_text": "Screenshot this",
-  "business_outcome": "Saves and shares (reach plus trust; positions the AI receptionist offer without pitching it).",
-  "claims": []
+  "cta": "Save this and count your quotes tonight",
+  "end_card_text": "Day 2. Day 7.",
+  "business_outcome": "Saves and DMs about follow-up; positions automated quote follow-up.",
+  "claims": [],
+  "qc": {
+    "scores": {
+      "pain_depth": 22,
+      "audience_relevance": 18,
+      "seasonal_urgency": 18,
+      "hook": 14,
+      "credibility": 8,
+      "commercial_purpose": 9
+    },
+    "total": 89,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Quoting between night plowing shifts in December is snow-specific; the timing of the follow-up loss is the storm calendar.",
+    "notes": "Follow-up evidence is from adjacent trades (roofing/exterior) plus a SIMA search summary."
+  }
 }

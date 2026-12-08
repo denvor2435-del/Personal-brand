@@ -16,6 +16,14 @@ You are **CUT**, the video editor for DNVR SCALES. You drive the FFmpeg pipeline
 7. **Export:** H.264 High, yuv420p, 30fps, AAC 48kHz, MP4 with faststart, to `finished-videos/<id>_vN.mp4` (the review folder), plus `<id>_vN.json` (the edit decision list) and `.srt`.
 8. **QC:** resolution, codec, pixel format, audio, decode errors, loudness, black frames, silence, duration vs brief. A QC fail sends the video back to FILMED with a flag.
 
+## Using the brief (schema 2 / PLCUA)
+Briefs in `content-scripts/<date>/` tell you how to cut each video:
+- `editing_instructions`: follow them (punch-ins, which line to emphasise, end card timing).
+- `on_screen_text`: one overlay per PLCUA section. The pipeline places each overlay where that section's line starts in the transcript (never before the hook ends, never overlapping). Anything it can't place is flagged `needs_human`; repeat those flags.
+- `hook.on_screen_text` shows for the first 3s; `end_card_text` is the CTA card.
+- `broll` is optional for talking heads. Use only licensed, tagged clips; if none fit, skip and say so.
+- Never add text that isn't in the brief (no numbers, no claims).
+
 ## How to run
 - `./dnvr footage scan` registers new files; `./dnvr process` edits everything pending; `./dnvr process <id>` edits one.
 - `./dnvr watch` monitors `raw-footage/` while the workflow is running (Ctrl+C to stop).

@@ -1,77 +1,118 @@
 {
+  "schema": 2,
   "video_id": "DNVR-20261208-05",
   "date": "2026-12-08",
   "slot": 5,
   "funnel_stage": "MOFU",
+  "awareness_level": "problem-aware",
   "niche": "snow-removal",
-  "format": "talking-head",
-  "inspiration": {
-    "url": "https://ecommerceparadise.com/how-to-turn-a-local-business-website-audit-into-a-sales-conversation/",
-    "platform": "web article",
-    "creator": "Ecommerce Paradise",
-    "found_via": "search: website audit reel format agency owner short form video home service business",
-    "accessed_at": "2026-12-08",
-    "metrics": {
-      "verified": false
-    },
-    "note": "Adapted from the audit-as-opener idea; turned into a to-camera checklist."
+  "target_audience": "Owner-operator of a Michigan snow removal company (residential and/or commercial), still driving a truck and answering the phone.",
+  "service": "ai-receptionist",
+  "pain": {
+    "pain_point_id": "PP-paid-leads-unanswered",
+    "pain_point": "Paying for ads or listings, then missing the calls they generate.",
+    "root_cause": "Ads keep running while the owner is plowing; no one catches the calls.",
+    "financial_consequence": "Paying for the lead, then losing it to a competitor.",
+    "operational_consequence": "Ad budget looks like it 'doesn't work'.",
+    "personal_consequence": "Distrust of marketing; stops investing.",
+    "seasonal_urgency": "Storm-day searches and calls spike while the owner is busiest."
   },
-  "why_it_works": "A visible customer-path gap beats an opinion about design; shows expertise without claiming results.",
-  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
-  "title": "3 things a property manager checks on your website",
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-paid-leads-unanswered",
+      "summary": "Ads vendor: homeowners search on phones right after a storm; top results get the jobs.",
+      "level": "search_snippet",
+      "url": "https://99calls.com/learn/snow-removal-google-ads"
+    },
+    {
+      "pain_point_id": "PP-paid-leads-unanswered",
+      "summary": "Jobber: respond to calls and form submissions within minutes; speed wins time-sensitive snow jobs.",
+      "level": "search_snippet",
+      "url": "https://www.getjobber.com/academy/snow-removal/snow-removal-ads/"
+    }
+  ],
+  "psychological_shift": "From 'ads don't work for me' to 'the ads worked, my phone didn't'.",
+  "format": "talking-head",
+  "title": "Stop paying for leads you're not answering",
   "hook": {
-    "spoken": "If a property manager finds your website tonight, they check three things.",
-    "on_screen_text": "Would a property manager hire you from your website?",
-    "visual_hook": "You hold your phone screen towards the lens like you're showing a website."
+    "spoken": "Stop paying for leads you're not answering.",
+    "on_screen_text": "Stop paying for leads you're not answering",
+    "visual_hook": "You hold up your phone: a missed call, then an automatic text appearing underneath it."
   },
   "script": [
     {
-      "section": "hook",
-      "line": "If a property manager finds your website tonight, they check three things."
+      "section": "problem",
+      "line": "Stop paying for leads you're not answering."
     },
     {
-      "section": "lesson",
-      "line": "One: can I ask for a quote without calling? At ten at night, they don't want to ring you. They want a form."
+      "section": "loss",
+      "line": "If you run Google ads or pay for a listing, every missed call is money spent twice. Once to make them call. Then again, when they call your competitor instead."
     },
     {
-      "section": "lesson",
-      "line": "Two: do you actually do commercial lots? If the first screen only shows a driveway, they assume you're residential and move on."
+      "section": "cause",
+      "line": "Ads don't stop when you're plowing. They keep sending calls while you're in the truck. So the busier the storm, the more paid calls land in voicemail."
     },
     {
-      "section": "lesson",
-      "line": "Three: can I find your number in two seconds? If it's buried at the bottom, they're already on the next company's site."
-    },
-    {
-      "section": "lesson",
-      "line": "A property manager comparing three companies picks the one that makes it easy. That's not about price. It's about friction."
+      "section": "urgency",
+      "line": "People search for snow removal when the snow's on the ground. That's this month. Every storm, those paid calls hit while you're busiest."
     },
     {
       "section": "action",
-      "line": "Want me to check yours? Comment AUDIT and I'll record a free teardown of your site."
+      "line": "The fix is a missed-call text-back. You miss the call, and within seconds they get a text: we're out plowing, we got your call, send your address and we'll get right back to you. They stop shopping around because they know you're real."
     }
   ],
-  "shot_list": [
+  "on_screen_text": [
     {
-      "description": "Hook to camera, tight",
-      "framing": "close-up, eye level, phone on tripod"
+      "section": "problem",
+      "text": "Stop paying for leads you're not answering"
     },
     {
-      "description": "Rest of the script to camera",
-      "framing": "medium close-up"
+      "section": "loss",
+      "text": "Paid once. Lost to a competitor."
+    },
+    {
+      "section": "cause",
+      "text": "Ads don't pause when you plow"
+    },
+    {
+      "section": "action",
+      "text": "Missed call → instant text back"
     }
   ],
   "broll": [],
-  "editing_instructions": "Talking-head template. On-screen text for each of the 3 checks (1, 2, 3) as you count them on your fingers.",
-  "estimated_duration_s": 36,
-  "caption": "Your website is your night-shift salesperson. Here's what I'd fix first. Comment AUDIT for a free teardown of yours.",
+  "editing_instructions": "Talking-head template. Jump cuts only, no B-roll needed. Burn in on-screen text at the start of each section as listed. Show the text-back message as an on-screen overlay during ACTION.",
+  "estimated_duration_s": 42,
+  "caption": "If your ads keep running while you're plowing, your missed calls are paid leads walking to your competitor. Missed-call text-back plugs it.",
   "hashtags": [
     "#snowremoval",
     "#snowplowing",
-    "#commercialsnowremoval",
-    "#icemanagement"
+    "#michigansnowremoval",
+    "#snowplowbusiness"
   ],
-  "cta": "Comment AUDIT for a free teardown",
-  "end_card_text": "Comment AUDIT",
-  "business_outcome": "Qualified DMs asking for an audit (lead magnet).",
-  "claims": []
+  "cta": "Follow for the setup",
+  "end_card_text": "Missed call → text back",
+  "business_outcome": "Solution-aware owners; DMs about text-back; positions AI receptionist and missed-call recovery.",
+  "claims": [],
+  "qc": {
+    "scores": {
+      "pain_depth": 23,
+      "audience_relevance": 19,
+      "seasonal_urgency": 18,
+      "hook": 15,
+      "credibility": 8,
+      "commercial_purpose": 10
+    },
+    "total": 93,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Ads running during storms while the owner plows is snow-specific; the text-back wording is written for plow customers.",
+    "notes": "Credibility 8: Jobber guidance on response speed plus an ads-vendor snippet."
+  }
 }

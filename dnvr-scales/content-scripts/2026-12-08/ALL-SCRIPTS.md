@@ -1,192 +1,201 @@
 # Today's 8 scripts · Tue 8 Dec 2026 · all talking heads
 
-Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
+For: owner-operators of snow removal companies, Michigan first. Every video shows one loss and points to one DNVRLEADS service.
 
-**Film today:** 17:00–20:30 UK (between your dial blocks). Not during 14:00–16:00 or 21:00–23:00.
-**Kit:** phone on a tripod, light facing you, mic. That's it: no B-roll, whiteboard or screen recording.
+**Film:** 17:00–20:30 UK (between dial blocks). Never 14:00–16:00 or 21:00–23:00.
+**Kit:** phone on tripod, light facing you, mic. Say only the bold-section text; the rest is for editing.
 
----
-
-## 1. Your phone rings loudest when you can't answer it
-**TOFU** · ~45s · `DNVR-20261208-01`
-
-**Visual hook:** You hold your phone up to the lens, screen lit with a missed call.
-**On screen:** The storm paradox
-
-**HOOK:** Your phone rings the most when you physically can't answer it.
-
-**STORY:** Think about it. Nobody calls a snow removal company on a sunny Tuesday. They call at night, mid-storm, when the lot's already covered. And where are you? In the truck. Plowing.
-
-**LESSON:** So the busiest hour for new business is the exact hour you're least able to take it. That's not a you problem. That's how this business is built. But it means the company that wins the job usually isn't the best one. It's the one that answered.
-
-**ACTION:** So before the next storm, ask yourself one question. When I can't pick up, what happens to that call? If the answer is voicemail, follow me. I'll show you what to do about it.
-
-**Editing:** Talking-head template. Jump cuts only. Punch-in zoom on 'It's the one that answered.'
-
-**Caption:** Nobody calls a plow company on a sunny day. They call mid-storm, while you're in the truck. What happens to those calls? #snowremoval #snowplowing #commercialsnowremoval #icemanagement
-
-**CTA:** Follow for the fix
+| # | Funnel | Service | Title | QC |
+|---|---|---|---|---|
+| 1 | TOFU | Lead generation | Your truck payments don't stop when the snow does | 90 |
+| 2 | TOFU | AI receptionist and missed-call recovery | The worst time to miss a call is when it's snowing | 93 |
+| 3 | TOFU | Lead generation | If your customers are all over town, your route is eating your profit | 88 |
+| 4 | TOFU | AI receptionist and missed-call recovery | If you got sick for a week in January, who answers your phone? | 87 |
+| 5 | MOFU | AI receptionist and missed-call recovery | Stop paying for leads you're not answering | 93 |
+| 6 | MOFU | Website and quote funnel | Try getting a quote from your own website tonight | 88 |
+| 7 | MOFU | Automated quote follow-up | Count the quotes you sent that nobody answered | 89 |
+| 8 | BOFU | AI receptionist and missed-call recovery | 'I don't want a robot answering my phone.' Fair. Here's the thing. | 90 |
 
 ---
 
-## 2. Why a guy in England is studying American snow plow companies
-**TOFU** · ~38s · `DNVR-20261208-02`
+## 1. Your truck payments don't stop when the snow does
+**TOFU** · Lead generation · ~34s · QC 90/100 · `DNVR-20261208-01`
 
-**Visual hook:** You, to camera, with a grey English sky through the window behind you.
-**On screen:** Why is a UK guy studying US snow plowing?
+**Visual hook:** You hold up a truck payment statement (or your banking app) to the lens.
 
-**HOOK:** You're probably wondering why a guy in England cares about your snow.
+**PROBLEM:** Your truck payments don't stop when the snow does.
 
-**STORY:** I'm building a lead generation agency from scratch, and I picked snow removal and plowing companies in the US. Not because it's glamorous. Because when I looked at how these businesses get work, I saw something odd.
+**LOSS:** The loan, the plow, the insurance. They come out every month. If your trucks could have done more on the last storm, that extra work is gone. You can't sell yesterday's snow.
 
-**LESSON:** The work is brutal, the trucks are expensive, and the window to win contracts is short. But a lot of the marketing I see is a phone number, a Facebook page and hope. The service is serious. The way it gets sold often isn't.
+**CAUSE:** Most routes get built from referrals and whoever called last year. That fills a route once. It doesn't fill the gaps when they open up.
 
-**ACTION:** I'm documenting all of it here: what I learn, what I get wrong, and what actually brings in work. If you run a plow company, follow along and tell me where I'm wrong.
+**URGENCY:** It's December. Every storm this winter comes once. Spare capacity on that storm is revenue you never get back.
 
-**Editing:** Talking-head template. Film it somewhere that looks like the UK (window, street behind you). Punch-in on 'The service is serious.'
+**ACTION:** So ask yourself one thing. On the last snow, how many more stops could your truck have done? That gap is what you're losing.
 
-**Caption:** Building a lead gen agency from the UK for US snow removal companies. Documenting all of it. Tell me where I'm wrong 👇 #snowremoval #snowplowing #commercialsnowremoval #icemanagement
+**On screen:** Truck payments don't stop when the snow does · You can't sell yesterday's snow · Every storm comes once · How many more stops could you have done?
 
-**CTA:** Follow along, and tell me where I'm wrong
-
----
-
-## 3. Heavy winter? Your seasonal contracts might be costing you
-**TOFU** · ~34s · `DNVR-20261208-03`
-
-**Visual hook:** You hold up two fingers, one for each contract type.
-**On screen:** Seasonal vs per-push: who wins in a big winter?
-
-**HOOK:** If you sold mostly seasonal contracts, a big winter can hurt you.
-
-**STORY:** Here's the trade-off every plow owner knows. A seasonal contract gives you guaranteed money no matter what falls. Per-push pays you every time you go out.
-
-**LESSON:** In a light winter, seasonal looks genius. In a heavy one, you're running trucks, fuel and crews over and over for the same flat price. Even the beginner guides to this business warn that flat-rate operators can lose money in big snow years. Neither model is wrong. Having only one is the risk.
-
-**ACTION:** So which do you sell more of, seasonal or per-push? Tell me in the comments. I want to know how owners actually split it.
-
-**Editing:** Talking-head template. On-screen text: SEASONAL on the left, PER-PUSH on the right as you say each one.
-
-**Caption:** Seasonal contract or per-push? In a heavy winter one of them gets expensive. How do you split it? 👇 #snowremoval #snowplowing #commercialsnowremoval #icemanagement
-
-**CTA:** Comment: seasonal or per-push?
+**Caption:** Your fixed costs run every month. Your revenue only runs when the route is full. How many more stops could your truck have done on the last snow?
+**CTA / end card:** How many more stops?
+**Note:** Credibility 8: SIMA cash-flow point seen only as a search summary; no numbers used.
 
 ---
 
-## 4. It's 2am, it's snowing, and your phone won't stop
-**TOFU** · ~20s · `DNVR-20261208-04`
+## 2. The worst time to miss a call is when it's snowing
+**TOFU** · AI receptionist and missed-call recovery · ~35s · QC 93/100 · `DNVR-20261208-02`
 
-**Visual hook:** Dim room, your face lit only by a phone screen.
-**On screen:** 2am. Snowing. Phone won't stop.
+**Visual hook:** You hold your phone to the lens showing a stack of missed-call notifications (blur numbers).
 
-**HOOK:** It's 2am, it's snowing, and your phone won't stop ringing.
+**PROBLEM:** The worst time to miss a call is when it's snowing.
 
-**STORY:** You're three lots in. Two calls you couldn't take. One voicemail you'll never listen to.
+**LOSS:** That's when people need you right now. Driveway buried. Car stuck. Lot needs salting before opening. If you don't answer, they don't wait. They call the next name on Google. And that customer could have been yours every storm for years.
 
-**STORY:** By the morning, that property manager has already booked someone else.
+**CAUSE:** You're not ignoring them. You're in the cab with both hands busy. The hour the calls come in is the hour you can't pick up.
 
-**LESSON:** Not because they were better than you. Because they answered.
+**URGENCY:** The next storm brings the same calls, at the same time, while you're in the same seat.
 
-**ACTION:** If you've lived this night, follow. I'm going to show you how to stop losing those calls.
+**ACTION:** After the next snow, open your call log. Count the missed calls you never got back to. That's your leak.
 
-**Editing:** Talking-head template. Film it as a quiet, late-night confession: low light, phone close to your face. Caption every line.
+**On screen:** Worst time to miss a call: when it's snowing · They don't wait. They call the next name. · Both hands on the plow · Count your missed calls after the next snow
 
-**Caption:** Every plow owner knows this night. 🌨️📞 #snowremoval #snowplowing #commercialsnowremoval #icemanagement
-
-**CTA:** Follow if you've lived this
-
----
-
-## 5. 3 things a property manager checks on your website
-**MOFU** · ~36s · `DNVR-20261208-05`
-
-**Visual hook:** You hold your phone screen towards the lens like you're showing a website.
-**On screen:** Would a property manager hire you from your website?
-
-**HOOK:** If a property manager finds your website tonight, they check three things.
-
-**LESSON:** One: can I ask for a quote without calling? At ten at night, they don't want to ring you. They want a form.
-
-**LESSON:** Two: do you actually do commercial lots? If the first screen only shows a driveway, they assume you're residential and move on.
-
-**LESSON:** Three: can I find your number in two seconds? If it's buried at the bottom, they're already on the next company's site.
-
-**LESSON:** A property manager comparing three companies picks the one that makes it easy. That's not about price. It's about friction.
-
-**ACTION:** Want me to check yours? Comment AUDIT and I'll record a free teardown of your site.
-
-**Editing:** Talking-head template. On-screen text for each of the 3 checks (1, 2, 3) as you count them on your fingers.
-
-**Caption:** Your website is your night-shift salesperson. Here's what I'd fix first. Comment AUDIT for a free teardown of yours. #snowremoval #snowplowing #commercialsnowremoval #icemanagement
-
-**CTA:** Comment AUDIT for a free teardown
+**Caption:** The calls come in when you physically can't pick up. Count your missed calls after the next snow. That's the leak.
+**CTA / end card:** Count your missed calls
+**Note:** Credibility 8: evidence is vendor and trade-press snippets; script makes no numeric claims.
 
 ---
 
-## 6. The 3 places your storm leads leak
-**MOFU** · ~34s · `DNVR-20261208-06`
+## 3. If your customers are all over town, your route is eating your profit
+**TOFU** · Lead generation · ~36s · QC 88/100 · `DNVR-20261208-03`
 
-**Visual hook:** You hold up three fingers.
-**On screen:** 3 leaks in your storm leads
+**Visual hook:** You pull up a map on your phone covered in scattered pins and show it to the lens.
 
-**HOOK:** You're not short of storm leads. You're leaking them in three places.
+**PROBLEM:** If your customers are spread across the whole town, your route is eating your profit.
 
-**LESSON:** Leak one: the unanswered call. They ring once, hit voicemail, and ring the next company. Most people don't leave a message.
+**LOSS:** Every mile between stops is fuel, wear and time nobody pays you for. Say you lose ten minutes driving between each stop. Across a full route, that's jobs you could have done but spent driving instead.
 
-**LESSON:** Leak two: no text back. If you can't answer, a quick automatic text saying you got their call and when you'll reply keeps them from calling around.
+**CAUSE:** It happens when customers come from anywhere. A referral here, a Facebook post there. You take whoever calls, wherever they are.
 
-**LESSON:** Leak three: no way to ask online. Some buyers would rather fill in a form at night than call. If your site doesn't let them, they find a site that does.
+**URGENCY:** In a storm, drive time is the most expensive time you've got. And it costs you again on every storm this winter.
 
-**ACTION:** Plug the cheapest one first: the text back. Save this, and check all three before the next storm.
+**ACTION:** Pull up your route tonight. Circle the streets where you've already got two or three customers. That's where your next customers should come from.
 
-**Editing:** Talking-head template. Count the leaks on your fingers. On-screen text LEAK 1 / LEAK 2 / LEAK 3.
+**On screen:** Your route is eating your profit · Example: 10 min between stops, every stop · Customers from anywhere · Fill streets, not the map
 
-**Caption:** Not a lead problem. A leak problem. Save this and check all 3 before the next storm 🪣 #snowremoval #snowplowing #commercialsnowremoval #icemanagement
-
-**CTA:** Save this for the next storm
-
----
-
-## 7. Copy my storm auto-reply text
-**MOFU** · ~38s · `DNVR-20261208-07`
-
-**Visual hook:** You hold your phone up showing a text message.
-**On screen:** Steal this storm auto-reply
-
-**HOOK:** Here's the text your phone should send when you can't answer mid-storm.
-
-**STORY:** Most business phone apps let you set an automatic reply to missed calls. Few plow companies use it. So here's one you can copy.
-
-**LESSON:** It says: Hi, this is the team at your company name. We're out plowing right now and saw your call. Reply with your address and whether it's a home or a business, and we'll get back to you today.
-
-**LESSON:** Why it works: they know you're real, they know you're busy, and you get the details you need to quote before you even call back.
-
-**ACTION:** Screenshot it. Change the name. Set it up tonight. And follow for the next one.
-
-**Editing:** Talking-head template. Put the full auto-reply message on screen as a text overlay while you read it, and hold it for 3 seconds at the end so people can screenshot it.
-
-**Caption:** Free storm auto-reply. Copy it, change the name, set it up tonight. 📲 #snowremoval #snowplowing #commercialsnowremoval #icemanagement
-
-**CTA:** Screenshot it and follow
+**Caption:** Customers scattered across town = paid-for trucks driving, not plowing. Circle the streets you already serve. That's where your next customers come from.
+**CTA / end card:** Fill streets, not the map
+**Note:** Credibility 7: no external source; the drive-time figure is a hypothetical labelled 'say' on camera and 'Example' on screen. Validate on calls.
 
 ---
 
-## 8. I'll audit your snow removal website for free
-**BOFU** · ~30s · `DNVR-20261208-08`
+## 4. If you got sick for a week in January, who answers your phone?
+**TOFU** · AI receptionist and missed-call recovery · ~39s · QC 87/100 · `DNVR-20261208-04`
 
-**Visual hook:** You point straight at the lens.
-**On screen:** Free website audit for plow companies
+**Visual hook:** You put your phone face-down on the table and slide it away from you.
 
-**HOOK:** If you run a snow removal company, I'll audit your website for free.
+**PROBLEM:** If you got sick for a week in January, who answers your phone?
 
-**STORY:** Here's how it works. You send me your website. I record a short video going through it the way a property manager or homeowner would, mid-storm, on their phone.
+**LOSS:** Not who plows. Who answers. Because the calls don't stop. New customers, regulars asking when you're coming, property managers chasing you. Every one that goes to voicemail is someone deciding whether to wait or call somebody else.
 
-**LESSON:** I'll show you exactly where people drop off: where they can't find your number, where they can't ask for a quote, where they can't tell you do commercial work. No pitch in the video. Just what I'd fix.
+**CAUSE:** In most owner-run snow businesses, the phone is the owner. Sales, scheduling and service all run through one person who's also driving the truck.
 
-**ACTION:** Comment AUDIT or send me the word AUDIT, and I'll send yours over.
+**URGENCY:** Winter's the worst time for that to break. One bad week mid-season and you feel it for the rest of the year.
 
-**Editing:** Direct-response template (talking head, bold captions). End card 'DM me AUDIT' held 3.5s.
+**ACTION:** Be honest. If you couldn't touch your phone for three days, what would happen to the business? If that answer scares you, that's the problem to fix first.
 
-**Caption:** Free website audit for snow removal and plow companies. Comment or DM AUDIT. I'll record a teardown of your site. No pitch. #snowremoval #snowplowing #commercialsnowremoval #icemanagement
+**On screen:** Sick for a week in January. Who answers? · The phone is the owner · 3 days without your phone. What happens?
 
-**CTA:** Comment or DM AUDIT
+**Caption:** In a lot of snow businesses, the phone IS the owner. What happens to yours if you can't touch it for 3 days?
+**CTA / end card:** What would happen?
+**Note:** Credibility 7: owner-dependence is mostly a founder hypothesis plus vendor framing. Test it on your next calls.
+
+---
+
+## 5. Stop paying for leads you're not answering
+**MOFU** · AI receptionist and missed-call recovery · ~42s · QC 93/100 · `DNVR-20261208-05`
+
+**Visual hook:** You hold up your phone: a missed call, then an automatic text appearing underneath it.
+
+**PROBLEM:** Stop paying for leads you're not answering.
+
+**LOSS:** If you run Google ads or pay for a listing, every missed call is money spent twice. Once to make them call. Then again, when they call your competitor instead.
+
+**CAUSE:** Ads don't stop when you're plowing. They keep sending calls while you're in the truck. So the busier the storm, the more paid calls land in voicemail.
+
+**URGENCY:** People search for snow removal when the snow's on the ground. That's this month. Every storm, those paid calls hit while you're busiest.
+
+**ACTION:** The fix is a missed-call text-back. You miss the call, and within seconds they get a text: we're out plowing, we got your call, send your address and we'll get right back to you. They stop shopping around because they know you're real.
+
+**On screen:** Stop paying for leads you're not answering · Paid once. Lost to a competitor. · Ads don't pause when you plow · Missed call → instant text back
+
+**Caption:** If your ads keep running while you're plowing, your missed calls are paid leads walking to your competitor. Missed-call text-back plugs it.
+**CTA / end card:** Missed call → text back
+**Note:** Credibility 8: Jobber guidance on response speed plus an ads-vendor snippet.
+
+---
+
+## 6. Try getting a quote from your own website tonight
+**MOFU** · Website and quote funnel · ~38s · QC 88/100 · `DNVR-20261208-06`
+
+**Visual hook:** You open your phone browser, type a website address and show the lens.
+
+**PROBLEM:** Try getting a quote from your own website. On your phone.
+
+**LOSS:** If it takes more than a few taps, or the only option is calling, you lose everyone who'd rather not call. And you never know they were there.
+
+**CAUSE:** Most snow company websites were built like a business card. A number and some photos. Not built to take a quote request at eleven at night, while you're plowing.
+
+**URGENCY:** People look for snow removal when the snow's on the ground. That's now.
+
+**ACTION:** So do the test tonight. If you can't request a quote in under a minute, neither can your customers.
+
+**On screen:** Get a quote from your own website. On your phone. · Built like a business card · Snow search happens now · Can you request a quote in under a minute?
+
+**Caption:** The 1-minute test: open your own website on your phone and try to get a quote. If you can't, neither can your customers.
+**CTA / end card:** The 1-minute test
+**Note:** Website problems are common to other trades; kept niche-specific through storm-night timing and plowing. Pain depth 21 for that reason.
+
+---
+
+## 7. Count the quotes you sent that nobody answered
+**MOFU** · Automated quote follow-up · ~40s · QC 89/100 · `DNVR-20261208-07`
+
+**Visual hook:** You scroll a long list of text threads on your phone, held to the lens.
+
+**PROBLEM:** Before the next snowfall, count how many quotes you sent that nobody answered.
+
+**LOSS:** Every one cost you something. Driving out, measuring, pricing it up. If you never followed up, that time's gone. And they didn't stop needing snow removal. They hired whoever got back to them.
+
+**CAUSE:** It's not laziness. It's December. You're plowing at night and quoting in between. The follow-up text you meant to send gets buried under the next storm.
+
+**URGENCY:** A quote's only worth something until they hire someone else. Leave it another week and most of those quotes are gone.
+
+**ACTION:** Simple rule. Every quote gets a follow-up two days later, and again a week later. Set it up so it sends itself, and it never depends on you remembering at midnight.
+
+**On screen:** Count your unanswered quotes · They hired whoever followed up · Buried under the next storm · Follow up: day 2 and day 7, automatically
+
+**Caption:** Your unanswered quotes aren't 'no'. They're 'nobody followed up'. Two follow-ups, automatically. Day 2 and day 7.
+**CTA / end card:** Day 2. Day 7.
+**Note:** Follow-up evidence is from adjacent trades (roofing/exterior) plus a SIMA search summary.
+
+---
+
+## 8. 'I don't want a robot answering my phone.' Fair. Here's the thing.
+**BOFU** · AI receptionist and missed-call recovery · ~40s · QC 90/100 · `DNVR-20261208-08`
+
+**Visual hook:** You hold up a phone with a call ringing and let it go to voicemail.
+
+**PROBLEM:** You don't want a robot answering your phone. Fair enough.
+
+**LOSS:** But right now, when you're plowing, nobody answers. It goes to voicemail. And plenty of people don't leave a message. They just call the next company.
+
+**CAUSE:** So the real choice isn't a robot or you. It's something answering, or nothing.
+
+**URGENCY:** Every storm this winter, the calls come in while you're in the truck.
+
+**ACTION:** Here's what we set up at DNVR Leads. When you can't pick up, it answers, checks they're in your service area, takes their address and what they need, and texts you the details. You call back the ones worth calling. DM me the word RECEPTION and I'll show you how it would work for your business.
+
+**On screen:** "I don't want a robot answering my phone" · Something answering, or nothing · DM RECEPTION
+
+**Caption:** No AI pretending to be you. Just something that answers when you're plowing, checks the address is in your area, and texts you the details. DM RECEPTION.
+**CTA / end card:** DM me RECEPTION
+**Note:** Claim 'plenty of people don't leave a message' is general and unsourced; kept soft (no number). Confirm you can deliver service-area checks before posting.

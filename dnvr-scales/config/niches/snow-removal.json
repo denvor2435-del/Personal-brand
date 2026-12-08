@@ -4,12 +4,24 @@
   "short_name": "snow removal companies",
   "status": "active",
   "audience": {
-    "who": "Owners of US snow removal, commercial snow plowing, ice management and landscaping companies (often landscapers who plow in winter).",
+    "who": "Owner-operated snow removal and landscaping companies offering residential or commercial snow removal (owner still runs a truck and answers the phone).",
     "company_size": "Owner-operators to 50-truck operations; owner still involved in sales.",
-    "regions": ["Midwest", "Northeast", "Mountain states"],
-    "time_zones": ["America/Chicago", "America/New_York"],
+    "regions": [
+      "Michigan (initial focus)",
+      "Midwest",
+      "Northeast"
+    ],
+    "time_zones": [
+      "America/Detroit",
+      "America/Chicago"
+    ],
     "decision_maker": "Owner / operations manager",
-    "buyers_they_sell_to": "Commercial property managers, HOAs, retail plazas, medical offices, industrial sites; residential driveways for smaller operators."
+    "buyers_they_sell_to": "Commercial property managers, HOAs, retail plazas, medical offices, industrial sites; residential driveways for smaller operators.",
+    "initial_market": {
+      "state": "Michigan",
+      "time_zone": "America/Detroit",
+      "note": "Most of Michigan is Eastern time; four western Upper Peninsula counties (Gogebic, Iron, Dickinson, Menominee) are Central."
+    }
   },
   "pain_points_to_validate": [
     "Seasonal revenue: income swings between winter (snow) and summer (landscaping).",
@@ -20,7 +32,23 @@
     "Per-push vs seasonal vs per-event pricing confuses buyers and invites price shopping."
   ],
   "_pain_points_note": "These are hypotheses for content and research calls, not facts. Never present them as statistics. Replace with the owners' own words from calls.",
-  "keyword_bank": ["property manager", "seasonal contract", "per push", "salting", "ice management", "slip and fall", "bid season", "HOA", "retail lot", "storm", "crew", "trucks sitting idle", "landscaping off-season", "word of mouth", "RFP"],
+  "keyword_bank": [
+    "property manager",
+    "seasonal contract",
+    "per push",
+    "salting",
+    "ice management",
+    "slip and fall",
+    "bid season",
+    "HOA",
+    "retail lot",
+    "storm",
+    "crew",
+    "trucks sitting idle",
+    "landscaping off-season",
+    "word of mouth",
+    "RFP"
+  ],
   "seasonality": {
     "peak": "November to March (service delivery)",
     "selling_window": "Late summer to autumn for commercial contracts (validate on calls)",
@@ -28,8 +56,18 @@
   },
   "facts": [],
   "_facts_note": "Only numbers with a named source go here, e.g. {\"say\": \"...\", \"source\": \"...\", \"url\": \"...\", \"checked\": \"YYYY-MM-DD\"}. Scripts may only use numbers from this list or the founder's own scoreboard.",
-  "offer_angle": "Win more commercial contracts and fill the landscaping off-season: ads to property managers + AI that answers and qualifies every enquiry, even mid-storm.",
+  "offer_angle": "Stop losing customers, contracts and revenue this winter: lead generation, AI receptionist and missed-call recovery, website and quote funnel, quote follow-up, customer reactivation.",
   "guarantee": null,
   "competitor_creators_to_study": [],
-  "_competitors_note": "VIRAL fills this with real accounts it has verified exist (handle + URL)."
+  "_competitors_note": "VIRAL fills this with real accounts it has verified exist (handle + URL).",
+  "service_types_to_understand": [
+    "Residential snow removal",
+    "Commercial snow removal",
+    "Per-push contracts",
+    "Seasonal contracts",
+    "Per-inch / per-event",
+    "Emergency snow removal",
+    "De-icing and salting",
+    "Landscapers offering winter services"
+  ]
 }

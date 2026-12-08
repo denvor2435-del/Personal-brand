@@ -1,68 +1,117 @@
 {
+  "schema": 2,
   "video_id": "DNVR-20261208-03",
   "date": "2026-12-08",
   "slot": 3,
   "funnel_stage": "TOFU",
+  "awareness_level": "unaware",
   "niche": "snow-removal",
-  "format": "talking-head",
-  "inspiration": {
-    "url": "https://durable.com/guides/how-to-start-a-snow-removal-business",
-    "platform": "web article",
-    "creator": "Durable",
-    "found_via": "search: snow removal business owner viral reel tiktok commercial plowing contracts",
-    "accessed_at": "2026-12-08",
-    "metrics": {
-      "verified": false
-    }
+  "target_audience": "Owner-operator of a Michigan snow removal company (residential and/or commercial), still driving a truck and answering the phone.",
+  "service": "lead-generation",
+  "pain": {
+    "pain_point_id": "PP-scattered-routes",
+    "pain_point": "Customers spread across the whole area: drive time eats the route.",
+    "root_cause": "Customers come from referrals and random enquiries, not targeted to dense areas.",
+    "financial_consequence": "Unpaid drive time, fuel and wear between stops; fewer jobs per storm.",
+    "operational_consequence": "Longer routes; later service; complaints.",
+    "personal_consequence": "Longer nights in the truck.",
+    "seasonal_urgency": "Drive time during a storm is the most expensive time of the year."
   },
-  "why_it_works": "Contract type is a live owner debate; taking a clear position invites comments from both sides.",
-  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
-  "title": "Heavy winter? Your seasonal contracts might be costing you",
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-scattered-routes",
+      "summary": "No source found today; logic-based and labelled hypothetical in scripts. Validate on calls.",
+      "level": "unverified"
+    }
+  ],
+  "psychological_shift": "From 'any customer is a good customer' to 'customers in the wrong place cost me money every storm'.",
+  "format": "talking-head",
+  "title": "If your customers are all over town, your route is eating your profit",
   "hook": {
-    "spoken": "If you sold mostly seasonal contracts, a big winter can hurt you.",
-    "on_screen_text": "Seasonal vs per-push: who wins in a big winter?",
-    "visual_hook": "You hold up two fingers, one for each contract type."
+    "spoken": "If your customers are spread across the whole town, your route is eating your profit.",
+    "on_screen_text": "Your route is eating your profit",
+    "visual_hook": "You pull up a map on your phone covered in scattered pins and show it to the lens."
   },
   "script": [
     {
-      "section": "hook",
-      "line": "If you sold mostly seasonal contracts, a big winter can hurt you."
+      "section": "problem",
+      "line": "If your customers are spread across the whole town, your route is eating your profit."
     },
     {
-      "section": "story",
-      "line": "Here's the trade-off every plow owner knows. A seasonal contract gives you guaranteed money no matter what falls. Per-push pays you every time you go out."
+      "section": "loss",
+      "line": "Every mile between stops is fuel, wear and time nobody pays you for. Say you lose ten minutes driving between each stop. Across a full route, that's jobs you could have done but spent driving instead."
     },
     {
-      "section": "lesson",
-      "line": "In a light winter, seasonal looks genius. In a heavy one, you're running trucks, fuel and crews over and over for the same flat price. Even the beginner guides to this business warn that flat-rate operators can lose money in big snow years. Neither model is wrong. Having only one is the risk."
+      "section": "cause",
+      "line": "It happens when customers come from anywhere. A referral here, a Facebook post there. You take whoever calls, wherever they are."
+    },
+    {
+      "section": "urgency",
+      "line": "In a storm, drive time is the most expensive time you've got. And it costs you again on every storm this winter."
     },
     {
       "section": "action",
-      "line": "So which do you sell more of, seasonal or per-push? Tell me in the comments. I want to know how owners actually split it."
+      "line": "Pull up your route tonight. Circle the streets where you've already got two or three customers. That's where your next customers should come from."
     }
   ],
-  "shot_list": [
+  "on_screen_text": [
     {
-      "description": "Hook to camera, tight",
-      "framing": "close-up, eye level, phone on tripod"
+      "section": "problem",
+      "text": "Your route is eating your profit"
     },
     {
-      "description": "Rest of the script to camera",
-      "framing": "medium close-up"
+      "section": "loss",
+      "text": "Example: 10 min between stops, every stop"
+    },
+    {
+      "section": "cause",
+      "text": "Customers from anywhere"
+    },
+    {
+      "section": "action",
+      "text": "Fill streets, not the map"
     }
   ],
   "broll": [],
-  "editing_instructions": "Talking-head template. On-screen text: SEASONAL on the left, PER-PUSH on the right as you say each one.",
-  "estimated_duration_s": 34,
-  "caption": "Seasonal contract or per-push? In a heavy winter one of them gets expensive. How do you split it? 👇",
+  "editing_instructions": "Talking-head template. Jump cuts only, no B-roll needed. Burn in on-screen text at the start of each section as listed. Label the drive-time line on screen as an example.",
+  "estimated_duration_s": 36,
+  "caption": "Customers scattered across town = paid-for trucks driving, not plowing. Circle the streets you already serve. That's where your next customers come from.",
   "hashtags": [
     "#snowremoval",
     "#snowplowing",
-    "#commercialsnowremoval",
-    "#icemanagement"
+    "#michigansnowremoval",
+    "#snowplowbusiness"
   ],
-  "cta": "Comment: seasonal or per-push?",
-  "end_card_text": "Seasonal or per-push?",
-  "business_outcome": "Comments from owners (an engagement signal and a conversation starter for DMs).",
-  "claims": []
+  "cta": "Fill streets, not the map. Follow for more",
+  "end_card_text": "Fill streets, not the map",
+  "business_outcome": "Owners rethinking where customers come from; positions location-specific lead generation.",
+  "claims": [
+    {
+      "claim": "Ten minutes driving between each stop",
+      "source": "Hypothetical example, labelled 'say' on camera and 'Example' on screen",
+      "hypothetical": true
+    }
+  ],
+  "qc": {
+    "scores": {
+      "pain_depth": 22,
+      "audience_relevance": 19,
+      "seasonal_urgency": 17,
+      "hook": 14,
+      "credibility": 7,
+      "commercial_purpose": 9
+    },
+    "total": 88,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Route density during storms is specific to plow routes; the action (circle streets you already plow) only makes sense for route-based snow work.",
+    "notes": "Credibility 7: no external source; the drive-time figure is a hypothetical labelled 'say' on camera and 'Example' on screen. Validate on calls."
+  }
 }

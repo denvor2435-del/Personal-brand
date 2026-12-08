@@ -86,6 +86,46 @@ def plan_broll(tpl, brief, words, duration, hook_s, end_s):
     return plan, bad
 
 
+def _norm_tokens(text):
+    return [re.sub(r"[^a-z0-9']", "", w.lower()) for w in text.split() if re.sub(r"[^a-z0-9']", "", w.lower())]
+
+
+def place_on_screen_text(brief, words, hook_s, end_s, hold=2.6):
+    """Time each schema-2 on_screen_text item to the moment its PLCUA section starts being spoken.
+    Returns (overlays [(start, end, text)], texts that couldn't be placed)."""
+    items = brief.get("on_screen_text") if isinstance(brief.get("on_screen_text"), list) else []
+    if not items:
+        return [], []
+    if not words:
+        return [], [o.get("text", "") for o in items]
+    spoken = [re.sub(r"[^a-z0-9']", "", w["word"].lower()) for w in words]
+    starts = {}
+    for part in brief.get("script", []):
+        sec = part.get("section")
+        if sec in starts:
+            continue
+        key = _norm_tokens(part.get("line", ""))[:3]
+        for i in range(len(spoken) - len(key) + 1):
+            if key and spoken[i:i + len(key)] == key:
+                starts[sec] = words[i]["start"]
+                break
+    out, missing, last_end = [], [], 0.0
+    for o in items:
+        t = starts.get(o.get("section"))
+        if t is None:
+            missing.append(o.get("text", ""))
+            continue
+        if o.get("section") == "problem" and o.get("text") == (brief.get("hook") or {}).get("on_screen_text"):
+            continue  # already shown as the hook overlay
+        t = max(t, hook_s, last_end)  # the hook overlay owns the opening seconds
+        if t >= end_s:
+            missing.append(o.get("text", ""))
+            continue
+        out.append((t, min(t + hold, end_s), o["text"]))
+        last_end = t + hold
+    return out, missing
+
+
 def _next_output(vid):
     paths.FINISHED.mkdir(parents=True, exist_ok=True)
     n = 1
@@ -241,8 +281,13 @@ def edit(vid, raw: Path, brief: dict, template_key=None):
     if cta_text and len(cta_text) > 60:
         cta_text = cta_text[:57].rsplit(" ", 1)[0] + "..."
         flags.append(("check", "CTA text was shortened for the end card: set brief.end_card_text for exact wording."))
+    overlays, missing = place_on_screen_text(brief, words, hook_s, end_s)
+    for m in missing:
+        flags.append(("needs_human", f"Place on-screen text manually: {m}"))
+    for a, b, t in overlays:
+        decisions.append({"type": "on_screen_text", "at": round(a, 2), "text": t})
     ass = work / "subs.ass"
-    subtitles.build(ass, tpl, brand, safe, words, cdur, hook_text, cta_text, cards)
+    subtitles.build(ass, tpl, brand, safe, words, cdur, hook_text, cta_text, cards, overlays)
 
     W, H = exp["width"], exp["height"]
     g = []

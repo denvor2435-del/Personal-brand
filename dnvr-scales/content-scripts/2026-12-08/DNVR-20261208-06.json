@@ -1,72 +1,118 @@
 {
+  "schema": 2,
   "video_id": "DNVR-20261208-06",
   "date": "2026-12-08",
   "slot": 6,
   "funnel_stage": "MOFU",
+  "awareness_level": "problem-aware",
   "niche": "snow-removal",
-  "format": "talking-head",
-  "inspiration": {
-    "url": "https://www.getjobber.com/academy/snow-removal/snow-removal-ads/",
-    "platform": "web article",
-    "creator": "Jobber",
-    "found_via": "search: snow removal companies lose leads missed calls during storms marketing",
-    "accessed_at": "2026-12-08",
-    "metrics": {
-      "verified": false
-    }
+  "target_audience": "Owner-operator of a Michigan snow removal company (residential and/or commercial), still driving a truck and answering the phone.",
+  "service": "website-funnel",
+  "pain": {
+    "pain_point_id": "PP-no-quote-path-website",
+    "pain_point": "Website can't take a quote request; visitors who won't call just leave.",
+    "root_cause": "Sites built as a business card (number + photos), not for capturing requests out of hours.",
+    "financial_consequence": "Invisible lost enquiries: the owner never knows they visited.",
+    "operational_consequence": "All enquiries forced onto the phone the owner can't answer.",
+    "personal_consequence": "Business looks less professional than it is.",
+    "seasonal_urgency": "Snow searches happen when snow is on the ground: now."
   },
-  "why_it_works": "Diagrams make an invisible problem visible; owners save it to come back to before the next storm.",
-  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
-  "title": "The 3 places your storm leads leak",
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-no-quote-path-website",
+      "summary": "Audit advice: a visible customer-path gap is harder for an owner to dismiss than design taste.",
+      "level": "search_snippet",
+      "url": "https://ecommerceparadise.com/how-to-turn-a-local-business-website-audit-into-a-sales-conversation/"
+    },
+    {
+      "pain_point_id": "PP-no-quote-path-website",
+      "summary": "Vendor: storm searches happen on phones.",
+      "level": "search_snippet",
+      "url": "https://99calls.com/learn/snow-removal-google-ads"
+    }
+  ],
+  "psychological_shift": "From 'my website's fine, people call me' to 'people who won't call are leaving without a trace'.",
+  "format": "talking-head",
+  "title": "Try getting a quote from your own website tonight",
   "hook": {
-    "spoken": "You're not short of storm leads. You're leaking them in three places.",
-    "on_screen_text": "3 leaks in your storm leads",
-    "visual_hook": "You hold up three fingers."
+    "spoken": "Try getting a quote from your own website. On your phone.",
+    "on_screen_text": "Get a quote from your own website. On your phone.",
+    "visual_hook": "You open your phone browser, type a website address and show the lens."
   },
   "script": [
     {
-      "section": "hook",
-      "line": "You're not short of storm leads. You're leaking them in three places."
+      "section": "problem",
+      "line": "Try getting a quote from your own website. On your phone."
     },
     {
-      "section": "lesson",
-      "line": "Leak one: the unanswered call. They ring once, hit voicemail, and ring the next company. Most people don't leave a message."
+      "section": "loss",
+      "line": "If it takes more than a few taps, or the only option is calling, you lose everyone who'd rather not call. And you never know they were there."
     },
     {
-      "section": "lesson",
-      "line": "Leak two: no text back. If you can't answer, a quick automatic text saying you got their call and when you'll reply keeps them from calling around."
+      "section": "cause",
+      "line": "Most snow company websites were built like a business card. A number and some photos. Not built to take a quote request at eleven at night, while you're plowing."
     },
     {
-      "section": "lesson",
-      "line": "Leak three: no way to ask online. Some buyers would rather fill in a form at night than call. If your site doesn't let them, they find a site that does."
+      "section": "urgency",
+      "line": "People look for snow removal when the snow's on the ground. That's now."
     },
     {
       "section": "action",
-      "line": "Plug the cheapest one first: the text back. Save this, and check all three before the next storm."
+      "line": "So do the test tonight. If you can't request a quote in under a minute, neither can your customers."
     }
   ],
-  "shot_list": [
+  "on_screen_text": [
     {
-      "description": "Hook to camera, tight",
-      "framing": "close-up, eye level, phone on tripod"
+      "section": "problem",
+      "text": "Get a quote from your own website. On your phone."
     },
     {
-      "description": "Rest of the script to camera",
-      "framing": "medium close-up"
+      "section": "cause",
+      "text": "Built like a business card"
+    },
+    {
+      "section": "urgency",
+      "text": "Snow search happens now"
+    },
+    {
+      "section": "action",
+      "text": "Can you request a quote in under a minute?"
     }
   ],
   "broll": [],
-  "editing_instructions": "Talking-head template. Count the leaks on your fingers. On-screen text LEAK 1 / LEAK 2 / LEAK 3.",
-  "estimated_duration_s": 34,
-  "caption": "Not a lead problem. A leak problem. Save this and check all 3 before the next storm 🪣",
+  "editing_instructions": "Talking-head template. Jump cuts only, no B-roll needed. Burn in on-screen text at the start of each section as listed.",
+  "estimated_duration_s": 38,
+  "caption": "The 1-minute test: open your own website on your phone and try to get a quote. If you can't, neither can your customers.",
   "hashtags": [
     "#snowremoval",
     "#snowplowing",
-    "#commercialsnowremoval",
-    "#icemanagement"
+    "#michigansnowremoval",
+    "#snowplowbusiness"
   ],
-  "cta": "Save this for the next storm",
-  "end_card_text": "Save this",
-  "business_outcome": "Saves and profile visits (trust; owners check the profile, then DM).",
-  "claims": []
+  "cta": "Do the 1-minute test tonight",
+  "end_card_text": "The 1-minute test",
+  "business_outcome": "Owners testing their own sites; DMs asking for an audit; positions website + quote funnel.",
+  "claims": [],
+  "qc": {
+    "scores": {
+      "pain_depth": 21,
+      "audience_relevance": 18,
+      "seasonal_urgency": 18,
+      "hook": 14,
+      "credibility": 8,
+      "commercial_purpose": 9
+    },
+    "total": 88,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Ties the website to night-time snow searches and an owner who's plowing; the urgency is the snow-season search window.",
+    "notes": "Website problems are common to other trades; kept niche-specific through storm-night timing and plowing. Pain depth 21 for that reason."
+  }
 }

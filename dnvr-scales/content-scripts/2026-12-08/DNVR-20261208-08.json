@@ -1,68 +1,120 @@
 {
+  "schema": 2,
   "video_id": "DNVR-20261208-08",
   "date": "2026-12-08",
   "slot": 8,
   "funnel_stage": "BOFU",
+  "awareness_level": "solution-aware",
   "niche": "snow-removal",
-  "format": "direct-response",
-  "inspiration": {
-    "url": "https://ecommerceparadise.com/how-to-turn-a-local-business-website-audit-into-a-sales-conversation/",
-    "platform": "web article",
-    "creator": "Ecommerce Paradise",
-    "found_via": "search: website audit reel format agency owner short form video home service business",
-    "accessed_at": "2026-12-08",
-    "metrics": {
-      "verified": false
-    }
+  "target_audience": "Owner-operator of a Michigan snow removal company (residential and/or commercial), still driving a truck and answering the phone.",
+  "service": "ai-receptionist",
+  "pain": {
+    "pain_point_id": "PP-missed-calls-plowing",
+    "pain_point": "Missing calls while operating the plow, during peak demand.",
+    "root_cause": "The owner is the driver and the receptionist; storm demand peaks exactly when both hands are on the controls.",
+    "financial_consequence": "Urgent callers ring the next company; the job, and possibly years of repeat storms, go to a competitor.",
+    "operational_consequence": "Hours spent returning voicemails after a shift; callbacks to people who've already hired someone.",
+    "personal_consequence": "Longer days, phone anxiety in the cab, can't switch off between storms.",
+    "seasonal_urgency": "Repeats every snow event this winter."
   },
-  "why_it_works": "A clear, free, low-risk offer aimed only at owners; uses the audit lead magnet from config.",
-  "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
-  "title": "I'll audit your snow removal website for free",
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-missed-calls-plowing",
+      "summary": "Answering-service vendor page notes operators can't safely answer calls while plowing.",
+      "level": "search_snippet",
+      "url": "https://risacare-demo.duckdns.org/snow-removal-answering-service"
+    },
+    {
+      "pain_point_id": "PP-missed-calls-plowing",
+      "summary": "Routing-software vendor recommends missed-call texts and ETA updates during storms.",
+      "level": "search_snippet",
+      "url": "https://www.upperinc.com/blog/stop-snow-removal-customer-calls-during-a-storm.md"
+    },
+    {
+      "pain_point_id": "PP-missed-calls-plowing",
+      "summary": "Trade article: storm updates by email/text keep calls to a minimum.",
+      "level": "search_snippet",
+      "url": "https://www.lawnandlandscape.com/article/ll0413-snow-customers-calls-service"
+    }
+  ],
+  "psychological_shift": "From 'AI answering sounds fake' to 'the alternative right now is nobody answering'.",
+  "format": "direct-response",
+  "title": "'I don't want a robot answering my phone.' Fair. Here's the thing.",
   "hook": {
-    "spoken": "If you run a snow removal company, I'll audit your website for free.",
-    "on_screen_text": "Free website audit for plow companies",
-    "visual_hook": "You point straight at the lens."
+    "spoken": "You don't want a robot answering your phone. Fair enough.",
+    "on_screen_text": "\"I don't want a robot answering my phone\"",
+    "visual_hook": "You hold up a phone with a call ringing and let it go to voicemail."
   },
   "script": [
     {
-      "section": "hook",
-      "line": "If you run a snow removal company, I'll audit your website for free."
+      "section": "problem",
+      "line": "You don't want a robot answering your phone. Fair enough."
     },
     {
-      "section": "story",
-      "line": "Here's how it works. You send me your website. I record a short video going through it the way a property manager or homeowner would, mid-storm, on their phone."
+      "section": "loss",
+      "line": "But right now, when you're plowing, nobody answers. It goes to voicemail. And plenty of people don't leave a message. They just call the next company."
     },
     {
-      "section": "lesson",
-      "line": "I'll show you exactly where people drop off: where they can't find your number, where they can't ask for a quote, where they can't tell you do commercial work. No pitch in the video. Just what I'd fix."
+      "section": "cause",
+      "line": "So the real choice isn't a robot or you. It's something answering, or nothing."
+    },
+    {
+      "section": "urgency",
+      "line": "Every storm this winter, the calls come in while you're in the truck."
     },
     {
       "section": "action",
-      "line": "Comment AUDIT or send me the word AUDIT, and I'll send yours over."
+      "line": "Here's what we set up at DNVR Leads. When you can't pick up, it answers, checks they're in your service area, takes their address and what they need, and texts you the details. You call back the ones worth calling. DM me the word RECEPTION and I'll show you how it would work for your business."
     }
   ],
-  "shot_list": [
+  "on_screen_text": [
     {
-      "description": "Hook to camera, tight",
-      "framing": "close-up, eye level, phone on tripod"
+      "section": "problem",
+      "text": "\"I don't want a robot answering my phone\""
     },
     {
-      "description": "Rest of the script to camera",
-      "framing": "medium close-up"
+      "section": "cause",
+      "text": "Something answering, or nothing"
+    },
+    {
+      "section": "action",
+      "text": "DM RECEPTION"
     }
   ],
   "broll": [],
-  "editing_instructions": "Direct-response template (talking head, bold captions). End card 'DM me AUDIT' held 3.5s.",
-  "estimated_duration_s": 30,
-  "caption": "Free website audit for snow removal and plow companies. Comment or DM AUDIT. I'll record a teardown of your site. No pitch.",
+  "editing_instructions": "Direct-response template (talking head). Bold captions. End card 'DM me RECEPTION' held 3.5s. Make sure the DM keyword matches your DM setup.",
+  "estimated_duration_s": 40,
+  "caption": "No AI pretending to be you. Just something that answers when you're plowing, checks the address is in your area, and texts you the details. DM RECEPTION.",
   "hashtags": [
     "#snowremoval",
     "#snowplowing",
-    "#commercialsnowremoval",
-    "#icemanagement"
+    "#michigansnowremoval",
+    "#snowplowbusiness"
   ],
-  "cta": "Comment or DM AUDIT",
-  "end_card_text": "DM me AUDIT",
-  "business_outcome": "Qualified DMs from owners, then a booked call.",
-  "claims": []
+  "cta": "DM me RECEPTION",
+  "end_card_text": "DM me RECEPTION",
+  "business_outcome": "Qualified DMs from owners, then booked demo calls for the AI receptionist.",
+  "claims": [],
+  "qc": {
+    "scores": {
+      "pain_depth": 22,
+      "audience_relevance": 19,
+      "seasonal_urgency": 17,
+      "hook": 14,
+      "credibility": 8,
+      "commercial_purpose": 10
+    },
+    "total": 90,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Handles the most likely buying objection for plow owners specifically; the service-area check and 'while you're in the truck' are snow-route specific.",
+    "notes": "Claim 'plenty of people don't leave a message' is general and unsourced; kept soft (no number). Confirm you can deliver service-area checks before posting."
+  }
 }

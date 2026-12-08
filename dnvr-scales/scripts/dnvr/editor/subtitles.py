@@ -20,7 +20,7 @@ def ts(t):
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-def build(path, tpl, brand, safe, words, duration, hook_text=None, cta_text=None, cards=None):
+def build(path, tpl, brand, safe, words, duration, hook_text=None, cta_text=None, cards=None, overlays=None):
     c = brand["aesthetic"]["colors"]
     white, blue, black = ass_color(c["white"]), ass_color(c["blue"]), ass_color(c["black"])
     shade = ass_color(c["black"], 0x60)
@@ -58,6 +58,8 @@ def build(path, tpl, brand, safe, words, duration, hook_text=None, cta_text=None
                 ev.append(f"Dialogue: 0,{ts(ch[0]['start'])},{ts(c_end)},Caption,,0,0,0,,{' '.join(toks)}")
     if hk["enabled"] and hook_text:
         ev.append(f"Dialogue: 1,{ts(0)},{ts(min(hk['duration_s'], duration))},Hook,,0,0,0,,{{\\fad(0,200)}}{esc(hook_text)}")
+    for a, b, text in overlays or []:
+        ev.append(f"Dialogue: 1,{ts(a)},{ts(min(b, end_start))},Hook,,0,0,0,,{{\\fad(120,120)}}{esc(text)}")
     for a, b, text in cards or []:
         ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},Card,,0,0,0,,{{\\fad(150,150)}}{esc(text)}")
     if end_card:

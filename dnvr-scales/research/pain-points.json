@@ -1,0 +1,377 @@
+{
+  "updated": "2026-12-08T18:23:43+00:00",
+  "pain_points": [
+    {
+      "id": "PP-missed-calls-plowing",
+      "service": "ai-receptionist",
+      "pain_point": "Missing calls while operating the plow, during peak demand.",
+      "root_cause": "The owner is the driver and the receptionist; storm demand peaks exactly when both hands are on the controls.",
+      "financial_consequence": "Urgent callers ring the next company; the job, and possibly years of repeat storms, go to a competitor.",
+      "operational_consequence": "Hours spent returning voicemails after a shift; callbacks to people who've already hired someone.",
+      "personal_consequence": "Longer days, phone anxiety in the cab, can't switch off between storms.",
+      "seasonal_urgency": "Repeats every snow event this winter.",
+      "if_ignored_one_week": "The next storm's calls leak the same way.",
+      "if_ignored_winter": "Repeat customers form relationships with whoever answered.",
+      "owner_language": [
+        "can't answer while plowing",
+        "phone blowing up",
+        "call back after the storm"
+      ],
+      "evidence": [
+        {
+          "url": "https://risacare-demo.duckdns.org/snow-removal-answering-service",
+          "summary": "Answering-service vendor page notes operators can't safely answer calls while plowing.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://www.upperinc.com/blog/stop-snow-removal-customer-calls-during-a-storm.md",
+          "summary": "Routing-software vendor recommends missed-call texts and ETA updates during storms.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://www.lawnandlandscape.com/article/ll0413-snow-customers-calls-service",
+          "summary": "Trade article: storm updates by email/text keep calls to a minimum.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "trade press"
+        }
+      ],
+      "date_verified": "2026-12-08",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-unanswered-reviews",
+      "service": "ai-receptionist",
+      "pain_point": "Customers who can't get through leave angry reviews and don't come back.",
+      "root_cause": "No system acknowledges a call or message when the owner can't.",
+      "financial_consequence": "Lost repeat business and future customers who read the reviews.",
+      "operational_consequence": "Complaints and refund disputes eat time mid-season.",
+      "personal_consequence": "Reputation the owner built over years takes the hit.",
+      "seasonal_urgency": "Reviews written in a storm stay up all year, including next bidding season.",
+      "if_ignored_one_week": "More unanswered messages from the next event.",
+      "if_ignored_winter": "Public record of 'never called back' that prospects find.",
+      "owner_language": [],
+      "evidence": [
+        {
+          "url": "https://www.complaintsboard.com/central-snow-b153111",
+          "summary": "Customer complaint: 40+ hours after snowfall, no visit despite voicemails, emails and messages.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "customer review"
+        },
+        {
+          "url": "https://globalnews.ca/news/4890342/no-show-snow-removal-by-ottawa-business-unacceptable-barrhaven-resident-says/amp",
+          "summary": "News report: an Ottawa snow company owner said they don't respond to every email and phone call.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "news"
+        },
+        {
+          "url": "https://homestars.com/companies/2877933-metro-snow-ice-management/reviews/531546",
+          "summary": "Review sites show no-show and no-response complaints about snow companies (Canadian examples).",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "customer review"
+        }
+      ],
+      "date_verified": "2026-12-08",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-owner-dependence",
+      "service": "ai-receptionist",
+      "pain_point": "The whole business depends on the owner being available to answer.",
+      "root_cause": "Owner-operated: sales, dispatch and service all run through one phone.",
+      "financial_consequence": "Any week the owner can't answer (sick, injured, stuck plowing) is a week of lost enquiries.",
+      "operational_consequence": "No one else can qualify or book work.",
+      "personal_consequence": "Can't take a day off in winter; burnout.",
+      "seasonal_urgency": "Winter is when absence costs the most.",
+      "if_ignored_one_week": "One bad week mid-season and the gap shows.",
+      "if_ignored_winter": "Growth capped at the owner's own hours.",
+      "owner_language": [],
+      "evidence": [
+        {
+          "url": "https://risacare-demo.duckdns.org/snow-removal-answering-service",
+          "summary": "Vendor framing: owner can't answer while operating equipment.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "vendor"
+        },
+        {
+          "summary": "Founder hypothesis: validate on calls (ask: 'who answers when you're plowing?').",
+          "level": "unverified",
+          "checked": "2026-12-08"
+        }
+      ],
+      "date_verified": "2026-12-08",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-idle-capacity-fixed-costs",
+      "service": "lead-generation",
+      "pain_point": "Truck, plow, insurance and loan payments continue whether or not the route is full.",
+      "root_cause": "Fixed costs are monthly; revenue only comes when trucks are working routes that are full.",
+      "financial_consequence": "Every snow event with spare capacity is revenue that can't be recovered.",
+      "operational_consequence": "Trucks and crew under-used; pressure to take bad-fit jobs.",
+      "personal_consequence": "Cash-flow stress; owner covers gaps personally.",
+      "seasonal_urgency": "Each storm passes once; unfilled capacity on that storm is gone.",
+      "if_ignored_one_week": "Another event with gaps in the route.",
+      "if_ignored_winter": "Season ends with payments made and revenue missed; slow-winter stress like Metro Detroit companies reported in past mild winters.",
+      "owner_language": [
+        "trucks sitting idle",
+        "slow winter"
+      ],
+      "evidence": [
+        {
+          "url": "https://resources.sima.org/snow-and-ice-resource-center/5-tips-for-managing-winter-cash-flow",
+          "summary": "SIMA (search result summary): a snow business can look profitable on paper and still run out of cash. Page itself blocked from this environment.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "trade association"
+        },
+        {
+          "url": "https://www.clickondetroit.com/news/local/2023/01/19/snow-plow-companies-struggle-amid-mild-winter-in-metro-detroit",
+          "summary": "Local news (2023): Metro Detroit snow plow companies struggled in a mild winter.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "news"
+        },
+        {
+          "url": "https://theasphaltpro.com/articles/cashflow-management-tips-for-paving-seasonality/",
+          "summary": "Adjacent trade: buying equipment before the slow season means months of payments before it earns.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "trade press"
+        }
+      ],
+      "date_verified": "2026-12-08",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-scattered-routes",
+      "service": "lead-generation",
+      "pain_point": "Customers spread across the whole area: drive time eats the route.",
+      "root_cause": "Customers come from referrals and random enquiries, not targeted to dense areas.",
+      "financial_consequence": "Unpaid drive time, fuel and wear between stops; fewer jobs per storm.",
+      "operational_consequence": "Longer routes; later service; complaints.",
+      "personal_consequence": "Longer nights in the truck.",
+      "seasonal_urgency": "Drive time during a storm is the most expensive time of the year.",
+      "if_ignored_one_week": "Same inefficient route next event.",
+      "if_ignored_winter": "Whole season run at lower jobs-per-hour.",
+      "owner_language": [],
+      "evidence": [
+        {
+          "summary": "No source found today; logic-based and labelled hypothetical in scripts. Validate on calls.",
+          "level": "unverified",
+          "checked": "2026-12-08"
+        }
+      ],
+      "date_verified": "2026-12-08",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-paid-leads-unanswered",
+      "service": "ai-receptionist",
+      "pain_point": "Paying for ads or listings, then missing the calls they generate.",
+      "root_cause": "Ads keep running while the owner is plowing; no one catches the calls.",
+      "financial_consequence": "Paying for the lead, then losing it to a competitor.",
+      "operational_consequence": "Ad budget looks like it 'doesn't work'.",
+      "personal_consequence": "Distrust of marketing; stops investing.",
+      "seasonal_urgency": "Storm-day searches and calls spike while the owner is busiest.",
+      "if_ignored_one_week": "More paid calls wasted next storm.",
+      "if_ignored_winter": "Concludes ads don't work, when the leak was the phone.",
+      "owner_language": [],
+      "evidence": [
+        {
+          "url": "https://99calls.com/learn/snow-removal-google-ads",
+          "summary": "Ads vendor: homeowners search on phones right after a storm; top results get the jobs.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://www.getjobber.com/academy/snow-removal/snow-removal-ads/",
+          "summary": "Jobber: respond to calls and form submissions within minutes; speed wins time-sensitive snow jobs.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "software vendor guide"
+        }
+      ],
+      "date_verified": "2026-12-08",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-no-quote-path-website",
+      "service": "website-funnel",
+      "pain_point": "Website can't take a quote request; visitors who won't call just leave.",
+      "root_cause": "Sites built as a business card (number + photos), not for capturing requests out of hours.",
+      "financial_consequence": "Invisible lost enquiries: the owner never knows they visited.",
+      "operational_consequence": "All enquiries forced onto the phone the owner can't answer.",
+      "personal_consequence": "Business looks less professional than it is.",
+      "seasonal_urgency": "Snow searches happen when snow is on the ground: now.",
+      "if_ignored_one_week": "Another storm's searchers bounce.",
+      "if_ignored_winter": "Peak search weeks wasted.",
+      "owner_language": [],
+      "evidence": [
+        {
+          "url": "https://ecommerceparadise.com/how-to-turn-a-local-business-website-audit-into-a-sales-conversation/",
+          "summary": "Audit advice: a visible customer-path gap is harder for an owner to dismiss than design taste.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "agency blog"
+        },
+        {
+          "url": "https://99calls.com/learn/snow-removal-google-ads",
+          "summary": "Vendor: storm searches happen on phones.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "vendor"
+        }
+      ],
+      "date_verified": "2026-12-08",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-quotes-no-follow-up",
+      "service": "quote-follow-up",
+      "pain_point": "Quotes sent, never followed up; prospects hire whoever followed up first.",
+      "root_cause": "Quoting happens between storms; follow-up depends on the owner remembering.",
+      "financial_consequence": "Time spent estimating is wasted; the job goes elsewhere.",
+      "operational_consequence": "Conversations buried in texts; no pipeline view.",
+      "personal_consequence": "Midnight 'I forgot to text them back' moments.",
+      "seasonal_urgency": "An open quote loses value fast once they hire someone else.",
+      "if_ignored_one_week": "Most open quotes go cold.",
+      "if_ignored_winter": "A season of estimates with a low close rate.",
+      "owner_language": [],
+      "evidence": [
+        {
+          "url": "https://www.jobnimbus.com/blog/overcoming-the-top-sales-follow-up-mistakes-contractors-make",
+          "summary": "Contractor sales guide (roofing/exterior, adjacent): customers often get several quotes at once; consistent follow-up matters.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "software vendor guide"
+        },
+        {
+          "url": "https://resources.sima.org/snow-and-ice-resource-center/outbound-sales-for-snow-removal-companies",
+          "summary": "SIMA (search summary): follow up persistently, tailored to reliability concerns.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "trade association"
+        }
+      ],
+      "date_verified": "2026-12-08",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-renewal-loss",
+      "service": "customer-reactivation",
+      "pain_point": "Past customers drift to competitors at renewal; owner starts from zero each winter.",
+      "root_cause": "Contact stops after the contract is signed or the season ends.",
+      "financial_consequence": "Paying to acquire customers who were already yours.",
+      "operational_consequence": "Rebuilding routes every season.",
+      "personal_consequence": "No base to count on; income feels random.",
+      "seasonal_urgency": "Previous customers may already be arranging service elsewhere.",
+      "if_ignored_one_week": "More past customers hear from someone else first.",
+      "if_ignored_winter": "Next season starts emptier.",
+      "owner_language": [],
+      "evidence": [
+        {
+          "url": "https://www.lawnandlandscape.com/news/sales-strategy-client-winter-snow-ice",
+          "summary": "Trade press: sales coach calls treating the signed winter contract as the end of contact one of the biggest mistakes.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "trade press"
+        },
+        {
+          "url": "https://www.youraspire.com/blog/snow-operations-client-communication",
+          "summary": "Software vendor account: customer left at renewal for a competitor offering real-time updates, even at a higher price.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://resources.sima.org/snow-and-ice-resource-center/early-snow-contract-renewals",
+          "summary": "SIMA (search summary): case for early contract renewals.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "trade association"
+        }
+      ],
+      "date_verified": "2026-12-08",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-contract-mix-risk",
+      "service": "lead-generation",
+      "pain_point": "Relying on one contract type: flat-rate hurts in heavy winters, per-push in light ones.",
+      "root_cause": "Revenue model chosen once, not balanced against weather risk.",
+      "financial_consequence": "Heavy winter: flat-rate loses money; light winter: per-push revenue dries up while costs don't.",
+      "operational_consequence": "Scrambling for extra work mid-season.",
+      "personal_consequence": "Income at the mercy of the weather.",
+      "seasonal_urgency": "This winter's revenue depends on the mix already sold.",
+      "if_ignored_one_week": "n/a: structural",
+      "if_ignored_winter": "Another season exposed to whichever way the weather goes.",
+      "owner_language": [
+        "per push",
+        "seasonal",
+        "flat rate"
+      ],
+      "evidence": [
+        {
+          "url": "https://durable.com/guides/how-to-start-a-snow-removal-business",
+          "summary": "Guide: in big snow years, plow operators can lose money on flat-rate contracts.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "guide"
+        },
+        {
+          "url": "https://golmn.com/blog/unbillable-time-how-to-set-up-your-snow-operations-for-success-this-season-part-3-of-3",
+          "summary": "Contractor advice: mix per-event and seasonal so revenue holds up in a light-snow year.",
+          "level": "search_snippet",
+          "checked": "2026-12-08",
+          "source_type": "trade blog"
+        },
+        {
+          "url": "https://www.weather.gov/media/apx/WinterOutlook.pdf",
+          "summary": "NWS Gaylord winter outlook: search summary says below-normal snowfall favoured for northern Michigan in 2026-27. PDF BLOCKED from this environment, not opened. Do not cite on camera until read.",
+          "level": "unverified",
+          "checked": "2026-12-08",
+          "source_type": "government forecast"
+        }
+      ],
+      "date_verified": "2026-12-08",
+      "validated_on_calls": false
+    }
+  ],
+  "unavailable_sources": [
+    {
+      "source": "weather.gov (NWS Gaylord / Detroit winter outlooks)",
+      "status": "blocked by this environment's network policy; seen only as search summaries"
+    },
+    {
+      "source": "resources.sima.org",
+      "status": "blocked for direct reading; seen only as search summaries"
+    },
+    {
+      "source": "Reddit (r/snowremoval etc.)",
+      "status": "no threads surfaced in search today"
+    },
+    {
+      "source": "PlowSite forums",
+      "status": "no threads surfaced in search today"
+    },
+    {
+      "source": "Founder sales call transcripts",
+      "status": "none provided yet: add notes to research/call-notes/"
+    },
+    {
+      "source": "Industry podcasts / owner interviews",
+      "status": "not searched today"
+    }
+  ],
+  "call_notes_dir": "research/call-notes/"
+}

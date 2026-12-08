@@ -1,0 +1,114 @@
+{
+  "_comment": "DNVRLEADS content strategy. VIRAL reads this with ./dnvr config. The brief validator enforces the PLCUA structure, services, banned hooks, duration and QC scores defined here.",
+  "positioning": "DNVRLEADS helps snow removal companies stop losing customers, contracts and revenue during winter.",
+  "angle": "Talk about what owners are losing now, not what they could gain. Make owners recognise expensive problems they have ignored, accepted or failed to identify. Winter is already here: use real seasonal urgency, never invented urgency.",
+  "not_for": "Followers, vanity metrics, or other marketing agency owners.",
+  "services": {
+    "lead-generation": {
+      "name": "Lead generation",
+      "solutions": ["Google Ads", "High-intent local search campaigns", "Residential and commercial enquiries", "Location-specific customer acquisition", "Weather-responsive campaigns"],
+      "pain_points": ["Expensive equipment sitting idle", "Unfilled service capacity", "Insurance and equipment payments continuing regardless of revenue", "Competitors capturing local demand", "Overdependence on referrals", "Customers located too far apart", "Unpredictable seasonal cash flow"],
+      "urgency": "Every snow event with unused capacity is an opportunity that can't be recovered."
+    },
+    "ai-receptionist": {
+      "name": "AI receptionist and missed-call recovery",
+      "solutions": ["24/7 AI receptionist", "Missed-call text-back", "Automated enquiry qualification", "Service area verification", "Quote request collection"],
+      "pain_points": ["Missing calls while operating snowplows", "Losing urgent enquiries to competitors", "Returning calls after exhausting shifts", "Paying for advertising but failing to answer enquiries", "Losing potential repeat customers", "The whole business depending on the owner's availability"],
+      "urgency": "Customers needing immediate snow removal may call another contractor rather than wait."
+    },
+    "website-funnel": {
+      "name": "Website and quote funnel",
+      "solutions": ["Mobile-optimised websites", "Residential and commercial quote forms", "Service area information", "Click-to-call", "Automated enquiry confirmation"],
+      "pain_points": ["Visitors leaving without making contact", "Poor first impressions", "Difficulty requesting quotes", "Unclear service areas", "Wasted website traffic", "Competitors looking more professional", "Customers questioning reliability"],
+      "urgency": "Winter search demand is time-sensitive. Conversion problems need fixing while the demand exists."
+    },
+    "quote-follow-up": {
+      "name": "Automated quote follow-up",
+      "solutions": ["Automated SMS and email follow-up", "Quote reminders", "CRM and pipeline management", "Prospect response notifications"],
+      "pain_points": ["Quotes forgotten", "Time wasted preparing estimates", "Prospects choosing faster competitors", "Paying for leads that never get followed up", "Revenue buried in text messages", "Owners forgetting conversations in busy periods"],
+      "urgency": "An open quote loses value once the prospect hires someone else."
+    },
+    "customer-reactivation": {
+      "name": "Customer reactivation",
+      "solutions": ["Past-customer database reactivation", "Seasonal contract renewal campaigns", "Service reminders", "Repeat customer campaigns", "Spring landscaping cross-sell"],
+      "pain_points": ["Starting from zero every winter", "Past customers moving to competitors", "Paying to acquire customers again", "Low retention", "Inconsistent seasonal income", "Not monetising existing relationships"],
+      "urgency": "Previous customers may already be arranging service elsewhere."
+    }
+  },
+  "pillar_allocation_weekly": {
+    "lead-generation": 0.35,
+    "ai-receptionist": 0.30,
+    "website-funnel": 0.15,
+    "quote-follow-up": 0.15,
+    "customer-reactivation": 0.05
+  },
+  "_pillar_note": "Weekly target, not per-day. Adjust from real call notes and conversion data. ./dnvr pillars shows the last 7 days against target.",
+  "funnel_goals": {
+    "TOFU": "Make unaware owners problem-aware. Expose hidden losses. Challenge assumptions. Attention and relevance first.",
+    "MOFU": "Explain underlying causes. Teach the fix. Demonstrate systems. Build credibility.",
+    "BOFU": "Demonstrate a DNVRLEADS service. Handle a buying objection. Generate qualified enquiries with a clear conversion CTA."
+  },
+  "awareness_levels": ["unaware", "problem-aware", "solution-aware", "product-aware", "most-aware"],
+  "script_framework": {
+    "name": "PLCUA",
+    "sections": ["problem", "loss", "cause", "urgency", "action"],
+    "definitions": {
+      "problem": "Direct, specific pattern interrupt that makes the owner recognise a problem.",
+      "loss": "The money, customers, contracts, time or profit being lost or at risk.",
+      "cause": "The underlying reason the problem exists.",
+      "urgency": "Why delay matters this winter (real seasonal reasons only).",
+      "action": "One practical insight, diagnostic question, demonstration or CTA."
+    },
+    "rule": "One video. One audience. One problem. One consequence. One action."
+  },
+  "pain_depth_questions": [
+    "What is happening?",
+    "Why is it happening?",
+    "What is the owner losing?",
+    "What additional problems does this create?",
+    "How does this affect the owner personally?",
+    "What happens if they ignore it for another week?",
+    "What happens if they ignore it for the whole winter?",
+    "Which DNVRLEADS service can genuinely solve it?"
+  ],
+  "hooks": {
+    "style": "Direct, specific, disruptive, loss-focused.",
+    "examples": [
+      "Your truck payments don't stop when the snow does.",
+      "The worst time to miss a call is when it's snowing.",
+      "Stop paying for leads you're not answering.",
+      "Your busiest snowstorm might be costing you customers.",
+      "Before the next snowfall, check how many quotes you've left unanswered.",
+      "Being fully booked doesn't mean you're profitable.",
+      "Your competitor doesn't need better equipment if they're answering the calls you're missing.",
+      "If your customers are scattered across the whole city, your routes could be eating your profit."
+    ],
+    "banned_patterns": ["want more customers", "how to scale your business", "marketing tips", "six figures", "why you need ai", "here's how to scale", "make more money"]
+  },
+  "seasonal_rules": [
+    "Winter is already here. Check current conditions in the target market before writing weather-specific content.",
+    "Many commercial contracts are awarded before winter begins. In winter, focus on remaining capacity, urgent residential demand, replacement contracts, enquiry conversion and protecting existing revenue.",
+    "Never invent snowfall forecasts, contract deadlines or scarcity."
+  ],
+  "duration_s": {"min": 20, "max": 45},
+  "style_rules": ["Short, punchy sentences", "Natural spoken English", "American industry terms", "No introductions", "No corporate jargon", "No motivational fluff", "No exaggerated promises", "No fake testimonials or client results", "No unsupported statistics", "No fearmongering", "Label hypothetical financial examples out loud"],
+  "quality_rubric": {
+    "pain_depth": 25,
+    "audience_relevance": 20,
+    "seasonal_urgency": 20,
+    "hook": 15,
+    "credibility": 10,
+    "commercial_purpose": 10
+  },
+  "pass_mark": 85,
+  "auto_reject": [
+    "No specific loss or risk exposed",
+    "No clear purpose",
+    "Fabricated evidence",
+    "Artificial urgency",
+    "Attracts marketers instead of business owners",
+    "Promotes something DNVRLEADS cannot deliver",
+    "Could apply to any industry by swapping the niche name"
+  ],
+  "success_metrics": ["qualified owner enquiries", "relevant inbound DMs", "booked appointments", "sales opportunities", "paying clients", "revenue attributed to content"]
+}

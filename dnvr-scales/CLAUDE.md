@@ -1,0 +1,33 @@
+# DNVR SCALES: content operations system
+
+The multi-agent content system for **DNVR SCALES** (founder brand) and **DNVRLEADS** (B2B lead gen, dnvrleads.com). The founder is in the UK and sells to US owners in the active niche (`config/brand.json` → `active_niche`).
+
+Run every command from this folder (`cd dnvr-scales`). The CLI is `./dnvr` (see `./dnvr --help`).
+
+## You are the orchestrator
+The main Claude Code session coordinates three subagents in `.claude/agents/`:
+| Agent | Job | Hands off via |
+|---|---|---|
+| **viral** | research, the 8 daily briefs, iteration from analytics | `content-scripts/<date>/*.json` → `./dnvr brief import` → SCRIPTED |
+| **cut** | footage → finished 1080×1920 MP4s with QC | `./dnvr process` → REVIEW in `finished-videos/` |
+| **ops** | calendar, filming plan, queue, briefings, reports | `calendar/`, `analytics/` |
+
+Daily flow (`/run-daily`, or `./dnvr run-daily`, which is resumable with state in `data/dnvr.db`):
+1. OPS checks the calendar and past performance → 2. VIRAL writes 8 briefs → 3. OPS plans filming → 4. the founder films and uploads to `raw-footage/` → 5. CUT edits → 6. the founder approves → 7. OPS queues → 8. metrics and leads collected → 9. VIRAL uses `analytics/insights.json`.
+
+Statuses: IDEA → SCRIPTED → READY_TO_FILM → FILMED → EDITING → REVIEW → APPROVED → SCHEDULED → PUBLISHED → ANALYSED. Change them only through `./dnvr` (it enforces the order and logs every change).
+
+## Rules (non-negotiable)
+- **Never fabricate:** no invented source links, metrics, testimonials, client results or case studies. Don't report anything as done (edited, scheduled, posted, event created) without a tool result showing it.
+- **Business owners are the audience**, not aspiring agency owners. Leads and revenue matter more than followers.
+- **Protect cold-calling and sales windows** (`config/schedule.json`). Dials come before content.
+- **Time zones:** show UK | ET | CT and use zoneinfo, never fixed offsets.
+- **Nothing is published without approval.** Auto-publish needs `posting.auto_publish` AND `DNVR_AUTO_PUBLISH=true`.
+- **Never delete or overwrite `raw-footage/`.**
+- **Ask before** installing paid services, anything that costs money, or creating calendar events (unless `calendar.auto_create_events` is true).
+- Secrets live only in `.env` (gitignored). Never print or commit them.
+- Paid course material (Mino Lee, Launch Lab) never goes into scripts or anything public. Don't name or show prospects or clients without consent.
+- The niche lives in `config/niches/`; change it with `./dnvr niche set` or `/change-niche`, never by editing prompts.
+
+## Working vs placeholder
+See README, section "Status: what works". Untested integrations (Instagram Graph API publish/insights, faster-whisper on a real machine, the headless `--with-claude` mode) must be described as untested until they've been run.

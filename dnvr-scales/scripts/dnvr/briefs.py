@@ -1,0 +1,274 @@
+"""Video briefs: schema, validation, import into the state DB, and Markdown rendering.
+
+The validator is the main guard against fabrication: unverified metrics may not carry numbers,
+every number spoken in a script must be backed by a sourced claim, and client-result language
+is blocked while the brand has no clients."""
+import json
+import re
+from datetime import date as Date
+from pathlib import Path
+from urllib.parse import urlparse
+
+from . import config, db, paths
+
+ID_RE = re.compile(r"^DNVR-(\d{8})-(\d{2})$")
+FUNNELS = ("TOFU", "MOFU", "BOFU")
+TEMPLATES = ["talking-head", "founder-documentary", "screen-tutorial", "website-audit",
+             "whiteboard", "text-over-broll", "industry-commentary", "direct-response"]
+SCRIPT_SECTIONS = ("hook", "story", "lesson", "action", "body", "cta")
+REQUIRED = ["video_id", "date", "slot", "funnel_stage", "format", "inspiration", "why_it_works",
+            "target_audience", "title", "hook", "script", "shot_list", "broll",
+            "editing_instructions", "estimated_duration_s", "caption", "cta", "business_outcome"]
+WORDS_PER_SECOND = 2.6
+RESULT_CLAIMS = re.compile(
+    r"\b(our clients?|we helped|we got (?:them|him|her)|my clients?|client results?|case study|"
+    r"testimonial|we generated|we booked \d|\d+x (?:their|his|her) (?:revenue|leads))\b", re.I)
+NUMBER_RE = re.compile(r"(?<![A-Za-z])(\$?\d[\d,.]*\s?(?:%|k|K|x|percent)?)")
+
+
+def make_id(d: Date, slot: int) -> str:
+    return f"DNVR-{d.strftime('%Y%m%d')}-{slot:02d}"
+
+
+def script_text(brief) -> str:
+    s = brief.get("script")
+    if isinstance(s, list):
+        return " ".join(x.get("line", "") for x in s if isinstance(x, dict))
+    return s or ""
+
+
+def _valid_url(u):
+    try:
+        p = urlparse(u)
+        return p.scheme in ("http", "https") and bool(p.netloc)
+    except Exception:
+        return False
+
+
+def validate(brief: dict, has_clients=False):
+    """Return (errors, warnings). Errors block import."""
+    errors, warnings = [], []
+    for k in REQUIRED:
+        if k not in brief or brief[k] in (None, "", []):
+            if k == "broll" and brief.get(k) == []:
+                continue
+            errors.append(f"missing field: {k}")
+    if errors:
+        return errors, warnings
+
+    m = ID_RE.match(str(brief["video_id"]))
+    if not m:
+        errors.append("video_id must look like DNVR-YYYYMMDD-NN")
+    else:
+        if m.group(1) != brief["date"].replace("-", ""):
+            errors.append("video_id date does not match brief date")
+        if int(m.group(2)) != int(brief["slot"]):
+            errors.append("video_id slot does not match slot")
+    if brief["funnel_stage"] not in FUNNELS:
+        errors.append(f"funnel_stage must be one of {FUNNELS}")
+    if brief["format"] not in TEMPLATES:
+        errors.append(f"format must be one of {TEMPLATES}")
+
+    insp = brief["inspiration"]
+    if not isinstance(insp, dict):
+        errors.append("inspiration must be an object")
+    else:
+        url = insp.get("url")
+        if url is None:
+            if not insp.get("note"):
+                errors.append("inspiration.url is null: add inspiration.note explaining why (e.g. original idea)")
+        elif not _valid_url(url):
+            errors.append("inspiration.url is not a valid http(s) URL")
+        elif not insp.get("found_via"):
+            errors.append("inspiration.found_via required (search query, or 'shared by founder')")
+        met = insp.get("metrics") or {}
+        numeric = {k: v for k, v in met.items() if isinstance(v, (int, float)) and not isinstance(v, bool)}
+        if met.get("verified") is True:
+            if not url:
+                errors.append("verified metrics need a source URL")
+            if not met.get("as_of") or not met.get("how_verified"):
+                errors.append("verified metrics need as_of and how_verified")
+            if not numeric:
+                errors.append("verified metrics but no numbers given")
+        elif numeric:
+            errors.append("metrics have numbers but verified is not true: remove the numbers or verify them")
+
+    hook = brief["hook"]
+    if not isinstance(hook, dict) or not hook.get("spoken"):
+        errors.append("hook.spoken required")
+    else:
+        if not hook.get("visual_hook"):
+            errors.append("hook.visual_hook required")
+        if len(hook["spoken"].split()) > 15:
+            warnings.append("spoken hook is over 15 words")
+
+    if isinstance(brief["script"], list):
+        for i, part in enumerate(brief["script"]):
+            if not isinstance(part, dict) or not part.get("line"):
+                errors.append(f"script[{i}] needs a 'line'")
+            elif part.get("section") not in SCRIPT_SECTIONS:
+                warnings.append(f"script[{i}] section '{part.get('section')}' not in {SCRIPT_SECTIONS}")
+    text = script_text(brief)
+    words = len(text.split())
+    if words < 20 and brief["format"] != "text-over-broll":
+        errors.append("script is under 20 words: write it word for word")
+    dur = brief["estimated_duration_s"]
+    if not isinstance(dur, (int, float)) or dur <= 0:
+        errors.append("estimated_duration_s must be a positive number")
+    elif words:
+        spoken = words / WORDS_PER_SECOND
+        if not (0.6 * dur <= spoken <= 1.4 * dur):
+            warnings.append(f"script reads in ~{spoken:.0f}s but estimated_duration_s is {dur}")
+
+    all_text = " ".join([text, brief.get("caption", ""), hook.get("spoken", "") if isinstance(hook, dict) else ""])
+    if not has_clients and RESULT_CLAIMS.search(all_text):
+        errors.append(f"client-result language found ('{RESULT_CLAIMS.search(all_text).group(0)}') but there are no clients yet")
+    nums = [n for n in NUMBER_RE.findall(text) if not re.fullmatch(r"[1-9]", n.strip())]
+    claims = brief.get("claims") or []
+    if nums and not claims:
+        errors.append(f"script contains numbers {nums[:5]} but no 'claims' list with sources")
+    for c in claims:
+        if not isinstance(c, dict) or not c.get("claim") or not c.get("source"):
+            errors.append("each claim needs 'claim' and 'source'")
+    if not isinstance(brief["shot_list"], list) or not brief["shot_list"]:
+        errors.append("shot_list must be a non-empty list")
+    return errors, warnings
+
+
+def validate_day(briefs):
+    """Check the daily mix against config (e.g. 4 TOFU / 3 MOFU / 1 BOFU = 8)."""
+    b = config.brand()
+    want = b["funnel_distribution"]
+    errors = []
+    counts = {f: 0 for f in FUNNELS}
+    for br in briefs:
+        counts[br.get("funnel_stage")] = counts.get(br.get("funnel_stage"), 0) + 1
+    for f, n in want.items():
+        if counts.get(f, 0) != n:
+            errors.append(f"{f}: have {counts.get(f, 0)}, need {n}")
+    slots = sorted(int(br.get("slot", 0)) for br in briefs)
+    if slots != list(range(1, b["posting"]["videos_per_day"] + 1)):
+        errors.append(f"slots must be 1..{b['posting']['videos_per_day']}, got {slots}")
+    titles = [br.get("title", "").strip().lower() for br in briefs]
+    if len(set(titles)) != len(titles):
+        errors.append("duplicate titles in the day")
+    return errors, counts
+
+
+def day_dir(d: str) -> Path:
+    return paths.SCRIPTS_OUT / d
+
+
+def load_day(d: str):
+    out = []
+    for p in sorted(day_dir(d).glob("DNVR-*.json")):
+        with open(p, encoding="utf-8") as f:
+            out.append((p, json.load(f)))
+    return out
+
+
+def import_day(d: str, actor="viral", partial=False):
+    """Validate every brief for the date and upsert into the DB. Returns a report dict."""
+    items = load_day(d)
+    report = {"date": d, "found": len(items), "imported": [], "errors": {}, "warnings": {}, "day_errors": []}
+    if not items:
+        report["day_errors"].append(f"no briefs in {paths.rel(day_dir(d))}")
+        return report
+    has_clients = _has_clients()
+    ok = []
+    for p, br in items:
+        errs, warns = validate(br, has_clients=has_clients)
+        if p.stem != br.get("video_id"):
+            errs.append(f"file name {p.name} must be <video_id>.json")
+        if errs:
+            report["errors"][p.name] = errs
+        else:
+            ok.append((p, br))
+        if warns:
+            report["warnings"][p.name] = warns
+    day_errs, counts = validate_day([b for _, b in items])
+    report["day_errors"] += day_errs
+    report["counts"] = counts
+    if (report["errors"] or day_errs) and not partial:
+        return report
+    niche = config.brand()["active_niche"]
+    with db.tx() as con:
+        for p, br in ok:
+            render_markdown(br, p.with_suffix(".md"))
+            row = con.execute("SELECT status FROM videos WHERE id=?", (br["video_id"],)).fetchone()
+            status = "SCRIPTED" if script_text(br) else "IDEA"
+            fields = dict(date=br["date"], slot=int(br["slot"]), funnel=br["funnel_stage"],
+                          title=br["title"], template=br["format"], niche=niche,
+                          brief_path=paths.rel(p), brief_json=json.dumps(br, ensure_ascii=False))
+            if row is None:
+                con.execute(
+                    "INSERT INTO videos(id, status, created_at, updated_at, date, slot, funnel, title, template, niche, brief_path, brief_json) "
+                    "VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (br["video_id"], status, db.now(), db.now(), *fields.values()))
+                con.execute("INSERT INTO events(video_id, at, from_status, to_status, actor, note) VALUES (?,?,?,?,?,?)",
+                            (br["video_id"], db.now(), None, status, actor, "brief imported"))
+            elif row["status"] in ("IDEA", "SCRIPTED"):
+                db.update_fields(con, br["video_id"], **fields)
+                if row["status"] != status:
+                    db.transition(con, br["video_id"], status, actor, "brief re-imported")
+            else:
+                report["warnings"].setdefault(p.name, []).append(
+                    f"already {row['status']}: brief not overwritten in DB (edit the file only if you mean to re-shoot)")
+                continue
+            report["imported"].append(br["video_id"])
+    return report
+
+
+def _has_clients():
+    with db.tx() as con:
+        r = con.execute("SELECT COUNT(*) n FROM leads WHERE client=1").fetchone()
+    return r["n"] > 0
+
+
+def render_markdown(br, out: Path):
+    insp = br["inspiration"]
+    met = insp.get("metrics") or {}
+    if met.get("verified"):
+        mtxt = ", ".join(f"{k}: {v:,}" for k, v in met.items() if isinstance(v, (int, float)) and not isinstance(v, bool))
+        mtxt += f" (as of {met.get('as_of')}, {met.get('how_verified')})"
+    else:
+        mtxt = "Not verified (no numbers recorded)"
+    lines = [
+        f"# {br['video_id']} · {br['funnel_stage']} · {br['title']}",
+        "",
+        f"**Format/template:** {br['format']} · **Est. duration:** {br['estimated_duration_s']}s · **Date:** {br['date']} slot {br['slot']}",
+        f"**Target audience:** {br['target_audience']}",
+        f"**Business outcome:** {br['business_outcome']}",
+        "",
+        "## Inspiration",
+        f"- Source: {insp.get('url') or 'none (' + insp.get('note', '') + ')'}",
+        f"- Found via: {insp.get('found_via', '-')}",
+        f"- Source metrics: {mtxt}",
+        f"- Why it works: {br['why_it_works']}",
+        "",
+        "## Hook",
+        f"- **Say:** {br['hook']['spoken']}",
+        f"- **On screen:** {br['hook'].get('on_screen_text', '')}",
+        f"- **Visual hook:** {br['hook']['visual_hook']}",
+        "",
+        "## Script (word for word)",
+    ]
+    if isinstance(br["script"], list):
+        for part in br["script"]:
+            lines.append(f"**{part.get('section', '').upper()}:** {part['line']}")
+            lines.append("")
+    else:
+        lines.append(br["script"])
+    lines += ["## Shot list"]
+    for i, s in enumerate(br["shot_list"], 1):
+        lines.append(f"{i}. {s if isinstance(s, str) else s.get('description', '')}" +
+                     ("" if isinstance(s, str) or not s.get("framing") else f" ({s['framing']})"))
+    lines += ["", "## B-roll"]
+    for b in br["broll"] or ["none"]:
+        lines.append(f"- {b if isinstance(b, str) else b.get('description', '')}")
+    lines += ["", "## Editing instructions", br["editing_instructions"], "",
+              "## Caption", br["caption"], "", f"**CTA:** {br['cta']}"]
+    if br.get("claims"):
+        lines += ["", "## Claims and sources"]
+        lines += [f"- {c['claim']} — {c['source']}" for c in br["claims"]]
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")

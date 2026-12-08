@@ -1,0 +1,68 @@
+{
+  "crop": "fill",
+  "fg_y": 0.42,
+  "letterbox_px": 0,
+  "cut": {
+    "enabled": true,
+    "silence_db": -35,
+    "min_silence_s": 0.45,
+    "pad_s": 0.08,
+    "max_pause_s": 0.25,
+    "remove_retakes": true,
+    "remove_fillers": true
+  },
+  "grade": {
+    "contrast": 1.06,
+    "brightness": 0.0,
+    "saturation": 0.92,
+    "gamma": 1.0,
+    "cool_shadows": 0.04,
+    "lut": null
+  },
+  "subtitles": {
+    "enabled": true,
+    "words_per_caption": 2,
+    "font": "Inter ExtraBold",
+    "size": 84,
+    "uppercase": true,
+    "position_y": 1290,
+    "outline": 5,
+    "highlight_active_word": true
+  },
+  "hook_overlay": {
+    "enabled": true,
+    "duration_s": 3.0,
+    "font": "Inter ExtraBold",
+    "size": 68,
+    "y": 300,
+    "box": true
+  },
+  "broll": {
+    "enabled": true,
+    "clip_s": 2.5,
+    "min_gap_s": 6.0,
+    "max_inserts": 4
+  },
+  "music": {
+    "enabled": true,
+    "moods": [
+      "minimal",
+      "ambient",
+      "corporate"
+    ],
+    "volume_db": -26,
+    "duck": true
+  },
+  "end_card": {
+    "enabled": true,
+    "duration_s": 3.5,
+    "dim": 0.65
+  },
+  "human_review": [
+    "Offer wording matches config (no unconfirmed guarantee)",
+    "CTA keyword matches the DM automation"
+  ],
+  "key": "direct-response",
+  "name": "Direct-response sales video",
+  "description": "Offer-led, fast cuts, bold captions, CTA end card held 3.5s."
+}

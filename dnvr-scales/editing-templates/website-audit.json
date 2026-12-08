@@ -1,0 +1,69 @@
+{
+  "crop": "fit_black",
+  "fg_y": 0.4,
+  "letterbox_px": 0,
+  "cut": {
+    "enabled": true,
+    "silence_db": -35,
+    "min_silence_s": 0.45,
+    "pad_s": 0.08,
+    "max_pause_s": 0.5,
+    "remove_retakes": true,
+    "remove_fillers": true
+  },
+  "grade": {
+    "contrast": 1.0,
+    "brightness": 0.0,
+    "saturation": 1.0,
+    "gamma": 1.0,
+    "cool_shadows": 0.0,
+    "lut": null
+  },
+  "subtitles": {
+    "enabled": true,
+    "words_per_caption": 3,
+    "font": "Inter ExtraBold",
+    "size": 76,
+    "uppercase": false,
+    "position_y": 1380,
+    "outline": 5,
+    "highlight_active_word": true
+  },
+  "hook_overlay": {
+    "enabled": true,
+    "duration_s": 3.0,
+    "font": "Inter ExtraBold",
+    "size": 68,
+    "y": 300,
+    "box": true
+  },
+  "broll": {
+    "enabled": false,
+    "clip_s": 2.5,
+    "min_gap_s": 6.0,
+    "max_inserts": 4
+  },
+  "music": {
+    "enabled": true,
+    "moods": [
+      "minimal",
+      "ambient",
+      "corporate"
+    ],
+    "volume_db": -30,
+    "duck": true
+  },
+  "end_card": {
+    "enabled": true,
+    "duration_s": 2.5,
+    "dim": 0.55
+  },
+  "human_review": [
+    "Only audit sites with the owner's permission or public sites without naming the business",
+    "Blur phone numbers and names",
+    "Add arrows/circles on key issues"
+  ],
+  "key": "website-audit",
+  "name": "Website audit",
+  "description": "Screen recording of a site teardown with a face-cam if present. Fitted on black, captions below, CTA end card."
+}

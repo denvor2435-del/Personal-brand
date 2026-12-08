@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DNVR SCALES · Content Ops</title>
+<style>
+  :root { --bg:#0A0A0A; --panel:#141414; --line:#262626; --text:#F5F5F5; --muted:#9CA3AF; --blue:#4C8DFF; --red:#F87171; --amber:#FBBF24; --green:#34D399; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 Inter, system-ui, -apple-system, Segoe UI, sans-serif; }
+  header { display:flex; align-items:center; gap:24px; padding:18px 28px; border-bottom:1px solid var(--line); position:sticky; top:0; background:var(--bg); z-index:5; }
+  header h1 { font-size:16px; letter-spacing:.12em; margin:0; font-weight:800; }
+  header h1 span { color:var(--blue); }
+  nav { display:flex; gap:4px; flex-wrap:wrap; }
+  nav button { background:none; border:0; color:var(--muted); padding:8px 12px; border-radius:6px; cursor:pointer; font:inherit; }
+  nav button.on, nav button:hover { color:var(--text); background:var(--panel); }
+  .meta { margin-left:auto; color:var(--muted); font-size:13px; }
+  main { padding:24px 28px; max-width:1400px; }
+  h2 { font-size:20px; margin:0 0 16px; }
+  h3 { font-size:15px; margin:20px 0 8px; color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:.06em; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:14px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .card.click { cursor:pointer; } .card.click:hover { border-color:var(--blue); }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .pill { font-size:11px; font-weight:700; letter-spacing:.06em; padding:3px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
+  .pill.TOFU { color:#fff; } .pill.MOFU { color:var(--blue); border-color:var(--blue); } .pill.BOFU { background:var(--blue); color:#000; border-color:var(--blue); }
+  .status { font-size:12px; font-weight:700; color:var(--blue); }
+  .muted { color:var(--muted); font-size:13px; }
+  .flag { font-size:13px; padding:6px 10px; border-left:3px solid var(--amber); background:#1b1a14; margin:4px 0; border-radius:4px; }
+  .flag.error { border-color:var(--red); background:#1d1414; } .flag.needs_human { border-color:var(--blue); background:#121824; }
+  button.b { background:var(--text); color:#000; border:0; border-radius:6px; padding:8px 14px; font:inherit; font-weight:600; cursor:pointer; }
+  button.b.blue { background:var(--blue); } button.b.ghost { background:none; color:var(--text); border:1px solid var(--line); }
+  button.b.red { background:none; color:var(--red); border:1px solid var(--red); }
+  input, textarea, select { background:#0f0f0f; color:var(--text); border:1px solid var(--line); border-radius:6px; padding:8px; font:inherit; }
+  textarea { width:100%; min-height:90px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; } th, td { text-align:left; padding:8px; border-bottom:1px solid var(--line); vertical-align:top; } th { color:var(--muted); font-weight:600; }
+  .pipeline { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:18px; } .pipeline div { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:8px 12px; font-size:12px; color:var(--muted); } .pipeline b { display:block; color:var(--text); font-size:18px; }
+  .modal { position:fixed; inset:0; background:rgba(0,0,0,.75); display:none; align-items:flex-start; justify-content:center; overflow:auto; z-index:10; padding:40px 16px; }
+  .modal.open { display:flex; } .modal .card { width:min(980px, 100%); }
+  .script p { margin:6px 0 12px; } .script b { color:var(--blue); font-size:12px; letter-spacing:.06em; }
+  video { width:100%; max-width:360px; border-radius:10px; background:#000; aspect-ratio:9/16; }
+  .two { display:grid; grid-template-columns: 1fr 1fr; gap:18px; } @media (max-width:800px) { .two { grid-template-columns:1fr; } }
+  .kpi { display:grid; grid-template-columns:repeat(auto-fill, minmax(150px,1fr)); gap:10px; margin-bottom:18px; }
+  .kpi div { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:12px; } .kpi b { display:block; font-size:22px; } .kpi .lead b { color:var(--blue); }
+  pre { white-space:pre-wrap; background:#0f0f0f; padding:12px; border-radius:8px; border:1px solid var(--line); font-size:13px; }
+  a { color:var(--blue); }
+  #toast { position:fixed; bottom:20px; right:20px; background:var(--blue); color:#000; padding:10px 16px; border-radius:8px; font-weight:600; display:none; z-index:20; }
+</style>
+</head>
+<body>
+<header>
+  <h1>DNVR <span>SCALES</span></h1>
+  <nav id="nav"></nav>
+  <div class="meta" id="meta"></div>
+</header>
+<main id="main"></main>
+<div class="modal" id="modal"><div class="card" id="modalBody"></div></div>
+<div id="toast"></div>
+<script>
+const TABS = [["today","Today"],["review","Review"],["calendar","Calendar"],["analytics","Analytics & leads"],["references","References"],["niche","Niche"],["briefing","Briefing"]];
+let tab = location.hash.slice(1) || "today", curDate = null;
+const $ = s => document.querySelector(s);
+function h(tag, attrs = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (k === "class") e.className = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (v !== null && v !== undefined && v !== false) e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const k of kids.flat()) if (k !== null && k !== undefined && k !== false) e.append(k instanceof Node ? k : String(k));
+  return e;
+}
+async function api(path, opts = {}) {
+  const headers = {"X-DNVR-Client": "1", ...(opts.headers || {})};
+  const tok = localStorage.getItem("dnvrToken"); if (tok) headers["X-DNVR-Token"] = tok;
+  const r = await fetch(path, {...opts, headers});
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) { toast(j.error || r.statusText, true); throw new Error(j.error); }
+  return j;
+}
+const post = (p, body = {}) => api(p, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+function toast(msg, bad) { const t = $("#toast"); t.textContent = msg; t.style.background = bad ? "var(--red)" : "var(--blue)"; t.style.display = "block"; setTimeout(() => t.style.display = "none", 3500); }
+function nav() { $("#nav").replaceChildren(...TABS.map(([k, l]) => h("button", {class: k === tab ? "on" : "", onclick: () => { tab = k; location.hash = k; render(); }}, l))); }
+const mediaUrl = p => { if (!p) return null; const [dir, ...rest] = p.split("/"); const kind = {"finished-videos":"finished","approved-videos":"approved","published-videos":"published"}[dir]; return kind ? `/media/${kind}/${encodeURIComponent(rest.join("/"))}` : null; };
+function flags(list) { return (list || []).map(f => h("div", {class: "flag " + f.severity}, `${f.kind}: ${f.message}`)); }
+
+async function render() {
+  nav();
+  const m = $("#main"); m.replaceChildren(h("p", {class: "muted"}, "Loading…"));
+  try { await ({today, review, calendar, analytics, references, niche, briefing}[tab])(m); } catch (e) { m.replaceChildren(h("p", {class: "muted"}, "Error: " + e.message)); }
+}
+
+async function today(m) {
+  const s = await api("/api/state" + (curDate ? "?date=" + curDate : ""));
+  curDate = s.date;
+  $("#meta").textContent = `niche: ${s.niche}`;
+  const pick = h("select", {onchange: e => { curDate = e.target.value; render(); }}, ...[...new Set([s.date, ...s.dates])].sort().reverse().map(d => h("option", {value: d, selected: d === s.date}, d)));
+  const dateIn = h("input", {type: "date", value: s.date, onchange: e => { curDate = e.target.value; render(); }});
+  m.replaceChildren(
+    h("div", {class: "row"}, h("h2", {}, `Videos for ${s.date} (${s.videos.length}/${s.per_day})`), pick, dateIn),
+    h("div", {class: "pipeline"}, ...s.statuses.map(st => h("div", {}, h("b", {}, s.counts[st] || 0), st.replaceAll("_", " ")))),
+    s.unmatched_footage.length ? h("div", {}, h("h3", {}, "Unmatched footage"), ...s.unmatched_footage.map(u => h("div", {class: "flag needs_human"}, `${u.path}: ${u.match_method}`))) : "",
+    s.videos.length ? h("div", {class: "grid"}, ...s.videos.map(card)) : h("p", {class: "muted"}, "No briefs for this date yet. Run /generate-scripts in Claude Code."));
+}
+function card(v) {
+  return h("div", {class: "card click", onclick: () => openVideo(v.id)},
+    h("div", {class: "row"}, h("span", {class: "pill " + v.funnel}, v.funnel), h("span", {class: "status"}, v.editing_now ? "EDITING…" : v.status.replaceAll("_", " ")), h("span", {class: "muted"}, `#${v.slot} · ${v.template}`)),
+    h("p", {style: "margin:10px 0 6px;font-weight:700"}, v.title),
+    h("p", {class: "muted", style: "margin:0"}, v.hook || ""),
+    v.scheduled ? h("p", {class: "muted"}, "Scheduled: " + v.scheduled) : "",
+    v.flags.length ? h("p", {class: "muted", style: "color:var(--amber)"}, `${v.flags.length} flag(s)`) : "");
+}
+
+async function openVideo(id) {
+  const v = await api("/api/video/" + id), b = v.brief, modal = $("#modal");
+  const insp = b.inspiration || {}, met = insp.metrics || {};
+  const metTxt = met.verified ? Object.entries(met).filter(([k, x]) => typeof x === "number").map(([k, x]) => `${k}: ${x.toLocaleString()}`).join(" · ") + ` (as of ${met.as_of}; ${met.how_verified})` : "Not verified";
+  const actions = h("div", {class: "row", style: "margin:12px 0"});
+  const note = h("input", {placeholder: "Note (required to reject)", style: "flex:1;min-width:200px"});
+  const act = async (path, body, msg) => { await post(`/api/video/${id}/${path}`, body); toast(msg); modal.classList.remove("open"); render(); };
+  if (v.status === "SCRIPTED") actions.append(h("button", {class: "b blue", onclick: () => act("approve-script", {}, "Script approved: ready to film")}, "Approve script"), note, h("button", {class: "b red", onclick: () => note.value ? act("reject-script", {note: note.value}, "Script sent back") : toast("Add a note", true)}, "Reject script"));
+  if (v.status === "REVIEW") actions.append(h("button", {class: "b blue", onclick: () => act("approve-video", {}, "Video approved")}, "Approve video"), note,
+    h("button", {class: "b red", onclick: () => note.value ? act("reject-video", {note: note.value, action: "reedit"}, "Sent back to CUT") : toast("Add a note", true)}, "Re-edit"),
+    h("button", {class: "b red", onclick: () => note.value ? act("reject-video", {note: note.value, action: "reshoot"}, "Marked for reshoot") : toast("Add a note", true)}, "Reshoot"));
+  if (v.status === "FILMED") actions.append(h("button", {class: "b blue", onclick: () => act("process", {}, "Editing started")}, "Edit now"));
+  if (v.status === "SCHEDULED") { const url = h("input", {placeholder: "Reel URL once posted", style: "flex:1"}); actions.append(url, h("button", {class: "b", onclick: () => act("published", {url: url.value}, "Marked published")}, "Mark published")); }
+  if (["PUBLISHED", "ANALYSED"].includes(v.status)) actions.append(metricsForm(id));
+  const upload = ["READY_TO_FILM", "SCRIPTED", "FILMED", "REVIEW"].includes(v.status) ? h("div", {}, h("h3", {}, "Upload raw footage"),
+    h("input", {type: "file", accept: "video/*", onchange: async e => { const f = e.target.files[0]; if (!f) return; toast("Uploading " + f.name + "…");
+      const r = await api(`/api/upload?video_id=${id}&filename=${encodeURIComponent(f.name)}`, {method: "PUT", body: f}); toast("Saved " + r.saved); modal.classList.remove("open"); render(); }})) : "";
+  const vidSrc = mediaUrl(v.published_path || v.approved_path || v.output_path);
+  const script = Array.isArray(b.script) ? b.script.map(p => h("p", {}, h("b", {}, (p.section || "").toUpperCase()), h("br"), p.line)) : [h("p", {}, b.script)];
+  $("#modalBody").replaceChildren(
+    h("div", {class: "row"}, h("span", {class: "pill " + v.funnel}, v.funnel), h("span", {class: "status"}, v.status), h("span", {class: "muted"}, `${v.id} · ${v.template} · ~${b.estimated_duration_s}s`), h("button", {class: "b ghost", style: "margin-left:auto", onclick: () => modal.classList.remove("open")}, "Close")),
+    h("h2", {style: "margin-top:12px"}, v.title), actions, ...flags(v.flags),
+    h("div", {class: "two"},
+      h("div", {class: "script"}, h("h3", {}, "Hook"), h("p", {}, h("b", {}, "SAY"), h("br"), b.hook.spoken), h("p", {}, h("b", {}, "ON SCREEN"), h("br"), b.hook.on_screen_text || "-"), h("p", {}, h("b", {}, "VISUAL"), h("br"), b.hook.visual_hook),
+        h("h3", {}, "Script"), ...script,
+        h("h3", {}, "Shot list"), h("ol", {}, ...(b.shot_list || []).map(s => h("li", {}, typeof s === "string" ? s : `${s.description}${s.framing ? " (" + s.framing + ")" : ""}`))),
+        h("h3", {}, "B-roll"), h("ul", {}, ...(b.broll || []).map(s => h("li", {}, typeof s === "string" ? s : s.description))),
+        h("h3", {}, "Editing"), h("p", {}, b.editing_instructions),
+        h("h3", {}, "Caption"), h("pre", {}, b.caption + (b.hashtags ? "\n\n" + b.hashtags.join(" ") : "")), h("p", {}, h("b", {}, "CTA "), b.cta),
+        h("h3", {}, "Business outcome"), h("p", {}, b.business_outcome), h("p", {class: "muted"}, "Audience: " + b.target_audience)),
+      h("div", {}, vidSrc ? h("div", {}, h("h3", {}, "Preview"), h("video", {src: vidSrc, controls: true, preload: "metadata"})) : h("p", {class: "muted"}, "No edited video yet."),
+        v.edl ? h("div", {}, h("h3", {}, "QC"), h("p", {}, `${v.edl.qc.status} · ${v.edl.qc.duration}s · ${v.edl.qc.lufs ?? "-"} LUFS`), ...v.edl.qc.warnings.map(w => h("div", {class: "flag"}, w)), ...v.edl.qc.fails.map(w => h("div", {class: "flag error"}, w)),
+          h("p", {class: "muted"}, `Kept ${v.edl.kept_segments.length} segment(s) of ${v.edl.source_duration.toFixed(1)}s source; transcript: ${v.edl.transcript_engine || "none"}`)) : "",
+        upload,
+        h("h3", {}, "Inspiration"), insp.url ? h("p", {}, h("a", {href: insp.url, target: "_blank", rel: "noopener noreferrer"}, insp.url)) : h("p", {class: "muted"}, insp.note || "None"),
+        h("p", {class: "muted"}, `${insp.creator || ""} ${insp.platform ? "· " + insp.platform : ""}`), h("p", {class: "muted"}, "Source metrics: " + metTxt), h("p", {}, b.why_it_works),
+        h("h3", {}, "History"), ...v.events.map(e => h("div", {class: "muted"}, `${e.at.slice(0, 16).replace("T", " ")} · ${e.from_status || "new"} → ${e.to_status} · ${e.actor}${e.note ? " · " + e.note : ""}`)))));
+  modal.classList.add("open");
+}
+function metricsForm(id) {
+  const fields = ["views", "reach", "watch_time_s", "avg_watch_s", "retention_pct", "shares", "saves", "likes", "comments", "profile_visits", "follows"];
+  const ins = Object.fromEntries(fields.map(f => [f, h("input", {placeholder: f, type: "number", style: "width:110px"})]));
+  return h("div", {class: "row"}, ...Object.values(ins), h("button", {class: "b", onclick: async () => { await post(`/api/video/${id}/metrics`, Object.fromEntries(fields.map(f => [f, ins[f].value]))); toast("Metrics saved"); }}, "Save metrics"));
+}
+
+async function review(m) {
+  const s = await api("/api/state");
+  m.replaceChildren(h("h2", {}, `Waiting for your approval (${s.review.length})`),
+    s.review.length ? h("div", {class: "grid"}, ...s.review.map(v => h("div", {class: "card"}, card(v), mediaUrl(v.output_path) ? h("video", {src: mediaUrl(v.output_path), controls: true, preload: "metadata", style: "margin-top:10px"}) : "",
+      h("div", {class: "row", style: "margin-top:10px"}, h("button", {class: "b blue", onclick: async () => { await post(`/api/video/${v.id}/approve-video`); toast("Approved"); render(); }}, "Approve"), h("button", {class: "b ghost", onclick: () => openVideo(v.id)}, "Details / reject"))))) : h("p", {class: "muted"}, "Nothing in review."));
+}
+
+async function calendar(m) {
+  const c = await api("/api/calendar");
+  m.replaceChildren(h("div", {class: "row"}, h("h2", {}, "Calendar"), h("button", {class: "b blue", onclick: async () => { const r = await post("/api/queue"); toast(`Scheduled ${r.scheduled.length}`); render(); }}, "Schedule approved videos")),
+    h("p", {class: "muted"}, `Publishing mode: ${c.auto_publish ? "AUTOMATIC (Instagram API)" : "manual queue (Meta Business Suite)"} · calendar data age: ${c.busy_age_hours == null ? "never synced" : c.busy_age_hours.toFixed(1) + "h"}`),
+    c.dst_mismatch.length ? h("div", {class: "flag"}, "UK/US clocks out of step on: " + c.dst_mismatch.join(", ")) : "",
+    ...c.filming.warnings.map(w => h("div", {class: "flag"}, w)),
+    h("div", {class: "two"},
+      h("div", {}, h("h3", {}, "Filming sessions (next 7 days)"), h("table", {}, h("tr", {}, h("th", {}, "Date"), h("th", {}, "Slot (UK | ET | CT)")), ...c.filming.plan.map(p => h("tr", {}, h("td", {}, p.date), h("td", {}, p.display || p.note)))),
+        h("h3", {}, "Protected windows"), h("table", {}, ...c.protected.map(p => h("tr", {}, h("td", {}, p.name), h("td", {}, `${p.when} → ${p.end_uk} UK`))))),
+      h("div", {}, h("h3", {}, `Publishing queue (${c.queue.length})`), ...c.queue.map(q => h("div", {class: "card", style: "margin-bottom:10px"}, h("div", {class: "row"}, h("span", {class: "pill " + q.funnel}, q.funnel), h("b", {}, q.when)), h("p", {}, q.title), h("p", {class: "muted"}, q.file), h("pre", {}, q.caption))))));
+}
+
+async function analytics(m) {
+  const a = await api("/api/analytics"), t = a.totals || {};
+  const k = (label, v, lead) => h("div", {class: lead ? "lead" : ""}, h("b", {}, (v || 0).toLocaleString()), label);
+  const lf = {video_id: h("input", {placeholder: "Video ID (optional)"}), ref: h("input", {placeholder: "Ref (DM handle / note, no names in public)"}), qualified: h("input", {type: "checkbox"}), appointment: h("input", {type: "checkbox"}), client: h("input", {type: "checkbox"}), revenue: h("input", {type: "number", placeholder: "Revenue $", style: "width:120px"})};
+  m.replaceChildren(h("h2", {}, "Analytics"),
+    h("div", {class: "kpi"}, k("Revenue $", t.revenue, 1), k("Clients", t.clients, 1), k("Sales appointments", t.sales_appointments, 1), k("Qualified B2B DMs", t.qualified_dms, 1), k("Profile visits", t.profile_visits), k("Follows", t.follows), k("Views", t.views), k("Saves", t.saves), k("Shares", t.shares)),
+    h("h3", {}, "Recommendations"), h("ul", {}, ...a.recommendations.map(r => h("li", {}, r))),
+    h("h3", {}, "By funnel stage"), table(a.by_funnel), h("h3", {}, "By format"), table(a.by_template),
+    h("h3", {}, "Top videos by business score"), h("table", {}, h("tr", {}, ...["Video", "Title", "Score", "Views", "Saves", "Qualified DMs", "Appts", "Revenue"].map(x => h("th", {}, x))), ...a.top.map(p => h("tr", {}, h("td", {}, p.video_id), h("td", {}, p.title), h("td", {}, p.business_score), h("td", {}, p.views), h("td", {}, p.saves), h("td", {}, p.qualified_dms), h("td", {}, p.sales_appointments), h("td", {}, p.revenue)))),
+    h("h3", {}, "Qualified leads"),
+    h("div", {class: "row card"}, lf.video_id, lf.ref, h("label", {}, lf.qualified, " qualified"), h("label", {}, lf.appointment, " appointment"), h("label", {}, lf.client, " client"), lf.revenue,
+      h("button", {class: "b blue", onclick: async () => { await post("/api/leads", {video_id: lf.video_id.value, ref: lf.ref.value, qualified: lf.qualified.checked, appointment: lf.appointment.checked, client: lf.client.checked, revenue: lf.revenue.value}); toast("Lead saved"); render(); }}, "Add lead")),
+    h("table", {}, h("tr", {}, ...["#", "Date", "Video", "Ref", "Qualified", "Appt", "Client", "Revenue"].map(x => h("th", {}, x))), ...a.leads.map(l => h("tr", {}, h("td", {}, l.id), h("td", {}, l.created_at.slice(0, 10)), h("td", {}, l.video_id || "-"), h("td", {}, l.ref), ...["qualified", "appointment", "client"].map(f => h("td", {}, h("input", {type: "checkbox", checked: !!l[f], onchange: async e => { await post("/api/leads", {id: l.id, [f]: e.target.checked ? 1 : 0}); toast("Updated"); }}))), h("td", {}, "$" + (l.revenue || 0).toLocaleString())))));
+}
+function table(groups) {
+  const rows = Object.entries(groups || {});
+  if (!rows.length) return h("p", {class: "muted"}, "No data yet.");
+  return h("table", {}, h("tr", {}, ...["Group", "Videos", "Avg views", "Qualified DMs / 1k views", "Save rate %", "Avg score"].map(x => h("th", {}, x))), ...rows.map(([k, g]) => h("tr", {}, h("td", {}, k), h("td", {}, g.videos), h("td", {}, g.avg_views), h("td", {}, g.qualified_dms_per_1k_views), h("td", {}, g.save_rate_pct), h("td", {}, g.avg_business_score))));
+}
+
+async function references(m) {
+  const r = await api("/api/references" + (curDate ? "?date=" + curDate : ""));
+  m.replaceChildren(h("h2", {}, `Viral references · ${r.date}`), h("p", {class: "muted"}, `${(r.queries || []).length} search queries logged`),
+    (r.references || []).length ? h("table", {}, h("tr", {}, ...["Creator", "Platform", "Hook", "Format", "Metrics", "Link"].map(x => h("th", {}, x))),
+      ...r.references.map(x => h("tr", {}, h("td", {}, x.creator), h("td", {}, x.platform), h("td", {}, x.hook_text), h("td", {}, x.format),
+        h("td", {}, x.metrics && x.metrics.verified ? Object.entries(x.metrics).filter(([k, v]) => typeof v === "number").map(([k, v]) => `${k} ${v.toLocaleString()}`).join(", ") + ` (${x.metrics.as_of})` : "not verified"),
+        h("td", {}, x.url ? h("a", {href: x.url, target: "_blank", rel: "noopener noreferrer"}, "open") : "-")))) : h("p", {class: "muted"}, "No references for this date. Run /daily-research."));
+}
+
+async function niche(m) {
+  const n = await api("/api/niche"), c = n.current;
+  const sel = h("select", {}, ...n.niches.map(s => h("option", {value: s, selected: s === n.active}, s)));
+  const slug = h("input", {placeholder: "new-niche-slug"}), name = h("input", {placeholder: "Full name"}), who = h("input", {placeholder: "Who exactly (owners of...)", style: "flex:1"});
+  const ta = (v) => h("textarea", {}, (v || []).join("\n"));
+  const pains = ta(c.pain_points_to_validate), kws = ta(c.keyword_bank), angle = h("textarea", {}, c.offer_angle || "");
+  m.replaceChildren(h("h2", {}, "Target niche"), h("p", {class: "muted"}, "All three agents read the active niche from config. Changing it affects the next batch; existing briefs keep theirs."),
+    h("div", {class: "card"}, h("div", {class: "row"}, h("b", {}, "Active: "), sel, h("button", {class: "b blue", onclick: async () => { await post("/api/niche", {set: sel.value}); toast("Niche set to " + sel.value); render(); }}, "Switch niche"))),
+    h("div", {class: "card", style: "margin-top:12px"}, h("h3", {style: "margin-top:0"}, "Create a niche"), h("div", {class: "row"}, slug, name, who, h("button", {class: "b", onclick: async () => { await post("/api/niche", {new: slug.value, name: name.value, who: who.value}); toast("Created " + slug.value); render(); }}, "Create"))),
+    h("div", {class: "card", style: "margin-top:12px"}, h("h3", {style: "margin-top:0"}, `Edit: ${c.name}`), h("p", {class: "muted"}, c.audience.who),
+      h("p", {}, "Pain points (hypotheses to validate, one per line)"), pains, h("p", {}, "Keyword bank (their words)"), kws, h("p", {}, "Offer angle"), angle,
+      h("p", {class: "muted"}, `Facts with sources: ${(c.facts || []).length} · Guarantee: ${c.guarantee || "none confirmed"}`),
+      h("button", {class: "b blue", onclick: async () => { await post("/api/niche", {update: {pain_points_to_validate: pains.value.split("\n").filter(Boolean), keyword_bank: kws.value.split("\n").filter(Boolean), offer_angle: angle.value}}); toast("Saved"); }}, "Save")));
+}
+
+async function briefing(m) {
+  const b = await api("/api/briefing");
+  m.replaceChildren(h("h2", {}, "Daily briefing"), h("pre", {}, b.text));
+}
+
+$("#modal").addEventListener("click", e => { if (e.target.id === "modal") e.target.classList.remove("open"); });
+render();
+setInterval(() => { if (!$("#modal").classList.contains("open") && ["today", "review"].includes(tab)) render(); }, 30000);
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "_comment": "How the workflow controller calls Claude Code headlessly for agent steps. Only used with ./dnvr run-daily --with-claude.",
+  "claude_command": ["claude", "-p", "--permission-mode", "acceptEdits", "--allowedTools", "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Task,Bash(./dnvr:*)"],
+  "claude_timeout_seconds": 1800,
+  "step_max_attempts": 3,
+  "prompts": {
+    "viral": "Use the viral subagent. Run the daily research and write the {count} briefs for {date} following .claude/agents/viral.md, then run ./dnvr brief import {date} and fix every validation error it reports.",
+    "ops_calendar": "Use the ops subagent. Refresh calendar/busy.json for the next 7 days from Google Calendar (read only), then run ./dnvr plan-filming --date {date}."
+  }
+}

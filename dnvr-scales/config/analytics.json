@@ -1,0 +1,17 @@
+{
+  "_comment": "Business score weights. Revenue and leads dominate; follower growth is a tiebreaker. Edit to taste.",
+  "business_score_weights": {
+    "revenue": 1.0,
+    "clients": 500,
+    "sales_appointments": 150,
+    "qualified_dms": 40,
+    "profile_visits": 0.5,
+    "saves": 0.5,
+    "shares": 0.8,
+    "follows": 0.3,
+    "views": 0.002
+  },
+  "analyse_after_hours": 72,
+  "instagram_insight_metrics": ["views", "reach", "saved", "shares", "likes", "comments", "total_interactions", "ig_reels_avg_watch_time", "ig_reels_video_view_total_time", "profile_visits", "follows"],
+  "_metrics_note": "Meta renames Insights metrics between Graph API versions. If a fetch fails, check the current Reels metric names in Meta's docs and edit this list."
+}

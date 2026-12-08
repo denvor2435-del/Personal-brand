@@ -1,0 +1,35 @@
+{
+  "slug": "snow-removal",
+  "name": "Snow removal, commercial snow plowing, ice management and landscaping",
+  "short_name": "snow removal companies",
+  "status": "active",
+  "audience": {
+    "who": "Owners of US snow removal, commercial snow plowing, ice management and landscaping companies (often landscapers who plow in winter).",
+    "company_size": "Owner-operators to 50-truck operations; owner still involved in sales.",
+    "regions": ["Midwest", "Northeast", "Mountain states"],
+    "time_zones": ["America/Chicago", "America/New_York"],
+    "decision_maker": "Owner / operations manager",
+    "buyers_they_sell_to": "Commercial property managers, HOAs, retail plazas, medical offices, industrial sites; residential driveways for smaller operators."
+  },
+  "pain_points_to_validate": [
+    "Seasonal revenue: income swings between winter (snow) and summer (landscaping).",
+    "Commercial contracts are often decided before the season; missing the bidding window means waiting a year.",
+    "Relying on word of mouth and the same few property managers.",
+    "Slow or no follow-up on enquiries during storms when everyone is out plowing.",
+    "Liability and slip-and-fall risk makes property managers cautious about switching providers.",
+    "Per-push vs seasonal vs per-event pricing confuses buyers and invites price shopping."
+  ],
+  "_pain_points_note": "These are hypotheses for content and research calls, not facts. Never present them as statistics. Replace with the owners' own words from calls.",
+  "keyword_bank": ["property manager", "seasonal contract", "per push", "salting", "ice management", "slip and fall", "bid season", "HOA", "retail lot", "storm", "crew", "trucks sitting idle", "landscaping off-season", "word of mouth", "RFP"],
+  "seasonality": {
+    "peak": "November to March (service delivery)",
+    "selling_window": "Late summer to autumn for commercial contracts (validate on calls)",
+    "content_angle_now": "Mid-season: storms, missed calls during storms, next-season contract planning, off-season landscaping pipeline."
+  },
+  "facts": [],
+  "_facts_note": "Only numbers with a named source go here, e.g. {\"say\": \"...\", \"source\": \"...\", \"url\": \"...\", \"checked\": \"YYYY-MM-DD\"}. Scripts may only use numbers from this list or the founder's own scoreboard.",
+  "offer_angle": "Win more commercial contracts and fill the landscaping off-season: ads to property managers + AI that answers and qualifies every enquiry, even mid-storm.",
+  "guarantee": null,
+  "competitor_creators_to_study": [],
+  "_competitors_note": "VIRAL fills this with real accounts it has verified exist (handle + URL)."
+}

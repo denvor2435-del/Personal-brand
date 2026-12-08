@@ -1,0 +1,14 @@
+{
+  "slug": "new-niche-slug",
+  "name": "Full niche name",
+  "short_name": "plural short name, e.g. roofing companies",
+  "status": "preset",
+  "audience": {"who": "", "company_size": "", "regions": [], "time_zones": ["America/New_York"], "decision_maker": "Owner", "buyers_they_sell_to": ""},
+  "pain_points_to_validate": [],
+  "keyword_bank": [],
+  "seasonality": {"peak": "", "selling_window": "", "content_angle_now": ""},
+  "facts": [],
+  "offer_angle": "",
+  "guarantee": null,
+  "competitor_creators_to_study": []
+}

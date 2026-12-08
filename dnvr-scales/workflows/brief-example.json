@@ -1,0 +1,49 @@
+{
+  "_comment": "EXAMPLE ONLY: the shape of a brief. Values are illustrative placeholders, not research. Copy to content-scripts/<date>/<video_id>.json and replace everything.",
+  "video_id": "DNVR-20261209-03",
+  "date": "2026-12-09",
+  "slot": 3,
+  "funnel_stage": "MOFU",
+  "niche": "snow-removal",
+  "format": "website-audit",
+  "inspiration": {
+    "url": null,
+    "note": "Original format: no source video. If you adapt a real video, put its URL here and set found_via.",
+    "platform": null,
+    "creator": null,
+    "found_via": null,
+    "accessed_at": null,
+    "metrics": {"verified": false}
+  },
+  "why_it_works": "Audits show expertise without claiming results: the viewer sees their own problem on someone else's site.",
+  "target_audience": "Owner of a 5-20 truck commercial snow removal company in the Midwest who gets most work from word of mouth.",
+  "title": "I audited a snow removal website in 60 seconds",
+  "hook": {
+    "spoken": "If a property manager lands on your website tonight, this is what they see.",
+    "on_screen_text": "Would a property manager hire you from this?",
+    "visual_hook": "Phone held up to camera showing a slow-loading snow removal homepage, then a hard cut to the screen recording."
+  },
+  "script": [
+    {"section": "hook", "line": "If a property manager lands on your website tonight, this is what they see."},
+    {"section": "story", "line": "I picked a snow removal company at random and opened their site on my phone, like a property manager would at ten at night."},
+    {"section": "lesson", "line": "Problem one: there's no way to ask for a quote without calling. Problem two: nothing says they do commercial lots. Problem three: the only phone number is buried at the bottom."},
+    {"section": "lesson", "line": "A property manager comparing three companies picks the one that makes it easy. That's not about price. It's about friction."},
+    {"section": "action", "line": "Want me to record one of these for your website? Comment AUDIT and I'll send it over, free."}
+  ],
+  "shot_list": [
+    {"description": "Hook to camera holding phone", "framing": "medium close-up, eye level"},
+    {"description": "Screen recording of the site on mobile", "framing": "screen capture 9:16 or 16:9"},
+    {"description": "Close the loop to camera with the CTA", "framing": "medium close-up"}
+  ],
+  "broll": [
+    {"description": "Snow plow at night clearing a lot (own footage or licensed)", "tags": ["plow", "snow", "lot"], "source": "own or licensed stock"}
+  ],
+  "editing_instructions": "Use the website-audit template. Circle each problem as it is mentioned. Blur the company name, logo and phone number.",
+  "estimated_duration_s": 32,
+  "caption": "Your website is your 2am salesperson. Here's what mine would fix first. Comment AUDIT for a free teardown of yours.",
+  "hashtags": ["#snowremoval", "#snowplowing", "#commercialsnowremoval"],
+  "cta": "Comment AUDIT for a free teardown",
+  "end_card_text": "Comment AUDIT",
+  "business_outcome": "Qualified DMs from snow removal owners asking for an audit (lead magnet).",
+  "claims": []
+}

@@ -1,0 +1,54 @@
+{
+  "_comment": "Central brand configuration. Every agent and script reads this file. Change the niche with ./dnvr niche set <slug> (or the dashboard), never by editing agent prompts.",
+  "brand": {
+    "personal_brand": "DNVR SCALES",
+    "agency": "DNVRLEADS",
+    "website": "https://dnvrleads.com",
+    "founder_location": "United Kingdom",
+    "target_market": "United States",
+    "instagram_handle": "TODO: your Instagram handle, e.g. @dnvrscales",
+    "founder_story": "UK founder building a US-focused lead generation agency from zero, documented in public. Works shifts and cold-calls US business owners around them."
+  },
+  "active_niche": "snow-removal",
+  "offer": {
+    "core": "Meta ads + AI lead qualification + AI receptionist, so every enquiry is answered, qualified and booked.",
+    "lead_magnet": "Free website and lead-flow audit (recorded screen-share teardown of the owner's site and Google profile).",
+    "primary_cta": "DM me the word AUDIT and I'll record a free teardown of your website.",
+    "booking_cta": "Book a 15-minute call at dnvrleads.com",
+    "guarantee": "CONFIRM PER NICHE: the garage-coating offer used '10 qualified estimates in 30 days or no fee'. Do not state a guarantee on camera until it is confirmed in the active niche file.",
+    "proof_status": "No clients yet. Never imply results, testimonials or case studies that do not exist."
+  },
+  "audience_rule": "Content attracts business OWNERS in the active niche, not aspiring agency owners. Founder-journey content is allowed only when the lesson is useful to a business owner.",
+  "voice": {
+    "tone": ["founder-led", "educational", "documentary", "authentic", "authoritative"],
+    "language": "Plain, honest, direct. UK spelling in captions and docs; US terms for the industry (estimate, crew, lot, property manager).",
+    "do": ["Say 'you' in the first line", "Talk about the job they lost, not the feature", "Use real numbers with a source, or none", "Short sentences that are easy to say out loud"],
+    "dont": ["Hype words (insane, crazy, game-changer)", "Fake urgency", "Invented stats or client results", "Agency jargon (ROAS, funnel, CPL) without explaining it", "Course material (Mino Lee / Launch Lab) quoted or shown"]
+  },
+  "aesthetic": {
+    "style": "Premium, minimalist: black, white and subtle blue.",
+    "colors": {"black": "#0A0A0A", "white": "#FFFFFF", "blue": "#4C8DFF", "grey": "#9CA3AF"},
+    "font_family": "Inter",
+    "font_files": ["editing-assets/fonts/Inter-ExtraBold.otf", "editing-assets/fonts/Inter-Bold.otf", "editing-assets/fonts/Inter-Medium.otf"]
+  },
+  "funnel_distribution": {"TOFU": 4, "MOFU": 3, "BOFU": 1},
+  "funnel_definitions": {
+    "TOFU": "Attention: storytelling, relatable problems, industry commentary. Goal: reach and follows from niche owners.",
+    "MOFU": "Education: website audits, marketing breakdowns, system demonstrations. Goal: trust, saves, profile visits.",
+    "BOFU": "Conversion: offer, lead magnet, direct response. Goal: qualified DMs and booked calls."
+  },
+  "posting": {
+    "videos_per_day": 8,
+    "primary_platform": "instagram_reels",
+    "secondary_platforms": ["tiktok", "youtube_shorts"],
+    "publish_times_tz": "America/New_York",
+    "publish_times": ["07:00", "09:00", "11:00", "12:30", "15:00", "17:00", "19:00", "21:00"],
+    "auto_publish": false,
+    "_auto_publish_note": "Two locks: this flag AND DNVR_AUTO_PUBLISH=true in .env. Both must be true or nothing is published automatically."
+  },
+  "goals": {
+    "followers": {"from": 0, "to": 10000, "platform": "instagram"},
+    "priority_order": ["revenue", "clients", "sales_appointments", "qualified_b2b_dms", "profile_visits", "followers"]
+  },
+  "backlog_days_target": 7
+}

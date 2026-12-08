@@ -1,0 +1,110 @@
+{
+  "_comment": "Times are wall-clock in the zone given. DST is handled by the IANA zone database (zoneinfo), so 14:00 Europe/London stays 14:00 UK all year and its US equivalent moves automatically.",
+  "home_timezone": "Europe/London",
+  "display_timezones": [
+    "Europe/London",
+    "America/New_York",
+    "America/Chicago"
+  ],
+  "protected_windows": [
+    {
+      "name": "Cold calling",
+      "days": [
+        "Mon",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "start": "14:00",
+      "end": "15:50",
+      "tz": "Europe/London",
+      "source": "DAILY-SCOREBOARD.md (90 dials, 2-3:50pm)"
+    },
+    {
+      "name": "Cold calling block 1",
+      "days": [
+        "Tue"
+      ],
+      "start": "14:00",
+      "end": "16:00",
+      "tz": "Europe/London",
+      "source": "Google Calendar recurring event (Tue 14:00-16:00 UK)"
+    },
+    {
+      "name": "Cold calling block 2",
+      "days": [
+        "Tue"
+      ],
+      "start": "21:00",
+      "end": "23:00",
+      "tz": "Europe/London",
+      "source": "Google Calendar recurring event (Tue 21:00-23:00 UK)"
+    }
+  ],
+  "protect_calendar_events_matching": [
+    "sales call",
+    "discovery",
+    "appointment",
+    "dnvr call",
+    "demo",
+    "cold call",
+    "dial",
+    "calling"
+  ],
+  "buffer_minutes": 15,
+  "filming": {
+    "mode": "daily",
+    "session_minutes": 90,
+    "earliest": "08:00",
+    "latest": "21:30",
+    "preferred_windows": [
+      {
+        "days": [
+          "Sat"
+        ],
+        "start": "08:30",
+        "end": "11:30",
+        "tz": "Europe/London",
+        "note": "Batch A (already in your calendar)"
+      },
+      {
+        "days": [
+          "Sun"
+        ],
+        "start": "13:00",
+        "end": "14:30",
+        "tz": "Europe/London",
+        "note": "Batch B (already in your calendar)"
+      },
+      {
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "start": "10:00",
+        "end": "13:30",
+        "tz": "Europe/London",
+        "note": "Weekday mornings before dials (CONFIRM: you work 16:00-24:00 Mon, Wed-Fri, so evenings are out)"
+      },
+      {
+        "days": [
+          "Tue"
+        ],
+        "start": "17:00",
+        "end": "20:30",
+        "tz": "Europe/London",
+        "note": "Tuesday gap between the two dial blocks"
+      }
+    ],
+    "event_title": "DNVR filming: {count} videos ({date})"
+  },
+  "calendar": {
+    "busy_file": "calendar/busy.json",
+    "max_busy_age_hours": 24,
+    "auto_create_events": false,
+    "_note": "OPS may only create Google Calendar events when auto_create_events is true or you approve the plan in chat."
+  }
+}

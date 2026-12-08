@@ -1,0 +1,42 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*token*.json
+credentials*.json
+
+# State and personal data (leads, metrics, calendar) stay local
+data/
+calendar/busy.json
+logs/*.log
+
+# Media (large; back up separately)
+raw-footage/*
+!raw-footage/.gitkeep
+finished-videos/*
+!finished-videos/.gitkeep
+approved-videos/*
+!approved-videos/.gitkeep
+published-videos/*
+!published-videos/.gitkeep
+editing-assets/music/*
+!editing-assets/music/.gitkeep
+!editing-assets/music/licenses.json
+editing-assets/broll/*
+!editing-assets/broll/.gitkeep
+!editing-assets/broll/index.json
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.wav
+*.mp3
+
+__pycache__/
+*.pyc
+.DS_Store
+calendar/briefings/*.md
+calendar/filming-plan-*
+calendar/publishing-queue.*
+analytics/insights.json

@@ -1,0 +1,68 @@
+{
+  "crop": "fill",
+  "fg_y": 0.42,
+  "letterbox_px": 0,
+  "cut": {
+    "enabled": true,
+    "silence_db": -35,
+    "min_silence_s": 0.45,
+    "pad_s": 0.08,
+    "max_pause_s": 0.35,
+    "remove_retakes": true,
+    "remove_fillers": true
+  },
+  "grade": {
+    "contrast": 1.06,
+    "brightness": 0.0,
+    "saturation": 0.92,
+    "gamma": 1.0,
+    "cool_shadows": 0.04,
+    "lut": null
+  },
+  "subtitles": {
+    "enabled": true,
+    "words_per_caption": 4,
+    "font": "Inter ExtraBold",
+    "size": 76,
+    "uppercase": false,
+    "position_y": 1250,
+    "outline": 5,
+    "highlight_active_word": true
+  },
+  "hook_overlay": {
+    "enabled": true,
+    "duration_s": 3.0,
+    "font": "Inter ExtraBold",
+    "size": 68,
+    "y": 300,
+    "box": true
+  },
+  "broll": {
+    "enabled": true,
+    "clip_s": 2.5,
+    "min_gap_s": 6.0,
+    "max_inserts": 4
+  },
+  "music": {
+    "enabled": true,
+    "moods": [
+      "minimal",
+      "ambient",
+      "corporate"
+    ],
+    "volume_db": -24,
+    "duck": true
+  },
+  "end_card": {
+    "enabled": true,
+    "duration_s": 2.5,
+    "dim": 0.55
+  },
+  "human_review": [
+    "Fair use: show only what you comment on, credit the source, no full re-uploads",
+    "Green-screen/split layout is manual"
+  ],
+  "key": "industry-commentary",
+  "name": "Industry commentary",
+  "description": "Reaction/commentary on industry news or a public post. Source shown top half, founder bottom."
+}

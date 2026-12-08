@@ -21,3 +21,6 @@ The user is taking Mino Lee's content course. Its notes are in `mino-lee-content
 - Never put paid course content into scripts: no Skool screens, word-for-word course scripts, the GPT passcode or course prompts.
 - Don't name or show prospects or clients without their consent.
 - Agency checkpoints come first. Content must never eat into dial time.
+
+## DNVR SCALES content system (`dnvr-scales/`)
+The automated multi-agent pipeline (VIRAL, CUT and OPS subagents, `./dnvr` CLI, dashboard) lives in `dnvr-scales/`. Its rules are in `dnvr-scales/CLAUDE.md`. Run its commands from that folder (`cd dnvr-scales`). The slash commands (`/run-daily`, `/generate-scripts`, ...) and agents are linked into `.claude/` here.

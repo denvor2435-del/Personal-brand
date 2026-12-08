@@ -1,0 +1,68 @@
+{
+  "crop": "fill",
+  "fg_y": 0.42,
+  "letterbox_px": 150,
+  "cut": {
+    "enabled": true,
+    "silence_db": -35,
+    "min_silence_s": 0.45,
+    "pad_s": 0.08,
+    "max_pause_s": 0.7,
+    "remove_retakes": true,
+    "remove_fillers": true
+  },
+  "grade": {
+    "contrast": 1.12,
+    "brightness": 0.0,
+    "saturation": 0.82,
+    "gamma": 1.0,
+    "cool_shadows": 0.07,
+    "lut": null
+  },
+  "subtitles": {
+    "enabled": true,
+    "words_per_caption": 5,
+    "font": "Inter Bold",
+    "size": 60,
+    "uppercase": false,
+    "position_y": 1240,
+    "outline": 5,
+    "highlight_active_word": false
+  },
+  "hook_overlay": {
+    "enabled": true,
+    "duration_s": 3.0,
+    "font": "Inter ExtraBold",
+    "size": 68,
+    "y": 300,
+    "box": true
+  },
+  "broll": {
+    "enabled": true,
+    "clip_s": 3.5,
+    "min_gap_s": 4.0,
+    "max_inserts": 8
+  },
+  "music": {
+    "enabled": true,
+    "moods": [
+      "cinematic",
+      "ambient"
+    ],
+    "volume_db": -18,
+    "duck": true
+  },
+  "end_card": {
+    "enabled": true,
+    "duration_s": 2.5,
+    "dim": 0.55
+  },
+  "human_review": [
+    "Music choice and emotional pacing",
+    "Which b-roll carries the story",
+    "Opening shot selection"
+  ],
+  "key": "founder-documentary",
+  "name": "Cinematic founder documentary",
+  "description": "Slower pacing, letterbox bars, cooler grade, more b-roll, music forward."
+}

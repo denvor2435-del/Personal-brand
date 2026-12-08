@@ -4,7 +4,7 @@
   "slot": 5,
   "funnel_stage": "MOFU",
   "niche": "snow-removal",
-  "format": "website-audit",
+  "format": "talking-head",
   "inspiration": {
     "url": "https://ecommerceparadise.com/how-to-turn-a-local-business-website-audit-into-a-sales-conversation/",
     "platform": "web article",
@@ -13,28 +13,33 @@
     "accessed_at": "2026-12-08",
     "metrics": {
       "verified": false
-    }
+    },
+    "note": "Adapted from the audit-as-opener idea; turned into a to-camera checklist."
   },
   "why_it_works": "A visible customer-path gap beats an opinion about design; shows expertise without claiming results.",
   "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
-  "title": "What a property manager sees on your website at night",
+  "title": "3 things a property manager checks on your website",
   "hook": {
-    "spoken": "If a property manager finds your website tonight, here's what they see.",
-    "on_screen_text": "Would a property manager hire you from this?",
-    "visual_hook": "Phone held to camera showing a snow removal homepage on mobile."
+    "spoken": "If a property manager finds your website tonight, they check three things.",
+    "on_screen_text": "Would a property manager hire you from your website?",
+    "visual_hook": "You hold your phone screen towards the lens like you're showing a website."
   },
   "script": [
     {
       "section": "hook",
-      "line": "If a property manager finds your website tonight, here's what they see."
-    },
-    {
-      "section": "story",
-      "line": "I opened a snow removal company's site on my phone, the way a property manager would after a long day. Name and logo blurred, because this isn't about them."
+      "line": "If a property manager finds your website tonight, they check three things."
     },
     {
       "section": "lesson",
-      "line": "Problem one: there's no way to ask for a quote without calling. Problem two: nothing on the first screen says they do commercial lots. Problem three: the phone number is buried at the very bottom."
+      "line": "One: can I ask for a quote without calling? At ten at night, they don't want to ring you. They want a form."
+    },
+    {
+      "section": "lesson",
+      "line": "Two: do you actually do commercial lots? If the first screen only shows a driveway, they assume you're residential and move on."
+    },
+    {
+      "section": "lesson",
+      "line": "Three: can I find your number in two seconds? If it's buried at the bottom, they're already on the next company's site."
     },
     {
       "section": "lesson",
@@ -42,25 +47,21 @@
     },
     {
       "section": "action",
-      "line": "Want me to record one of these for your site? Comment AUDIT and I'll send it over, free."
+      "line": "Want me to check yours? Comment AUDIT and I'll record a free teardown of your site."
     }
   ],
   "shot_list": [
     {
-      "description": "Hook holding phone to camera",
-      "framing": "medium close-up"
+      "description": "Hook to camera, tight",
+      "framing": "close-up, eye level, phone on tripod"
     },
     {
-      "description": "Screen recording of the site on mobile",
-      "framing": "screen capture"
-    },
-    {
-      "description": "Close to camera with CTA",
+      "description": "Rest of the script to camera",
       "framing": "medium close-up"
     }
   ],
   "broll": [],
-  "editing_instructions": "Website-audit template. Use a real public site but BLUR the name, logo and phone number. Circle each problem as it's named. Only list problems that are actually on the site you record; swap the three above if they differ.",
+  "editing_instructions": "Talking-head template. On-screen text for each of the 3 checks (1, 2, 3) as you count them on your fingers.",
   "estimated_duration_s": 36,
   "caption": "Your website is your night-shift salesperson. Here's what I'd fix first. Comment AUDIT for a free teardown of yours.",
   "hashtags": [

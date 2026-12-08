@@ -1,16 +1,16 @@
-# Today's 8 scripts · Tue 8 Dec 2026
+# Today's 8 scripts · Tue 8 Dec 2026 · all talking heads
 
 Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 
-**Film today:** Tuesday 17:00–20:30 UK (between your dial blocks). Not during 14:00–16:00 or 21:00–23:00.
-**Need first:** night plow B-roll for #4 (own or licensed), a public snow removal site to audit for #5 (blur the name), a whiteboard for #6.
+**Film today:** 17:00–20:30 UK (between your dial blocks). Not during 14:00–16:00 or 21:00–23:00.
+**Kit:** phone on a tripod, light facing you, mic. That's it: no B-roll, whiteboard or screen recording.
 
 ---
 
 ## 1. Your phone rings loudest when you can't answer it
-**TOFU** · talking-head · ~45s · `DNVR-20261208-01`
+**TOFU** · ~45s · `DNVR-20261208-01`
 
-**Visual hook:** Phone buzzing face-up on a truck dashboard, wipers going.
+**Visual hook:** You hold your phone up to the lens, screen lit with a missed call.
 **On screen:** The storm paradox
 
 **HOOK:** Your phone rings the most when you physically can't answer it.
@@ -21,9 +21,7 @@ Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 
 **ACTION:** So before the next storm, ask yourself one question. When I can't pick up, what happens to that call? If the answer is voicemail, follow me. I'll show you what to do about it.
 
-**Shots:** Hook to camera, close → Story beats to camera → Point at camera on 'what happens to that call?'
-
-**Editing:** Talking-head template. Cut to the phone b-roll on 'in the truck. Plowing.' Keep the pause before 'It's the one that answered.'
+**Editing:** Talking-head template. Jump cuts only. Punch-in zoom on 'It's the one that answered.'
 
 **Caption:** Nobody calls a plow company on a sunny day. They call mid-storm, while you're in the truck. What happens to those calls? #snowremoval #snowplowing #commercialsnowremoval #icemanagement
 
@@ -32,9 +30,9 @@ Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 ---
 
 ## 2. Why a guy in England is studying American snow plow companies
-**TOFU** · founder-documentary · ~38s · `DNVR-20261208-02`
+**TOFU** · ~38s · `DNVR-20261208-02`
 
-**Visual hook:** Grey English street, no snow, then cut to a US storm clip on a laptop screen.
+**Visual hook:** You, to camera, with a grey English sky through the window behind you.
 **On screen:** Why is a UK guy studying US snow plowing?
 
 **HOOK:** You're probably wondering why a guy in England cares about your snow.
@@ -45,9 +43,7 @@ Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 
 **ACTION:** I'm documenting all of it here: what I learn, what I get wrong, and what actually brings in work. If you run a plow company, follow along and tell me where I'm wrong.
 
-**Shots:** Walking shot, UK street, voiceover start → Laptop with US storm footage → Sit-down to camera for lesson and CTA
-
-**Editing:** Founder-documentary template. Slow pacing, music forward. Blur any company names on the laptop. Flag: choose the opening shot.
+**Editing:** Talking-head template. Film it somewhere that looks like the UK (window, street behind you). Punch-in on 'The service is serious.'
 
 **Caption:** Building a lead gen agency from the UK for US snow removal companies. Documenting all of it. Tell me where I'm wrong 👇 #snowremoval #snowplowing #commercialsnowremoval #icemanagement
 
@@ -56,22 +52,20 @@ Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 ---
 
 ## 3. Heavy winter? Your seasonal contracts might be costing you
-**TOFU** · industry-commentary · ~34s · `DNVR-20261208-03`
+**TOFU** · ~34s · `DNVR-20261208-03`
 
-**Visual hook:** Split screen: snowfall piling up vs a flat-rate invoice.
+**Visual hook:** You hold up two fingers, one for each contract type.
 **On screen:** Seasonal vs per-push: who wins in a big winter?
 
 **HOOK:** If you sold mostly seasonal contracts, a big winter can hurt you.
 
 **STORY:** Here's the trade-off every plow owner knows. A seasonal contract gives you guaranteed money no matter what falls. Per-push pays you every time you go out.
 
-**LESSON:** In a light winter, seasonal looks genius. In a heavy one, you're running trucks, fuel and crews over and over for the same flat price. Guides on starting a snow business say it plainly: flat-rate operators can lose money in big snow years. Neither model is wrong. Having only one is the risk.
+**LESSON:** In a light winter, seasonal looks genius. In a heavy one, you're running trucks, fuel and crews over and over for the same flat price. Even the beginner guides to this business warn that flat-rate operators can lose money in big snow years. Neither model is wrong. Having only one is the risk.
 
 **ACTION:** So which do you sell more of, seasonal or per-push? Tell me in the comments. I want to know how owners actually split it.
 
-**Shots:** Talking head over article screenshot (green screen or split) → To camera for the question
-
-**Editing:** Industry-commentary template. Show the Durable guide only briefly with credit on screen. No full-page re-upload. Flag: split layout is manual.
+**Editing:** Talking-head template. On-screen text: SEASONAL on the left, PER-PUSH on the right as you say each one.
 
 **Caption:** Seasonal contract or per-push? In a heavy winter one of them gets expensive. How do you split it? 👇 #snowremoval #snowplowing #commercialsnowremoval #icemanagement
 
@@ -79,25 +73,23 @@ Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 
 ---
 
-## 4. POV: it's 2am, it's snowing, and your phone won't stop
-**TOFU** · text-over-broll · ~16s · `DNVR-20261208-04`
+## 4. It's 2am, it's snowing, and your phone won't stop
+**TOFU** · ~20s · `DNVR-20261208-04`
 
-**Visual hook:** Night plow footage, headlights through heavy snow.
-**On screen:** POV: 2am. Snowing. Phone won't stop.
+**Visual hook:** Dim room, your face lit only by a phone screen.
+**On screen:** 2am. Snowing. Phone won't stop.
 
-**HOOK:** POV: it's 2am, it's snowing, and your phone won't stop.
+**HOOK:** It's 2am, it's snowing, and your phone won't stop ringing.
 
-**STORY:** You're three lots in. Two calls you can't take. One voicemail you'll never listen to.
+**STORY:** You're three lots in. Two calls you couldn't take. One voicemail you'll never listen to.
 
-**STORY:** By morning, that property manager already booked someone else.
+**STORY:** By the morning, that property manager has already booked someone else.
 
-**LESSON:** Not because they were better. Because they answered.
+**LESSON:** Not because they were better than you. Because they answered.
 
-**ACTION:** Follow if you've lived this.
+**ACTION:** If you've lived this night, follow. I'm going to show you how to stop losing those calls.
 
-**Shots:** Night plow footage, steady
-
-**Editing:** Text-over-broll template. Needs night plow footage: film your own or use licensed stock. Music forward, minimal. Flag: card timing to the beat.
+**Editing:** Talking-head template. Film it as a quiet, late-night confession: low light, phone close to your face. Caption every line.
 
 **Caption:** Every plow owner knows this night. 🌨️📞 #snowremoval #snowplowing #commercialsnowremoval #icemanagement
 
@@ -105,25 +97,25 @@ Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 
 ---
 
-## 5. What a property manager sees on your website at night
-**MOFU** · website-audit · ~36s · `DNVR-20261208-05`
+## 5. 3 things a property manager checks on your website
+**MOFU** · ~36s · `DNVR-20261208-05`
 
-**Visual hook:** Phone held to camera showing a snow removal homepage on mobile.
-**On screen:** Would a property manager hire you from this?
+**Visual hook:** You hold your phone screen towards the lens like you're showing a website.
+**On screen:** Would a property manager hire you from your website?
 
-**HOOK:** If a property manager finds your website tonight, here's what they see.
+**HOOK:** If a property manager finds your website tonight, they check three things.
 
-**STORY:** I opened a snow removal company's site on my phone, the way a property manager would after a long day. Name and logo blurred, because this isn't about them.
+**LESSON:** One: can I ask for a quote without calling? At ten at night, they don't want to ring you. They want a form.
 
-**LESSON:** Problem one: there's no way to ask for a quote without calling. Problem two: nothing on the first screen says they do commercial lots. Problem three: the phone number is buried at the very bottom.
+**LESSON:** Two: do you actually do commercial lots? If the first screen only shows a driveway, they assume you're residential and move on.
+
+**LESSON:** Three: can I find your number in two seconds? If it's buried at the bottom, they're already on the next company's site.
 
 **LESSON:** A property manager comparing three companies picks the one that makes it easy. That's not about price. It's about friction.
 
-**ACTION:** Want me to record one of these for your site? Comment AUDIT and I'll send it over, free.
+**ACTION:** Want me to check yours? Comment AUDIT and I'll record a free teardown of your site.
 
-**Shots:** Hook holding phone to camera → Screen recording of the site on mobile → Close to camera with CTA
-
-**Editing:** Website-audit template. Use a real public site but BLUR the name, logo and phone number. Circle each problem as it's named. Only list problems that are actually on the site you record; swap the three above if they differ.
+**Editing:** Talking-head template. On-screen text for each of the 3 checks (1, 2, 3) as you count them on your fingers.
 
 **Caption:** Your website is your night-shift salesperson. Here's what I'd fix first. Comment AUDIT for a free teardown of yours. #snowremoval #snowplowing #commercialsnowremoval #icemanagement
 
@@ -132,9 +124,9 @@ Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 ---
 
 ## 6. The 3 places your storm leads leak
-**MOFU** · whiteboard · ~34s · `DNVR-20261208-06`
+**MOFU** · ~34s · `DNVR-20261208-06`
 
-**Visual hook:** Whiteboard with a bucket drawn, three holes marked 1, 2, 3.
+**Visual hook:** You hold up three fingers.
 **On screen:** 3 leaks in your storm leads
 
 **HOOK:** You're not short of storm leads. You're leaking them in three places.
@@ -147,9 +139,7 @@ Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 
 **ACTION:** Plug the cheapest one first: the text back. Save this, and check all three before the next storm.
 
-**Shots:** At the whiteboard, drawing the bucket → Close on each hole as it's labelled
-
-**Editing:** Whiteboard template. Don't cut the drawing pauses too tight. Number each leak on screen as you say it.
+**Editing:** Talking-head template. Count the leaks on your fingers. On-screen text LEAK 1 / LEAK 2 / LEAK 3.
 
 **Caption:** Not a lead problem. A leak problem. Save this and check all 3 before the next storm 🪣 #snowremoval #snowplowing #commercialsnowremoval #icemanagement
 
@@ -157,10 +147,10 @@ Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 
 ---
 
-## 7. Copy my storm auto-reply text (steal this)
-**MOFU** · screen-tutorial · ~38s · `DNVR-20261208-07`
+## 7. Copy my storm auto-reply text
+**MOFU** · ~38s · `DNVR-20261208-07`
 
-**Visual hook:** Screen: a text message typing itself out.
+**Visual hook:** You hold your phone up showing a text message.
 **On screen:** Steal this storm auto-reply
 
 **HOOK:** Here's the text your phone should send when you can't answer mid-storm.
@@ -173,9 +163,7 @@ Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 
 **ACTION:** Screenshot it. Change the name. Set it up tonight. And follow for the next one.
 
-**Shots:** Screen recording: notes app with the message being typed → Face-cam corner for the hook
-
-**Editing:** Screen-tutorial template. Zoom in on the message text so it's readable. Hold the full message on screen for at least 3 seconds. Don't show any real phone numbers.
+**Editing:** Talking-head template. Put the full auto-reply message on screen as a text overlay while you read it, and hold it for 3 seconds at the end so people can screenshot it.
 
 **Caption:** Free storm auto-reply. Copy it, change the name, set it up tonight. 📲 #snowremoval #snowplowing #commercialsnowremoval #icemanagement
 
@@ -184,9 +172,9 @@ Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 ---
 
 ## 8. I'll audit your snow removal website for free
-**BOFU** · direct-response · ~30s · `DNVR-20261208-08`
+**BOFU** · ~30s · `DNVR-20261208-08`
 
-**Visual hook:** Founder points at camera, phone showing a recorded audit in hand.
+**Visual hook:** You point straight at the lens.
 **On screen:** Free website audit for plow companies
 
 **HOOK:** If you run a snow removal company, I'll audit your website for free.
@@ -197,9 +185,7 @@ Niche: US snow removal & commercial plowing · Mix: 4 TOFU / 3 MOFU / 1 BOFU
 
 **ACTION:** Comment AUDIT or send me the word AUDIT, and I'll send yours over.
 
-**Shots:** Direct to camera, energetic but calm → Insert: phone showing a recorded audit (blurred)
-
-**Editing:** Direct-response template. Bold captions. End card 'DM me AUDIT' held for the full 3.5s. Flag: confirm the CTA keyword matches whatever you use in DMs.
+**Editing:** Direct-response template (talking head, bold captions). End card 'DM me AUDIT' held 3.5s.
 
 **Caption:** Free website audit for snow removal and plow companies. Comment or DM AUDIT. I'll record a teardown of your site. No pitch. #snowremoval #snowplowing #commercialsnowremoval #icemanagement
 

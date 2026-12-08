@@ -4,7 +4,7 @@
   "slot": 2,
   "funnel_stage": "TOFU",
   "niche": "snow-removal",
-  "format": "founder-documentary",
+  "format": "talking-head",
   "inspiration": {
     "url": null,
     "note": "Original founder-journey idea; no source video.",
@@ -18,7 +18,7 @@
   "hook": {
     "spoken": "You're probably wondering why a guy in England cares about your snow.",
     "on_screen_text": "Why is a UK guy studying US snow plowing?",
-    "visual_hook": "Grey English street, no snow, then cut to a US storm clip on a laptop screen."
+    "visual_hook": "You, to camera, with a grey English sky through the window behind you."
   },
   "script": [
     {
@@ -40,38 +40,16 @@
   ],
   "shot_list": [
     {
-      "description": "Walking shot, UK street, voiceover start",
-      "framing": "wide, handheld"
+      "description": "Hook to camera, tight",
+      "framing": "close-up, eye level, phone on tripod"
     },
     {
-      "description": "Laptop with US storm footage",
-      "framing": "over-the-shoulder"
-    },
-    {
-      "description": "Sit-down to camera for lesson and CTA",
-      "framing": "medium, soft side light"
+      "description": "Rest of the script to camera",
+      "framing": "medium close-up"
     }
   ],
-  "broll": [
-    {
-      "description": "UK street on a grey morning",
-      "tags": [
-        "england",
-        "street"
-      ],
-      "source": "own footage"
-    },
-    {
-      "description": "Laptop showing snow storm footage / plow company websites (names blurred)",
-      "tags": [
-        "laptop",
-        "website",
-        "research"
-      ],
-      "source": "own footage"
-    }
-  ],
-  "editing_instructions": "Founder-documentary template. Slow pacing, music forward. Blur any company names on the laptop. Flag: choose the opening shot.",
+  "broll": [],
+  "editing_instructions": "Talking-head template. Film it somewhere that looks like the UK (window, street behind you). Punch-in on 'The service is serious.'",
   "estimated_duration_s": 38,
   "caption": "Building a lead gen agency from the UK for US snow removal companies. Documenting all of it. Tell me where I'm wrong 👇",
   "hashtags": [

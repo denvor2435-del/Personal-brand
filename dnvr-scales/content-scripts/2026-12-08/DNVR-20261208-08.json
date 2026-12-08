@@ -21,7 +21,7 @@
   "hook": {
     "spoken": "If you run a snow removal company, I'll audit your website for free.",
     "on_screen_text": "Free website audit for plow companies",
-    "visual_hook": "Founder points at camera, phone showing a recorded audit in hand."
+    "visual_hook": "You point straight at the lens."
   },
   "script": [
     {
@@ -43,16 +43,16 @@
   ],
   "shot_list": [
     {
-      "description": "Direct to camera, energetic but calm",
-      "framing": "medium close-up"
+      "description": "Hook to camera, tight",
+      "framing": "close-up, eye level, phone on tripod"
     },
     {
-      "description": "Insert: phone showing a recorded audit (blurred)",
-      "framing": "close-up"
+      "description": "Rest of the script to camera",
+      "framing": "medium close-up"
     }
   ],
   "broll": [],
-  "editing_instructions": "Direct-response template. Bold captions. End card 'DM me AUDIT' held for the full 3.5s. Flag: confirm the CTA keyword matches whatever you use in DMs.",
+  "editing_instructions": "Direct-response template (talking head, bold captions). End card 'DM me AUDIT' held 3.5s.",
   "estimated_duration_s": 30,
   "caption": "Free website audit for snow removal and plow companies. Comment or DM AUDIT. I'll record a teardown of your site. No pitch.",
   "hashtags": [

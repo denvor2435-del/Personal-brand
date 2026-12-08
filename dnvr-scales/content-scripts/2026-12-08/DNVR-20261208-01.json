@@ -21,7 +21,7 @@
   "hook": {
     "spoken": "Your phone rings the most when you physically can't answer it.",
     "on_screen_text": "The storm paradox",
-    "visual_hook": "Phone buzzing face-up on a truck dashboard, wipers going."
+    "visual_hook": "You hold your phone up to the lens, screen lit with a missed call."
   },
   "script": [
     {
@@ -43,39 +43,16 @@
   ],
   "shot_list": [
     {
-      "description": "Hook to camera, close",
-      "framing": "medium close-up, eye level"
+      "description": "Hook to camera, tight",
+      "framing": "close-up, eye level, phone on tripod"
     },
     {
-      "description": "Story beats to camera",
-      "framing": "medium"
-    },
-    {
-      "description": "Point at camera on 'what happens to that call?'",
-      "framing": "close-up"
+      "description": "Rest of the script to camera",
+      "framing": "medium close-up"
     }
   ],
-  "broll": [
-    {
-      "description": "Phone ringing on a truck dashboard at night",
-      "tags": [
-        "phone",
-        "call",
-        "storm"
-      ],
-      "source": "own footage or licensed stock"
-    },
-    {
-      "description": "Plow clearing a car park at night",
-      "tags": [
-        "plowing",
-        "lot",
-        "truck"
-      ],
-      "source": "own footage or licensed stock"
-    }
-  ],
-  "editing_instructions": "Talking-head template. Cut to the phone b-roll on 'in the truck. Plowing.' Keep the pause before 'It's the one that answered.'",
+  "broll": [],
+  "editing_instructions": "Talking-head template. Jump cuts only. Punch-in zoom on 'It's the one that answered.'",
   "estimated_duration_s": 45,
   "caption": "Nobody calls a plow company on a sunny day. They call mid-storm, while you're in the truck. What happens to those calls?",
   "hashtags": [

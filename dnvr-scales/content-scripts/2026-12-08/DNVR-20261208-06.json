@@ -4,7 +4,7 @@
   "slot": 6,
   "funnel_stage": "MOFU",
   "niche": "snow-removal",
-  "format": "whiteboard",
+  "format": "talking-head",
   "inspiration": {
     "url": "https://www.getjobber.com/academy/snow-removal/snow-removal-ads/",
     "platform": "web article",
@@ -21,7 +21,7 @@
   "hook": {
     "spoken": "You're not short of storm leads. You're leaking them in three places.",
     "on_screen_text": "3 leaks in your storm leads",
-    "visual_hook": "Whiteboard with a bucket drawn, three holes marked 1, 2, 3."
+    "visual_hook": "You hold up three fingers."
   },
   "script": [
     {
@@ -47,16 +47,16 @@
   ],
   "shot_list": [
     {
-      "description": "At the whiteboard, drawing the bucket",
-      "framing": "medium, whiteboard and you in frame"
+      "description": "Hook to camera, tight",
+      "framing": "close-up, eye level, phone on tripod"
     },
     {
-      "description": "Close on each hole as it's labelled",
-      "framing": "close-up on board"
+      "description": "Rest of the script to camera",
+      "framing": "medium close-up"
     }
   ],
   "broll": [],
-  "editing_instructions": "Whiteboard template. Don't cut the drawing pauses too tight. Number each leak on screen as you say it.",
+  "editing_instructions": "Talking-head template. Count the leaks on your fingers. On-screen text LEAK 1 / LEAK 2 / LEAK 3.",
   "estimated_duration_s": 34,
   "caption": "Not a lead problem. A leak problem. Save this and check all 3 before the next storm 🪣",
   "hashtags": [

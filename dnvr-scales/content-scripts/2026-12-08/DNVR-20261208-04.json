@@ -4,7 +4,7 @@
   "slot": 4,
   "funnel_stage": "TOFU",
   "niche": "snow-removal",
-  "format": "text-over-broll",
+  "format": "talking-head",
   "inspiration": {
     "url": "https://www.upperinc.com/blog/stop-snow-removal-customer-calls-during-a-storm.md",
     "platform": "web article",
@@ -17,53 +17,47 @@
   },
   "why_it_works": "POV text over moody plow footage is low-effort to make and instantly relatable; the cards carry the story without talking.",
   "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
-  "title": "POV: it's 2am, it's snowing, and your phone won't stop",
+  "title": "It's 2am, it's snowing, and your phone won't stop",
   "hook": {
-    "spoken": "POV: it's 2am, it's snowing, and your phone won't stop.",
-    "on_screen_text": "POV: 2am. Snowing. Phone won't stop.",
-    "visual_hook": "Night plow footage, headlights through heavy snow."
+    "spoken": "It's 2am, it's snowing, and your phone won't stop ringing.",
+    "on_screen_text": "2am. Snowing. Phone won't stop.",
+    "visual_hook": "Dim room, your face lit only by a phone screen."
   },
   "script": [
     {
       "section": "hook",
-      "line": "POV: it's 2am, it's snowing, and your phone won't stop."
+      "line": "It's 2am, it's snowing, and your phone won't stop ringing."
     },
     {
       "section": "story",
-      "line": "You're three lots in. Two calls you can't take. One voicemail you'll never listen to."
+      "line": "You're three lots in. Two calls you couldn't take. One voicemail you'll never listen to."
     },
     {
       "section": "story",
-      "line": "By morning, that property manager already booked someone else."
+      "line": "By the morning, that property manager has already booked someone else."
     },
     {
       "section": "lesson",
-      "line": "Not because they were better. Because they answered."
+      "line": "Not because they were better than you. Because they answered."
     },
     {
       "section": "action",
-      "line": "Follow if you've lived this."
+      "line": "If you've lived this night, follow. I'm going to show you how to stop losing those calls."
     }
   ],
   "shot_list": [
     {
-      "description": "Night plow footage, steady",
-      "framing": "wide, from the cab or the kerb"
-    }
-  ],
-  "broll": [
+      "description": "Hook to camera, tight",
+      "framing": "close-up, eye level, phone on tripod"
+    },
     {
-      "description": "Plow at night in heavy snow, headlights",
-      "tags": [
-        "plow",
-        "night",
-        "snow"
-      ],
-      "source": "own footage or licensed stock (needed: no talking head)"
+      "description": "Rest of the script to camera",
+      "framing": "medium close-up"
     }
   ],
-  "editing_instructions": "Text-over-broll template. Needs night plow footage: film your own or use licensed stock. Music forward, minimal. Flag: card timing to the beat.",
-  "estimated_duration_s": 16,
+  "broll": [],
+  "editing_instructions": "Talking-head template. Film it as a quiet, late-night confession: low light, phone close to your face. Caption every line.",
+  "estimated_duration_s": 20,
   "caption": "Every plow owner knows this night. 🌨️📞",
   "hashtags": [
     "#snowremoval",

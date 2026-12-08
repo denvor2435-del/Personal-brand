@@ -4,7 +4,7 @@
   "slot": 7,
   "funnel_stage": "MOFU",
   "niche": "snow-removal",
-  "format": "screen-tutorial",
+  "format": "talking-head",
   "inspiration": {
     "url": "https://www.upperinc.com/blog/stop-snow-removal-customer-calls-during-a-storm.md",
     "platform": "web article",
@@ -17,11 +17,11 @@
   },
   "why_it_works": "A useful, copyable asset (the auto-reply text) gets saved and shared, and demonstrates the system without selling it.",
   "target_audience": "Owner of a US snow removal / commercial plowing company (often a landscaper in summer), still answering the phone themselves.",
-  "title": "Copy my storm auto-reply text (steal this)",
+  "title": "Copy my storm auto-reply text",
   "hook": {
     "spoken": "Here's the text your phone should send when you can't answer mid-storm.",
     "on_screen_text": "Steal this storm auto-reply",
-    "visual_hook": "Screen: a text message typing itself out."
+    "visual_hook": "You hold your phone up showing a text message."
   },
   "script": [
     {
@@ -47,16 +47,16 @@
   ],
   "shot_list": [
     {
-      "description": "Screen recording: notes app with the message being typed",
-      "framing": "screen capture, zoomed"
+      "description": "Hook to camera, tight",
+      "framing": "close-up, eye level, phone on tripod"
     },
     {
-      "description": "Face-cam corner for the hook",
-      "framing": "small circle overlay or cut"
+      "description": "Rest of the script to camera",
+      "framing": "medium close-up"
     }
   ],
   "broll": [],
-  "editing_instructions": "Screen-tutorial template. Zoom in on the message text so it's readable. Hold the full message on screen for at least 3 seconds. Don't show any real phone numbers.",
+  "editing_instructions": "Talking-head template. Put the full auto-reply message on screen as a text overlay while you read it, and hold it for 3 seconds at the end so people can screenshot it.",
   "estimated_duration_s": 38,
   "caption": "Free storm auto-reply. Copy it, change the name, set it up tonight. 📲",
   "hashtags": [

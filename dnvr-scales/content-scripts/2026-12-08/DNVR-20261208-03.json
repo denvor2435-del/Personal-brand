@@ -4,7 +4,7 @@
   "slot": 3,
   "funnel_stage": "TOFU",
   "niche": "snow-removal",
-  "format": "industry-commentary",
+  "format": "talking-head",
   "inspiration": {
     "url": "https://durable.com/guides/how-to-start-a-snow-removal-business",
     "platform": "web article",
@@ -21,7 +21,7 @@
   "hook": {
     "spoken": "If you sold mostly seasonal contracts, a big winter can hurt you.",
     "on_screen_text": "Seasonal vs per-push: who wins in a big winter?",
-    "visual_hook": "Split screen: snowfall piling up vs a flat-rate invoice."
+    "visual_hook": "You hold up two fingers, one for each contract type."
   },
   "script": [
     {
@@ -34,7 +34,7 @@
     },
     {
       "section": "lesson",
-      "line": "In a light winter, seasonal looks genius. In a heavy one, you're running trucks, fuel and crews over and over for the same flat price. Guides on starting a snow business say it plainly: flat-rate operators can lose money in big snow years. Neither model is wrong. Having only one is the risk."
+      "line": "In a light winter, seasonal looks genius. In a heavy one, you're running trucks, fuel and crews over and over for the same flat price. Even the beginner guides to this business warn that flat-rate operators can lose money in big snow years. Neither model is wrong. Having only one is the risk."
     },
     {
       "section": "action",
@@ -43,26 +43,16 @@
   ],
   "shot_list": [
     {
-      "description": "Talking head over article screenshot (green screen or split)",
-      "framing": "medium, top half article / bottom half face"
+      "description": "Hook to camera, tight",
+      "framing": "close-up, eye level, phone on tripod"
     },
     {
-      "description": "To camera for the question",
-      "framing": "close-up"
+      "description": "Rest of the script to camera",
+      "framing": "medium close-up"
     }
   ],
-  "broll": [
-    {
-      "description": "Snow piling up, time-lapse",
-      "tags": [
-        "snow",
-        "storm",
-        "winter"
-      ],
-      "source": "own or licensed"
-    }
-  ],
-  "editing_instructions": "Industry-commentary template. Show the Durable guide only briefly with credit on screen. No full-page re-upload. Flag: split layout is manual.",
+  "broll": [],
+  "editing_instructions": "Talking-head template. On-screen text: SEASONAL on the left, PER-PUSH on the right as you say each one.",
   "estimated_duration_s": 34,
   "caption": "Seasonal contract or per-push? In a heavy winter one of them gets expensive. How do you split it? 👇",
   "hashtags": [

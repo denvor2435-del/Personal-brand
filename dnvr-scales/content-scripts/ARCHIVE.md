@@ -6,7 +6,7 @@
 
 | Date | ID | Status | Funnel | Trade | Pillar | Format | Hook |
 |---|---|---|---|---|---|---|---|
-| 2026-12-18 | `DNVR-20261218-09` | SCRIPTED | TOFU | home-services | ai-receptionist | hopecore | You didn't start your own business to miss every dinner answering the phone. |
+| 2026-12-18 | `DNVR-20261218-09` | SCRIPTED | TOFU | home-services | ai-receptionist | hopecore | You're not stuck. You're comfortable. And it's costing you the life you wanted. |
 | 2026-12-18 | `DNVR-20261218-08` | SCRIPTED | BOFU | home-services | quote-follow-up | objection-response | 'I don't want to bug customers by following up.' Silence costs you more. |
 | 2026-12-18 | `DNVR-20261218-07` | SCRIPTED | TOFU | lawn-landscaping | lead-generation | direct-to-camera | If all your leads are price shoppers, your marketing is attracting them. |
 | 2026-12-18 | `DNVR-20261218-06` | SCRIPTED | MOFU | plumbing | website-funnel | screen-recording | If your plumbing site takes ages to load on a phone, people are hitting back. |

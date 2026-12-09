@@ -45,4 +45,4 @@ Posting windows are hypotheses (`intelligence/DAILY_ROUTINE.md`); log owner DMs 
 | Fri 18 17:00 | 16:00 | 14:00 | 22:00 | `DNVR-20261218-06` | MOFU | afternoon | plumbing | website-funnel | Test it today, then visit the profile |
 | Fri 18 19:00 | 18:00 | 16:00 | 00:00 (+1d) | `DNVR-20261218-07` | TOFU | evening | lawn-landscaping | lead-generation | Comment 'SHOPPERS' if this is you |
 | Fri 18 21:00 | 20:00 | 18:00 | 02:00 (+1d) | `DNVR-20261218-08` | BOFU | before-bed | home-services | quote-follow-up | DM 'FOLLOWUP' |
-| Fri 18 22:00 | 21:00 | 19:00 | 03:00 (+1d) | `DNVR-20261218-09` | TOFU | before-bed | home-services | ai-receptionist | Save this for the night you need it, and send it to an owner who does |
+| Fri 18 22:00 | 21:00 | 19:00 | 03:00 (+1d) | `DNVR-20261218-09` | TOFU | before-bed | home-services | ai-receptionist | Save this, and send it to an owner who's been 'fine' for too long |

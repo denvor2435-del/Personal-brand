@@ -10,20 +10,32 @@
  "awareness_level": "problem-aware",
  "segment": "home-services",
  "delivery_style": "hopecore",
- "delivery_notes": "Voiceover only. Slow and low, close to the mic, like you're talking to one tired owner at midnight. Leave a breath between lines for the music. The turn to hope is 'It isn't normal.' Don't perform it. Keep it under 45 seconds: if your take runs long, shorten the pauses, not the words.",
+ "delivery_notes": "Voiceover. Start quiet and flat on the hook, almost disappointed, not angry. Build through the loss list; let 'and a good year just means a tired one' land. Hardest and slowest on 'It isn't. It's just familiar.' Finish steady and certain, not shouting. Keep it under 45 seconds: shorten pauses, not words.",
  "niche": "us-home-services",
  "target_audience": "Owner-operator of a US service business (2-15 staff) who still answers the phone, writes the quotes and does the invoices at night.",
  "service": "ai-receptionist",
  "pain": {
-  "pain_point_id": "PP-owner-burnout",
-  "pain_point": "Running everything, never off, burning out.",
-  "root_cause": "The owner is every role: sales, service, admin, phones.",
-  "financial_consequence": "Mistakes and missed opportunities when exhausted.",
-  "operational_consequence": "Business stops when the owner stops.",
-  "personal_consequence": "Burnout; strain at home.",
-  "seasonal_urgency": "Christmas week: the evenings owners lose to the phone and admin are the ones they notice most."
+  "pain_point_id": "PP-owner-dependence",
+  "pain_point": "The whole business depends on the owner being available to answer.",
+  "root_cause": "Owner-operated: sales, dispatch and service all run through one phone.",
+  "financial_consequence": "Any week the owner can't answer (sick, injured, stuck plowing) is a week of lost enquiries.",
+  "operational_consequence": "No one else can qualify or book work.",
+  "personal_consequence": "Can't take a day off in winter; burnout.",
+  "seasonal_urgency": "The new year is two weeks away: owners decide (or don't) whether next year runs the same way."
  },
  "supporting_research": [
+  {
+   "pain_point_id": "PP-owner-dependence",
+   "summary": "Vendor framing: owner can't answer while operating equipment.",
+   "level": "search_snippet",
+   "url": "https://risacare-demo.duckdns.org/snow-removal-answering-service"
+  },
+  {
+   "pain_point_id": "PP-owner-dependence",
+   "summary": "Founder hypothesis: validate on calls (ask: 'who answers when you're plowing?').",
+   "level": "unverified",
+   "source": "hypothesis"
+  },
   {
    "pain_point_id": "PP-owner-burnout",
    "summary": "Walmart Business survey of 500 small business owners: 62% experienced burnout at least once a month.",
@@ -35,84 +47,77 @@
    "summary": "Burnout data is for small business owners generally, not trades specifically.",
    "level": "unverified",
    "source": "founder reasoning, test on calls"
-  },
-  {
-   "pain_point_id": "PP-owner-burnout",
-   "summary": "Swept State of Janitorial Business: about 71% of owners say they don't have enough time.",
-   "level": "search_snippet",
-   "url": "https://learn.sweptworks.com/state-of-janitorial-business"
   }
  ],
- "psychological_shift": "From 'this is just what owning a business costs' to 'I can hand some of it off, starting with one job'.",
+ "psychological_shift": "From 'we're busy enough, it's fine' to 'fine is what's keeping me from the business and life I started this for'.",
  "format": "text-over-broll",
- "title": "You didn't start this to miss every dinner",
+ "title": "You're not stuck. You're comfortable.",
  "hook": {
-  "spoken": "You didn't start your own business to miss every dinner answering the phone.",
-  "on_screen_text": "you didn't start this to miss every dinner",
-  "visual_hook": "Night. A phone lighting up face-up on a kitchen table next to a cold plate of dinner. Slow push in."
+  "spoken": "You're not stuck. You're comfortable. And it's costing you the life you wanted.",
+  "on_screen_text": "you're not stuck. you're comfortable.",
+  "visual_hook": "Night. Owner's phone lighting up on the kitchen table, buzzing, while the TV plays in the background. Hold on it. Text appears on the second buzz."
  },
  "script": [
   {
    "section": "problem",
-   "line": "You didn't start your own business to miss every dinner answering the phone."
+   "line": "You're not stuck. You're comfortable. And it's costing you the life you wanted."
   },
   {
    "section": "loss",
-   "line": "Invoices at the kitchen table at eleven. A missed call you'll never get back. Saturdays gone on quotes nobody answers. And somewhere along the way, you started calling that normal."
+   "line": "Remember why you started? Your own hours. Crews that run without you. A holiday with the phone off. Now the phone runs you, every quote goes through you, and a good year just means a tired one."
   },
   {
    "section": "cause",
-   "line": "It isn't normal. You're doing every job in the business. The one you love, and five you never signed up for."
+   "line": "Comfortable is when the business pays the bills, so you stop pushing. Busy enough feels safe. It isn't. It's just familiar."
   },
   {
    "section": "urgency",
-   "line": "Christmas is next week. Don't spend another one with half your head still at work."
+   "line": "The new year starts in two weeks. Same systems, same year."
   },
   {
    "section": "action",
-   "line": "So here's your sign. Pick one job you shouldn't be doing, and hand it off before the new year. You built something real. Let it give you your life back."
+   "line": "So tonight, decide one thing you're done doing yourself. The business you pictured is still out there. Comfortable just won't get you there."
   }
  ],
  "on_screen_text": [
   {
    "section": "problem",
-   "text": "you didn't start this to miss every dinner"
+   "text": "you're not stuck. you're comfortable."
   },
   {
    "section": "loss",
-   "text": "11pm invoices. the call you missed. saturdays on quotes."
+   "text": "your own hours. crews that run without you. a holiday with the phone off."
   },
   {
    "section": "cause",
-   "text": "doing every job. loving one."
+   "text": "busy enough isn't safe. it's familiar."
   },
   {
    "section": "action",
-   "text": "this is your sign. hand one job off."
+   "text": "decide tonight what you're done doing yourself."
   }
  ],
  "broll": [
-  "Your own footage: phone lighting up on a kitchen table at night next to a plate (your own phone, no names on screen)",
-  "Your own footage: kitchen table at night, laptop and paperwork (blank or blurred, no real customer details)",
-  "Licensed stock: a work van at dawn, frost on the windscreen",
-  "Licensed stock: tradesperson's hands, boots, toolbox being closed at the end of a day",
-  "Licensed stock: empty chair at a family dinner table, warm light",
-  "Your own footage: sunrise from a car or window (end shot)"
+  "Your own footage: phone buzzing on a kitchen table at night, TV glow in the background (your own phone, no names)",
+  "Your own footage: hand reaching for the phone mid-dinner, or a laptop open late at night (no real customer details)",
+  "Licensed stock: work van at dawn; tradesperson alone on a job; quote paperwork in a van cab",
+  "Licensed stock (the life they wanted): a crew loading a van without the owner, a family on a beach or a mountain road, a phone left face-down on a sun lounger",
+  "Your own footage: open road or sunrise (end shot)"
  ],
  "recording_instructions": "Voiceover: record on Sun 13 Dec in a quiet room (wardrobe or under a duvet works), phone 15 cm from your mouth, voice memo app, three full takes; it takes ~10 minutes. B-roll: film your own shots on your phone during the week (kitchen table at night, sunrise on the way to work), 5-10 seconds each, steady, slow movement. Stock shots come from a licensed library. No real customers, kids or names on screen.",
- "editing_instructions": "text-over-broll template, hopecore treatment: slow cuts (2-3s per shot), warm grade with light film grain, soft lowercase centred text instead of the usual bold captions, licensed emotional piano/ambient track low under the voice, swelling at 'So here's your sign', end on the sunrise shot. Loss section cooler grade, hope section warmer. No logo until the end card.",
+ "editing_instructions": "text-over-broll template, motivational/hopecore treatment: starts sparse (one held shot, low single piano note), music builds through the loss section and hits full at 'The new year starts', drops to near silence for the last line. Loss section cooler, flatter grade; the 'business you pictured' shots warm and wide. Soft lowercase centred text, 2-3s shots, light grain. End on the open road / sunrise shot. No logo until the end card.",
  "estimated_duration_s": 45,
- "caption": "For the owner reading this at 11pm with the invoices still open. You didn't build it to lose every evening to it. Pick one job to hand off before the new year. Save this for the night you need it.",
+ "caption": "Busy enough isn't the dream. It's just familiar. Your own hours, crews that run without you, a holiday with the phone off: that business is still out there. Decide tonight one thing you're done doing yourself.",
  "hashtags": [
   "#hopecore",
+  "#motivation",
   "#smallbusinessowner",
   "#homeservices",
-  "#contractor",
-  "#smallbusiness"
+  "#contractor"
  ],
- "cta": "Save this for the night you need it, and send it to an owner who does",
- "end_card_text": "hand one job off",
- "business_outcome": "Emotional reach and saves/shares among overworked owners; frames handing off the phone and admin (AI receptionist, follow-up automation) as relief, not a pitch.",
+ "cta": "Save this, and send it to an owner who's been 'fine' for too long",
+ "end_card_text": "decide tonight",
+ "business_outcome": "Saves and shares among owners who feel stuck; frames handing work off (phone, follow-up, admin) as the way to the business they wanted. Brand recall for later MOFU/BOFU.",
  "claims": [],
  "qc": {
   "rubric": "v2",
@@ -120,7 +125,7 @@
    "pain_depth": 21,
    "audience_relevance": 18,
    "hook": 14,
-   "seasonal_urgency": 14,
+   "seasonal_urgency": 13,
    "credibility": 7,
    "commercial_purpose": 8,
    "natural_delivery": 5
@@ -136,9 +141,9 @@
    "unsolvable_problem": false,
    "views_over_owners": false
   },
-  "niche_specific_reason": "Not generic motivation: every line is an owner-operator's real load (answering the phone at dinner, invoices at night, missed calls, Saturday quotes, doing every job) from PP-owner-burnout, and it points to handing off a job we can take over.",
-  "notes": "Bonus hopecore video requested by the founder. Reference TikToks could not be opened (tiktok.com blocked here), so the style is from the genre, not copied from them.",
-  "total": 87
+  "niche_specific_reason": "Motivational, but not generic: the 'dream' is an owner-operator's own (own hours, crews that run without them, a holiday without the phone) and the comfort trap is the phone running them and every quote going through them (PP-owner-dependence), which our services take off their plate.",
+  "notes": "Bonus hopecore/motivational video. Founder's angle: owners could be living the life they started for, but they're comfortable. Reference TikToks couldn't be opened here, so nothing is copied from them.",
+  "total": 86
  },
  "inspiration": {
   "type": "original",

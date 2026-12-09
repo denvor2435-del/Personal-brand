@@ -57,7 +57,7 @@ Audience: owners of US service businesses (home services, cleaning, auto). Each 
 | Fri | 6 | MOFU | afternoon | 17:00 ET | Plumbing | screen-recording | Website and funnel conversion | If your plumbing site takes ages to load on a phone, people are hitting back. | 89 |
 | Fri | 7 | TOFU | evening | 19:00 ET | Lawn care and landscaping | direct-to-camera | Lead generation and lost revenue | If all your leads are price shoppers, your marketing is attracting them. | 87 |
 | Fri | 8 | BOFU | before-bed | 21:00 ET | Any trade | objection-response | Lead and quote follow-up | 'I don't want to bug customers by following up.' Silence costs you more. | 90 |
-| Fri | 9 | TOFU | before-bed | 22:00 ET | Any trade | hopecore | Missed calls and slow responses | You didn't start your own business to miss every dinner answering the phone. | 87 |
+| Fri | 9 | TOFU | before-bed | 22:00 ET | Any trade | hopecore | Missed calls and slow responses | You're not stuck. You're comfortable. And it's costing you the life you wanted. | 86 |
 
 ## Before you film or post these
 - `DNVR-20261214-06`: A public roofing website that is not a prospect; blur name, logo, number and URL. Adjust the three problems to what that site actually shows.
@@ -1022,26 +1022,26 @@ Audience: owners of US service businesses (home services, cleaning, auto). Each 
 **CTA:** DM 'FOLLOWUP'
 **⚠ Needs first:** resources/follow-up-texts.md (the three texts you send).
 
-## Fri-09 BONUS · You didn't start this to miss every dinner
-`DNVR-20261218-09` · **TOFU** · problem-aware · Any trade · hopecore · Missed calls and slow responses · ~45s · QC 87/100
+## Fri-09 BONUS · You're not stuck. You're comfortable.
+`DNVR-20261218-09` · **TOFU** · problem-aware · Any trade · hopecore · Missed calls and slow responses · ~45s · QC 86/100
 **Record:** Sun 13 Dec · **Publish:** Fri 18 Dec 22:00 ET · 21:00 CT · 19:00 PT · 03:00 (+1d) UK (before-bed)
 
 **How to record:** Voiceover: record on Sun 13 Dec in a quiet room (wardrobe or under a duvet works), phone 15 cm from your mouth, voice memo app, three full takes; it takes ~10 minutes. B-roll: film your own shots on your phone during the week (kitchen table at night, sunrise on the way to work), 5-10 seconds each, steady, slow movement. Stock shots come from a licensed library. No real customers, kids or names on screen.
-**Your delivery:** Voiceover only. Slow and low, close to the mic, like you're talking to one tired owner at midnight. Leave a breath between lines for the music. The turn to hope is 'It isn't normal.' Don't perform it. Keep it under 45 seconds: if your take runs long, shorten the pauses, not the words.
-**Visual hook:** Night. A phone lighting up face-up on a kitchen table next to a cold plate of dinner. Slow push in.
+**Your delivery:** Voiceover. Start quiet and flat on the hook, almost disappointed, not angry. Build through the loss list; let 'and a good year just means a tired one' land. Hardest and slowest on 'It isn't. It's just familiar.' Finish steady and certain, not shouting. Keep it under 45 seconds: shorten pauses, not words.
+**Visual hook:** Night. Owner's phone lighting up on the kitchen table, buzzing, while the TV plays in the background. Hold on it. Text appears on the second buzz.
 
-**PROBLEM:** You didn't start your own business to miss every dinner answering the phone.
+**PROBLEM:** You're not stuck. You're comfortable. And it's costing you the life you wanted.
 
-**LOSS:** Invoices at the kitchen table at eleven. A missed call you'll never get back. Saturdays gone on quotes nobody answers. And somewhere along the way, you started calling that normal.
+**LOSS:** Remember why you started? Your own hours. Crews that run without you. A holiday with the phone off. Now the phone runs you, every quote goes through you, and a good year just means a tired one.
 
-**CAUSE:** It isn't normal. You're doing every job in the business. The one you love, and five you never signed up for.
+**CAUSE:** Comfortable is when the business pays the bills, so you stop pushing. Busy enough feels safe. It isn't. It's just familiar.
 
-**URGENCY:** Christmas is next week. Don't spend another one with half your head still at work.
+**URGENCY:** The new year starts in two weeks. Same systems, same year.
 
-**ACTION:** So here's your sign. Pick one job you shouldn't be doing, and hand it off before the new year. You built something real. Let it give you your life back.
+**ACTION:** So tonight, decide one thing you're done doing yourself. The business you pictured is still out there. Comfortable just won't get you there.
 
-**On screen:** you didn't start this to miss every dinner · 11pm invoices. the call you missed. saturdays on quotes. · doing every job. loving one. · this is your sign. hand one job off.
-**B-roll:** Your own footage: phone lighting up on a kitchen table at night next to a plate (your own phone, no names on screen) · Your own footage: kitchen table at night, laptop and paperwork (blank or blurred, no real customer details) · Licensed stock: a work van at dawn, frost on the windscreen · Licensed stock: tradesperson's hands, boots, toolbox being closed at the end of a day · Licensed stock: empty chair at a family dinner table, warm light · Your own footage: sunrise from a car or window (end shot)
-**Caption:** For the owner reading this at 11pm with the invoices still open. You didn't build it to lose every evening to it. Pick one job to hand off before the new year. Save this for the night you need it. #hopecore #smallbusinessowner #homeservices #contractor #smallbusiness
-**CTA:** Save this for the night you need it, and send it to an owner who does
+**On screen:** you're not stuck. you're comfortable. · your own hours. crews that run without you. a holiday with the phone off. · busy enough isn't safe. it's familiar. · decide tonight what you're done doing yourself.
+**B-roll:** Your own footage: phone buzzing on a kitchen table at night, TV glow in the background (your own phone, no names) · Your own footage: hand reaching for the phone mid-dinner, or a laptop open late at night (no real customer details) · Licensed stock: work van at dawn; tradesperson alone on a job; quote paperwork in a van cab · Licensed stock (the life they wanted): a crew loading a van without the owner, a family on a beach or a mountain road, a phone left face-down on a sun lounger · Your own footage: open road or sunrise (end shot)
+**Caption:** Busy enough isn't the dream. It's just familiar. Your own hours, crews that run without you, a holiday with the phone off: that business is still out there. Decide tonight one thing you're done doing yourself. #hopecore #motivation #smallbusinessowner #homeservices #contractor
+**CTA:** Save this, and send it to an owner who's been 'fine' for too long
 **⚠ Needs first:** A licensed emotional music track added to editing-assets/music/licenses.json, and licensed stock for the van/tradesperson/dinner-table shots.

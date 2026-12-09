@@ -6,17 +6,54 @@
   "audience": {
     "who": "Owners of US residential garage floor coating companies (epoxy, flake, polyaspartic).",
     "company_size": "Owner-operators and small crews.",
-    "regions": ["United States"],
-    "time_zones": ["America/New_York", "America/Chicago"],
+    "regions": [
+      "United States"
+    ],
+    "time_zones": [
+      "America/New_York",
+      "America/Chicago"
+    ],
     "decision_maker": "Owner",
     "buyers_they_sell_to": "Homeowners"
   },
-  "pain_points_to_validate": ["Shared leads sold to several companies", "Slow callback loses the job", "Price shoppers", "Slow season in January"],
-  "keyword_bank": ["missed call", "voicemail", "Angi leads", "HomeAdvisor", "shared leads", "tire-kickers", "price shoppers", "flake floor", "polyaspartic", "estimate", "callback", "slow season"],
-  "seasonality": {"peak": "Spring to autumn", "selling_window": "All year", "content_angle_now": "Slow season pipeline"},
+  "pain_points_to_validate": [
+    "Shared leads sold to several companies",
+    "Slow callback loses the job",
+    "Price shoppers",
+    "Slow season in January"
+  ],
+  "keyword_bank": [
+    "missed call",
+    "voicemail",
+    "Angi leads",
+    "HomeAdvisor",
+    "shared leads",
+    "tire-kickers",
+    "price shoppers",
+    "flake floor",
+    "polyaspartic",
+    "estimate",
+    "callback",
+    "slow season"
+  ],
+  "seasonality": {
+    "peak": "Spring to autumn",
+    "selling_window": "All year",
+    "content_angle_now": "Slow season pipeline"
+  },
   "facts": [
-    {"say": "A 2-car garage floor is usually a $2,800-$4,700 job.", "source": "HomeGuide; franchise cohort average", "url": null, "checked": "2026-12-03"},
-    {"say": "Only about a third of companies call a lead back within an hour, and almost a quarter never call back.", "source": "HBR study of 2,241 companies", "url": null, "checked": "2026-12-03"}
+    {
+      "say": "A 2-car garage floor is usually a $2,800-$4,700 job.",
+      "source": "HomeGuide; franchise cohort average",
+      "url": null,
+      "checked": "2026-12-03"
+    },
+    {
+      "say": "Only about a third of companies call a lead back within an hour, and almost a quarter never call back.",
+      "source": "HBR study of 2,241 companies",
+      "url": null,
+      "checked": "2026-12-03"
+    }
   ],
   "_facts_note": "Copied from the repo's DNV-LEADS-WEEKLY-CONTENT.md fact sheet. Re-check URLs before use.",
   "offer_angle": "Meta ads + AI lead qualification + AI receptionist so no homeowner enquiry goes cold.",

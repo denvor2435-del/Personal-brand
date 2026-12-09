@@ -41,7 +41,25 @@
         }
       ],
       "date_verified": "2026-12-08",
-      "validated_on_calls": false
+      "validated_on_calls": false,
+      "segments": [
+        "snow-removal"
+      ],
+      "awareness_level": "unaware",
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 5,
+        "frequency": 4,
+        "urgency": 5,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "competitive_consequence": "The next company that answers keeps the account for future storms.",
+      "content_angles": [
+        "The worst time to miss a call is when it's snowing"
+      ],
+      "cost_of_inaction": "One week: The next storm's calls leak the same way. Whole season: Repeat customers form relationships with whoever answered.",
+      "status": "partly-verified"
     },
     {
       "id": "PP-unanswered-reviews",
@@ -79,7 +97,26 @@
         }
       ],
       "date_verified": "2026-12-08",
-      "validated_on_calls": false
+      "validated_on_calls": false,
+      "segments": [
+        "snow-removal",
+        "home-services"
+      ],
+      "awareness_level": "unaware",
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 4
+      },
+      "competitive_consequence": "Competitors who respond look more reliable to comparison shoppers.",
+      "content_angles": [
+        "How you reply to a bad review is your real ad"
+      ],
+      "cost_of_inaction": "One week: More unanswered messages from the next event. Whole season: Public record of 'never called back' that prospects find.",
+      "status": "partly-verified"
     },
     {
       "id": "PP-owner-dependence",
@@ -108,7 +145,26 @@
         }
       ],
       "date_verified": "2026-12-08",
-      "validated_on_calls": false
+      "validated_on_calls": false,
+      "segments": [
+        "snow-removal",
+        "home-services"
+      ],
+      "awareness_level": "unaware",
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 5,
+        "frequency": 3,
+        "urgency": 3,
+        "purchase_intent": 3,
+        "solvability": 4
+      },
+      "competitive_consequence": "A competitor who's reachable during your bad week keeps your customers.",
+      "content_angles": [
+        "If you got sick in January, who answers?"
+      ],
+      "cost_of_inaction": "One week: One bad week mid-season and the gap shows. Whole season: Growth capped at the owner's own hours.",
+      "status": "partly-verified"
     },
     {
       "id": "PP-idle-capacity-fixed-costs",
@@ -149,7 +205,26 @@
         }
       ],
       "date_verified": "2026-12-08",
-      "validated_on_calls": false
+      "validated_on_calls": false,
+      "segments": [
+        "snow-removal",
+        "lawn-landscaping"
+      ],
+      "awareness_level": "unaware",
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 5,
+        "purchase_intent": 4,
+        "solvability": 4
+      },
+      "competitive_consequence": "Competitors with full routes spread their fixed costs further.",
+      "content_angles": [
+        "You can't sell yesterday's snow"
+      ],
+      "cost_of_inaction": "One week: Another event with gaps in the route. Whole season: Season ends with payments made and revenue missed; slow-winter stress like Metro Detroit companies reported in past mild winters.",
+      "status": "partly-verified"
     },
     {
       "id": "PP-scattered-routes",
@@ -171,7 +246,26 @@
         }
       ],
       "date_verified": "2026-12-08",
-      "validated_on_calls": false
+      "validated_on_calls": false,
+      "segments": [
+        "snow-removal",
+        "lawn-landscaping"
+      ],
+      "awareness_level": "problem-aware",
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 3,
+        "solvability": 4
+      },
+      "competitive_consequence": "Dense competitors do more stops per hour.",
+      "content_angles": [
+        "Fill streets, not the map"
+      ],
+      "cost_of_inaction": "One week: Same inefficient route next event. Whole season: Whole season run at lower jobs-per-hour.",
+      "status": "hypothesis"
     },
     {
       "id": "PP-paid-leads-unanswered",
@@ -202,7 +296,26 @@
         }
       ],
       "date_verified": "2026-12-08",
-      "validated_on_calls": false
+      "validated_on_calls": false,
+      "segments": [
+        "snow-removal",
+        "home-services"
+      ],
+      "awareness_level": "problem-aware",
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 4,
+        "purchase_intent": 5,
+        "solvability": 5
+      },
+      "competitive_consequence": "You pay to generate the lead; your competitor gets it.",
+      "content_angles": [
+        "Stop paying for leads you're not answering"
+      ],
+      "cost_of_inaction": "One week: More paid calls wasted next storm. Whole season: Concludes ads don't work, when the leak was the phone.",
+      "status": "partly-verified"
     },
     {
       "id": "PP-no-quote-path-website",
@@ -233,7 +346,26 @@
         }
       ],
       "date_verified": "2026-12-08",
-      "validated_on_calls": false
+      "validated_on_calls": false,
+      "segments": [
+        "snow-removal",
+        "home-services"
+      ],
+      "awareness_level": "problem-aware",
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "competitive_consequence": "Competitors with quote forms catch the people who won't call.",
+      "content_angles": [
+        "The one-minute website test"
+      ],
+      "cost_of_inaction": "One week: Another storm's searchers bounce. Whole season: Peak search weeks wasted.",
+      "status": "partly-verified"
     },
     {
       "id": "PP-quotes-no-follow-up",
@@ -264,7 +396,26 @@
         }
       ],
       "date_verified": "2026-12-08",
-      "validated_on_calls": false
+      "validated_on_calls": false,
+      "segments": [
+        "snow-removal",
+        "home-services"
+      ],
+      "awareness_level": "problem-aware",
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 5,
+        "urgency": 4,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "competitive_consequence": "Whoever follows up first wins the job.",
+      "content_angles": [
+        "Silence after a quote isn't a no"
+      ],
+      "cost_of_inaction": "One week: Most open quotes go cold. Whole season: A season of estimates with a low close rate.",
+      "status": "partly-verified"
     },
     {
       "id": "PP-renewal-loss",
@@ -302,7 +453,25 @@
         }
       ],
       "date_verified": "2026-12-08",
-      "validated_on_calls": false
+      "validated_on_calls": false,
+      "segments": [
+        "snow-removal"
+      ],
+      "awareness_level": "problem-aware",
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 3,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 4
+      },
+      "competitive_consequence": "Competitors pitch your accounts before you renew.",
+      "content_angles": [
+        "Your customers are being quoted right now"
+      ],
+      "cost_of_inaction": "One week: More past customers hear from someone else first. Whole season: Next season starts emptier.",
+      "status": "partly-verified"
     },
     {
       "id": "PP-contract-mix-risk",
@@ -344,33 +513,2182 @@
         }
       ],
       "date_verified": "2026-12-08",
+      "validated_on_calls": false,
+      "segments": [
+        "snow-removal"
+      ],
+      "awareness_level": "solution-aware",
+      "purchase_likelihood": "low",
+      "scores": {
+        "severity": 4,
+        "frequency": 2,
+        "urgency": 3,
+        "purchase_intent": 2,
+        "solvability": 2
+      },
+      "competitive_consequence": "Balanced competitors weather light winters better.",
+      "content_angles": [
+        "Light winter, heavy loss?"
+      ],
+      "cost_of_inaction": "One week: n/a: structural Whole season: Another season exposed to whichever way the weather goes.",
+      "status": "partly-verified"
+    },
+    {
+      "id": "PP-missed-calls-on-the-job",
+      "segments": [
+        "home-services"
+      ],
+      "service": "ai-receptionist",
+      "pain_point": "Missing calls while on a job.",
+      "root_cause": "The owner is the technician, the salesperson and the receptionist; you can't answer from under a sink or on a roof.",
+      "financial_consequence": "Each missed call can be a whole job, plus every repeat job that customer would have given you.",
+      "operational_consequence": "Evenings spent returning voicemails to people who already hired someone.",
+      "personal_consequence": "Constant guilt and phone anxiety; never fully present on the job or at home.",
+      "competitive_consequence": "The company that answers gets the job, regardless of who's better.",
+      "cost_of_inaction": "Every working day, the same leak repeats.",
+      "seasonal_urgency": "Calls cluster in the hours you're busiest; the next busy day is never far away.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "The worst time to miss a call is when you're busiest",
+        "Count your missed calls this week",
+        "Who answers your phone when you're under a sink?"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 5,
+        "frequency": 5,
+        "urgency": 4,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.pmmag.com/articles/107694-the-hidden-cost-of-missed-calls-for-plumbers",
+          "summary": "Plumbing & Mechanical (citing Invoca): 27% of calls to home service businesses go unanswered; most of those callers then call the next contractor.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "trade press"
+        },
+        {
+          "url": "https://www.signpost.com/blog/how-much-revenue-do-home-services-businesses-lose-from-missed-calls",
+          "summary": "Search summary: CallRail's Jan 2025 small-business benchmark put home-services missed calls at 14%; definitions differ from Invoca's 27%.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://www.plumbingzone.com/threads/anyone-else-losing-jobs-to-missed-calls.91027/",
+          "summary": "Plumbing forum thread 'Anyone else losing jobs to missed calls?'; owners describe auto-texts like 'on a job, will call back within 2 hours'. Page blocked here; seen in search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        },
+        {
+          "url": "https://www.lawnsite.com/threads/phone-calls-while-working.367954/",
+          "summary": "Lawn owners on taking calls mid-job; one said hiring an office manager 'instantly removed 50% of my stress'. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false,
+      "owner_language": [
+        "on a job, will call back within 2 hours"
+      ]
+    },
+    {
+      "id": "PP-after-hours-emergency-calls",
+      "segments": [
+        "hvac",
+        "plumbing",
+        "home-services"
+      ],
+      "service": "ai-receptionist",
+      "pain_point": "Night and weekend emergency calls go to voicemail.",
+      "root_cause": "Nobody is on call or the owner switches off to sleep; no system catches the call.",
+      "financial_consequence": "Emergency jobs carry premium rates; one lost no-heat or burst-pipe call can be the most valuable job of the week.",
+      "operational_consequence": "Morning starts with callbacks to people already fixed by someone else.",
+      "personal_consequence": "Choice between never switching off and feeling like you're throwing money away.",
+      "competitive_consequence": "Companies with 24/7 answering win the emergency and often the replacement that follows.",
+      "cost_of_inaction": "Every cold night this winter.",
+      "seasonal_urgency": "Heating season and freeze-thaw cycles create after-hours emergencies now.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "Your best-paying call comes at 2am",
+        "What happens to the call you can't answer tonight?"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 5,
+        "frequency": 4,
+        "urgency": 5,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.plumbingzone.com/threads/anyone-else-losing-jobs-to-missed-calls.91027/",
+          "summary": "Plumbing forum thread 'Anyone else losing jobs to missed calls?'; owners describe auto-texts like 'on a job, will call back within 2 hours'. Page blocked here; seen in search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        },
+        {
+          "url": "https://www.cbsnews.com/philadelphia/news/deep-freeze-places-plumbers-in-high-demand",
+          "summary": "CBS local reports: plumbers expect burst-pipe calls when pipes thaw; heating repair demand rises alongside; some homeowners wait days in big freezes.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "news"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-peak-call-wave-overflow",
+      "segments": [
+        "plumbing",
+        "hvac",
+        "snow-removal",
+        "roofing"
+      ],
+      "service": "ai-receptionist",
+      "pain_point": "Calls arrive in a wave after a freeze, storm or thaw and you can only take one.",
+      "root_cause": "Demand is event-driven; a one- or two-person company has no overflow.",
+      "financial_consequence": "The biggest revenue days of the year leak the most calls.",
+      "operational_consequence": "Phone rings constantly; scheduling becomes chaos; the wrong jobs get booked first.",
+      "personal_consequence": "Overwhelm: the best weeks feel like the worst.",
+      "competitive_consequence": "Bigger shops with dispatch capture the overflow and the customers who stay.",
+      "cost_of_inaction": "One wave lost can be a month's worth of new customers.",
+      "seasonal_urgency": "Cold snaps and storms happen every winter; the next wave is the one to prepare for (no forecast claimed).",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "The freeze isn't the busy part. The thaw is.",
+        "Your best day is your leakiest day"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 5,
+        "frequency": 3,
+        "urgency": 5,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsnews.com/philadelphia/news/deep-freeze-places-plumbers-in-high-demand",
+          "summary": "CBS local reports: plumbers expect burst-pipe calls when pipes thaw; heating repair demand rises alongside; some homeowners wait days in big freezes.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "news"
+        },
+        {
+          "url": "https://www.aol.com/articles/plumbers-see-more-frozen-pipes-031607928.html",
+          "summary": "West Michigan plumbing company took as many as 60 calls in a single day during a sub-freezing stretch.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "news"
+        },
+        {
+          "url": "https://www.cbsnews.com/texas/news/texas-plumber-calls-24-hours/",
+          "summary": "North Texas plumber received 2,200 calls in 24 hours during a deep freeze (extreme event).",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "news"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-overestimated-answer-rate",
+      "segments": [
+        "home-services"
+      ],
+      "service": "ai-receptionist",
+      "pain_point": "Owners think they answer almost every call; they don't.",
+      "root_cause": "Missed calls aren't tracked; the owner only remembers the calls they took.",
+      "financial_consequence": "Lost jobs are invisible, so nothing gets fixed.",
+      "operational_consequence": "No data to decide on hiring or answering help.",
+      "personal_consequence": "False confidence; surprise when shown real numbers.",
+      "competitive_consequence": "Competitors who measure it fix it first.",
+      "cost_of_inaction": "Every week unmeasured is another week of invisible losses.",
+      "seasonal_urgency": "Not seasonal; urgent whenever volume rises.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "You think you answer every call. Check.",
+        "The call log doesn't lie"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 3,
+        "solvability": 5
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://blog.servicedirect.com/home-service-call-performance-report",
+          "summary": "Service Direct (2019): local home service companies estimated they answered 97% of calls; they actually answered 66%.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-callers-dont-leave-voicemail",
+      "segments": [
+        "home-services"
+      ],
+      "service": "ai-receptionist",
+      "pain_point": "Most new callers hang up instead of leaving a voicemail.",
+      "root_cause": "Urgent customers want a person now; voicemail feels like a dead end.",
+      "financial_consequence": "The owner never knows the lead existed, so it can't even be called back.",
+      "operational_consequence": "Call-back lists miss most of the lost leads.",
+      "personal_consequence": "Thinks 'it's quiet today' when it isn't.",
+      "competitive_consequence": "The next company on Google answers and wins.",
+      "cost_of_inaction": "Each day, an unknown number of leads vanish without a trace.",
+      "seasonal_urgency": "Higher in urgent seasons.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Nobody leaves a voicemail anymore",
+        "Your voicemail isn't a system"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 5,
+        "urgency": 4,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "url": "https://www.pmmag.com/articles/107694-the-hidden-cost-of-missed-calls-for-plumbers",
+          "summary": "Plumbing & Mechanical (citing Invoca): 27% of calls to home service businesses go unanswered; most of those callers then call the next contractor.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "trade press"
+        },
+        {
+          "summary": "Exact share who don't leave voicemails not verified; Invoca summary says most missed callers call the next contractor.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "founder reasoning, test on calls"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-slow-callback",
+      "segments": [
+        "home-services"
+      ],
+      "service": "ai-receptionist",
+      "pain_point": "Calling back at the end of the day, after the customer has booked someone else.",
+      "root_cause": "Callbacks wait until the job is done; there's no instant response.",
+      "financial_consequence": "Lost jobs despite 'calling everyone back'.",
+      "operational_consequence": "Wasted calls to people who already hired someone.",
+      "personal_consequence": "Frustration: 'I did call them back'.",
+      "competitive_consequence": "Faster responders win; a survey found speed was the top deciding factor for most customers.",
+      "cost_of_inaction": "Every hour of delay lowers the chance of winning the job.",
+      "seasonal_urgency": "Constant.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "Calling back isn't the same as answering",
+        "The race starts when they hang up"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 5,
+        "urgency": 4,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://my.calltrackingmetrics.com/hubfs/CTM%20for%20Home%20Services%20%5BDynata%20Data%5D.pdf",
+          "summary": "CallTrackingMetrics/Dynata consumer survey: a speedy response was the #1 deciding factor for 60% of customers hiring a home services company (vendor-commissioned).",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://www.servicetitan.com/blog/speed-to-lead-ai-virtual-agent",
+          "summary": "Search summary: ServiceTitan's 2026 residential survey found only about half of contractors respond to new leads within the first hour (exact page not confirmed).",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://www.plumbingzone.com/threads/anyone-else-losing-jobs-to-missed-calls.91027/",
+          "summary": "Plumbing forum thread 'Anyone else losing jobs to missed calls?'; owners describe auto-texts like 'on a job, will call back within 2 hours'. Page blocked here; seen in search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false,
+      "owner_language": [
+        "the faster I call them back the less time they will have to call other people"
+      ]
+    },
+    {
+      "id": "PP-cant-justify-receptionist",
+      "segments": [
+        "home-services"
+      ],
+      "service": "ai-receptionist",
+      "pain_point": "Can't justify a full-time receptionist, but can't answer the phone either.",
+      "root_cause": "Call volume is spiky and seasonal; a salary is fixed.",
+      "financial_consequence": "Either pay a salary for quiet weeks or lose calls in busy ones.",
+      "operational_consequence": "Owner keeps doing admin at night.",
+      "personal_consequence": "Stuck between two bad options.",
+      "competitive_consequence": "Competitors with office staff or answering services look more professional.",
+      "cost_of_inaction": "Each month without cover is another month of leaks.",
+      "seasonal_urgency": "Busiest seasons expose it.",
+      "awareness_level": "solution-aware",
+      "content_angles": [
+        "Hiring a receptionist vs missing calls: there's a third option",
+        "An answering service changed one owner's stress"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.lawnsite.com/threads/phone-calls-while-working.367954/",
+          "summary": "Lawn owners on taking calls mid-job; one said hiring an office manager 'instantly removed 50% of my stress'. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false,
+      "owner_language": [
+        "instantly removed 50% of my stress",
+        "best investment I ever made"
+      ]
+    },
+    {
+      "id": "PP-family-answering-phone",
+      "segments": [
+        "home-services"
+      ],
+      "service": "ai-receptionist",
+      "pain_point": "A spouse or family member ends up answering business calls.",
+      "root_cause": "No system; family fills the gap.",
+      "financial_consequence": "Calls missed when they're busy; inconsistent quoting.",
+      "operational_consequence": "Home life becomes the office.",
+      "personal_consequence": "Strain at home; guilt.",
+      "competitive_consequence": "Professional competitors feel more reliable.",
+      "cost_of_inaction": "Ongoing strain.",
+      "seasonal_urgency": "Not seasonal.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Is your wife your receptionist?",
+        "Your family didn't sign up for this"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 3,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 5
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "hypothesis"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-ignoring-unknown-numbers",
+      "segments": [
+        "home-services"
+      ],
+      "service": "ai-receptionist",
+      "pain_point": "Ignoring unknown numbers because of spam, and missing real customers.",
+      "root_cause": "Spam calls train owners not to pick up.",
+      "financial_consequence": "New customers are always unknown numbers.",
+      "operational_consequence": "Real leads screened out with spam.",
+      "personal_consequence": "Annoyance and suspicion of every call.",
+      "competitive_consequence": "Companies that screen properly catch those leads.",
+      "cost_of_inaction": "Daily.",
+      "seasonal_urgency": "Not seasonal.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Every new customer is an unknown number"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 4
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "hypothesis"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-no-call-tracking",
+      "segments": [
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Don't know which marketing actually makes the phone ring.",
+      "root_cause": "No call tracking or source tagging; 'how did you hear about us' is guesswork.",
+      "financial_consequence": "Money keeps going to channels that don't work.",
+      "operational_consequence": "Decisions made on gut feel.",
+      "personal_consequence": "Distrust of all marketing.",
+      "competitive_consequence": "Competitors double down on what works.",
+      "cost_of_inaction": "Every month of unmeasured spend repeats the mistake.",
+      "seasonal_urgency": "Before the next season's budget is set.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Which of your ads actually made the phone ring?",
+        "If you can't track it, you can't fire it"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 4
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.contractortalk.com/threads/signs-your-seo-company-is-cheating.433105/",
+          "summary": "ContractorTalk: a contractor reported an SEO service sending fake bot clicks; advice to track results with third-party software. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-shared-marketplace-leads",
+      "segments": [
+        "hvac",
+        "plumbing",
+        "roofing",
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Paying for leads that were sold to several competitors.",
+      "root_cause": "Marketplaces make more by selling one homeowner to multiple pros.",
+      "financial_consequence": "Low close rates and price wars; high-ticket installs against several bidders often lose money.",
+      "operational_consequence": "Racing to call first; quoting people who are shopping five companies.",
+      "personal_consequence": "Feels like paying to be in an auction.",
+      "competitive_consequence": "Whoever is cheapest or fastest wins; quality doesn't.",
+      "cost_of_inaction": "Every week relying on it keeps you in the auction.",
+      "seasonal_urgency": "Peak seasons raise competition for each lead.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "That lead you paid for went to other companies too",
+        "You're not buying leads, you're buying a seat at an auction"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 5,
+        "urgency": 3,
+        "purchase_intent": 5,
+        "solvability": 4
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.bytesimple.io/blog/angi-leads-worth-it-reddit",
+          "summary": "Blog summarising contractor Reddit posts: one Texas HVAC owner reported about $3,400 on ~60 Angi leads, 7 jobs, and found the same leads went to four other HVAC companies; shared leads are the most common complaint.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "blog summarising owner posts"
+        },
+        {
+          "url": "https://ch.trustpilot.com/review/angi.com",
+          "summary": "Trustpilot reviews of Angi from contractors: fake or unresponsive leads, hard to get refunds, 'a waste of both time and money'.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "reviews"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-lsa-junk-leads",
+      "segments": [
+        "hvac",
+        "plumbing",
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Paying for Google Local Services leads that are spam, wrong service or out of area.",
+      "root_cause": "Pay-per-lead platforms charge for calls you can't use; disputes are slow.",
+      "financial_consequence": "Budget burned on unusable calls.",
+      "operational_consequence": "Time spent disputing and screening.",
+      "personal_consequence": "Feels cheated by the platform.",
+      "competitive_consequence": "Competitors who manage the account tightly pay less per real job.",
+      "cost_of_inaction": "Every month unmanaged leaks budget.",
+      "seasonal_urgency": "Costs swing by season and market.",
+      "awareness_level": "solution-aware",
+      "content_angles": [
+        "You're paying for calls you'd never take"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 3
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://pipelineon.com/blog/google-local-services-ads-2026/",
+          "summary": "Agency blog: lead-quality complaints dominate contractor forums and refund disputes now take weeks; cites an untraceable 67% survey figure (do not cite).",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://thedatadriventrades.substack.com/p/hvac-demand-trends-google-lsa-revenue-9d9",
+          "summary": "HVAC Google LSA cost per unique lead roughly flat: $55.72 (Dec 2024) to $54.05 (Dec 2025).",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "industry data newsletter"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-word-of-mouth-ceiling",
+      "segments": [
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Relying on word of mouth, so growth depends on luck.",
+      "root_cause": "Referrals come from past jobs; volume can't be turned up when you need it.",
+      "financial_consequence": "Can't plan hiring, trucks or cash; slow months follow slow months.",
+      "operational_consequence": "Schedule swings between too much and too little.",
+      "personal_consequence": "Anxiety about next month.",
+      "competitive_consequence": "Competitors with predictable lead flow hire your best people and take market share.",
+      "cost_of_inaction": "Each quiet month is unrecoverable capacity.",
+      "seasonal_urgency": "Shoulder and slow seasons expose it first.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Word of mouth is great until it stops",
+        "If referrals stopped for 60 days, could you make payroll?"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 5,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 4
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "url": "https://hookagency.com/blog/home-service-company-challenges-faq/",
+          "summary": "Secondhand summary of Jobber research: 34% of service pros cite weather/seasonality as a top growth limit, 28% rising competition, 20% margin pressure.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "agency summary of vendor survey"
+        },
+        {
+          "summary": "Owner reliance on referrals is widely observed in vendor content; not measured here.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "founder reasoning, test on calls"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-feast-or-famine",
+      "segments": [
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Busy months then dead months.",
+      "root_cause": "Marketing stops when the owner is busy, so the pipeline empties for the following month.",
+      "financial_consequence": "Uneven cash flow; payroll pressure in slow months.",
+      "operational_consequence": "Over-hiring then laying off; burnout in peaks.",
+      "personal_consequence": "Constant stress about the next month.",
+      "competitive_consequence": "Steady competitors keep crews and customers year-round.",
+      "cost_of_inaction": "A dead month can't be made up later.",
+      "seasonal_urgency": "Seasonality is the top cited growth limit for service pros (secondhand Jobber figure).",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "The busy season is when you should be marketing",
+        "Slow months are booked months earlier"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 5,
+        "urgency": 4,
+        "purchase_intent": 4,
+        "solvability": 4
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://hookagency.com/blog/home-service-company-challenges-faq/",
+          "summary": "Secondhand summary of Jobber research: 34% of service pros cite weather/seasonality as a top growth limit, 28% rising competition, 20% margin pressure.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "agency summary of vendor survey"
+        },
+        {
+          "url": "https://fieldmotion.com/blog/seasonal-cash-flow-field-service/",
+          "summary": "Field-service guide: the gap between lowest monthly cash and payroll/fixed costs is the reserve needed; recurring service agreements smooth it; frozen-pipe callouts rise in January.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-repair-not-replacement-leads",
+      "segments": [
+        "hvac",
+        "roofing"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Getting small repair calls but not the replacements and installs that pay.",
+      "root_cause": "Marketing targets everything; replacement buyers search and compare differently.",
+      "financial_consequence": "Revenue per tech stays low; margins thin.",
+      "operational_consequence": "Trucks full of low-value jobs.",
+      "personal_consequence": "Working hard for little.",
+      "competitive_consequence": "Companies targeting replacement intent win the big tickets.",
+      "cost_of_inaction": "Each heating season the big jobs go elsewhere.",
+      "seasonal_urgency": "Heating replacements cluster in cold months.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "Busy doesn't mean profitable"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 4,
+        "frequency": 3,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 3
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "url": "https://www.servicetitan.com/blog/hvac-profit-margins",
+          "summary": "ServiceTitan: 10-20% net is healthy for HVAC, many fall below 10%, some as low as 2-3%.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "summary": "Ratio of repair vs replacement leads not measured.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "founder reasoning, test on calls"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-price-shoppers",
+      "segments": [
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Enquiries are mostly 'how much?' price shoppers.",
+      "root_cause": "Marketing and website attract bargain hunters; nothing pre-qualifies.",
+      "financial_consequence": "Time spent on quotes that never close; discounting to win.",
+      "operational_consequence": "Driving out to estimate for tyre-kickers.",
+      "personal_consequence": "Resentment; feeling undervalued.",
+      "competitive_consequence": "Premium competitors attract better customers.",
+      "cost_of_inaction": "Every week of unqualified enquiries burns estimate time.",
+      "seasonal_urgency": "Not seasonal.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "'How much?' isn't a lead",
+        "Charge for estimates? Owners are split"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 5,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 3
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.plumbingzone.com/threads/seo-companies.18749/",
+          "summary": "PlumbingZone 'SEO companies': plumber described the calls as 'time wasters and tire kickers' and 'a huge waste of money'. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        },
+        {
+          "url": "https://www.lawnsite.com/threads/price-shoppers-annoying.39136/",
+          "summary": "LawnSite 'Price shoppers= annoying': stating a minimum price on the first call makes price shoppers decide quickly. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        },
+        {
+          "url": "https://www.contractortalk.com/threads/charging-for-estimates.74657/",
+          "summary": "ContractorTalk: contractors charge a small, credited estimate fee or pre-qualify by phone to screen out tyre-kickers. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false,
+      "owner_language": [
+        "time wasters and tire kickers"
+      ]
+    },
+    {
+      "id": "PP-out-of-area-leads",
+      "segments": [
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Leads from too far away waste drive time.",
+      "root_cause": "Campaigns and listings aren't fenced to the profitable service area.",
+      "financial_consequence": "Fuel and unpaid hours on the road.",
+      "operational_consequence": "Fewer jobs per day.",
+      "personal_consequence": "Long days.",
+      "competitive_consequence": "Local competitors are faster and cheaper to run.",
+      "cost_of_inaction": "Every out-of-area job lowers daily profit.",
+      "seasonal_urgency": "Matters most when days are short (winter).",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Fill streets, not the map"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 3,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 4
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "hypothesis"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-agency-retainer-no-results",
+      "segments": [
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Paid a marketing company every month and can't point to booked jobs.",
+      "root_cause": "Agency paid regardless of results; reports clicks and impressions; nothing tracks calls to jobs.",
+      "financial_consequence": "Thousands a year with no measurable return.",
+      "operational_consequence": "Owner can't tell what's working.",
+      "personal_consequence": "Feels taken for a fool; distrusts every agency after.",
+      "competitive_consequence": "Competitors with working systems pull ahead while you reset.",
+      "cost_of_inaction": "Every month on the retainer is money you won't get back.",
+      "seasonal_urgency": "Contracts auto-renew.",
+      "awareness_level": "solution-aware",
+      "content_angles": [
+        "If your marketing company can't tell you how many jobs you booked, that's your answer",
+        "Three questions to ask your marketing company"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 3
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.contractortalk.com/threads/tired-of-lead-and-seo-fees.248529/",
+          "summary": "ContractorTalk thread 'tired of lead and seo fees': paid several lead/SEO companies a few hundred a month, got promises but no results. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        },
+        {
+          "url": "https://www.plumbingzone.com/threads/seo-companies.18749/",
+          "summary": "PlumbingZone 'SEO companies': plumber described the calls as 'time wasters and tire kickers' and 'a huge waste of money'. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        },
+        {
+          "url": "https://ca.trustpilot.com/review/scorpion.co",
+          "summary": "Trustpilot reviews of the same agency: slow offboarding, little ad-spend transparency, 'they keep you in contract, they take your money', left with no website after contract.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "reviews"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false,
+      "owner_language": [
+        "huge waste of money"
+      ]
+    },
+    {
+      "id": "PP-agency-lock-in-ownership",
+      "segments": [
+        "home-services"
+      ],
+      "service": "website-funnel",
+      "pain_point": "The agency owns your website, Google profile or ad account, and you're locked into a long contract.",
+      "root_cause": "Contracts signed without reading term, renewal and ownership clauses.",
+      "financial_consequence": "Paying to rebuild what you thought you owned; cancellation fees.",
+      "operational_consequence": "Can't switch providers without losing your online presence.",
+      "personal_consequence": "Trapped; angry.",
+      "competitive_consequence": "Time lost rebuilding while competitors keep ranking.",
+      "cost_of_inaction": "Each auto-renewal extends the lock-in.",
+      "seasonal_urgency": "Check before the next renewal date.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Do you own your website? Check today",
+        "Leaving your agency could cost you your Google profile"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 4,
+        "frequency": 3,
+        "urgency": 3,
+        "purchase_intent": 3,
+        "solvability": 4
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.contractortalk.com/threads/some-advice-for-contractors-looking-for-seo-services.461023/",
+          "summary": "ContractorTalk: warning that after cancelling, the agency kept ownership of the profiles it built; go month to month. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        },
+        {
+          "url": "https://www.bbb.org/us/ca/valencia/profile/digital-marketing/scorpion-llc-1216-13207426/complaints",
+          "summary": "BBB complaints against a large home-services marketing agency: an HVAC business disputes an undisclosed 12-month commitment; agency disputes claims.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "complaints"
+        },
+        {
+          "url": "https://ca.trustpilot.com/review/scorpion.co",
+          "summary": "Trustpilot reviews of the same agency: slow offboarding, little ad-spend transparency, 'they keep you in contract, they take your money', left with no website after contract.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "reviews"
+        },
+        {
+          "url": "https://hookagency.com/blog/vetting-a-marketing-agency/",
+          "summary": "Contractor-marketing blog lists red flags: 12+ month minimums, auto-renewal, cancellation fees; contractors should own website, Google profile and ad accounts.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://www.jlconline.com/business/sales-marketing/giving-away-your-identity-to-lead-gen-companies_o/",
+          "summary": "JLC: lead-gen platforms' terms can treat what a contractor submits as the platform's own ('giving away your identity').",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "trade press"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false,
+      "owner_language": [
+        "they keep you in contract, they take your money"
+      ]
+    },
+    {
+      "id": "PP-vanity-reports",
+      "segments": [
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Monthly reports full of clicks, impressions and rankings, but no booked jobs.",
+      "root_cause": "Agencies report what they can control, not what the owner cares about.",
+      "financial_consequence": "Can't calculate return; keeps paying.",
+      "operational_consequence": "Wasted time reading meaningless reports.",
+      "personal_consequence": "Confusion; feels talked down to.",
+      "competitive_consequence": "Owners measuring cost per booked job make better decisions.",
+      "cost_of_inaction": "Every report you can't use is another month of guessing.",
+      "seasonal_urgency": "Not seasonal.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "Impressions don't pay payroll",
+        "The only number that matters: cost per booked job"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 4
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.contractortalk.com/threads/signs-your-seo-company-is-cheating.433105/",
+          "summary": "ContractorTalk: a contractor reported an SEO service sending fake bot clicks; advice to track results with third-party software. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        },
+        {
+          "url": "https://hookagency.com/blog/vetting-a-marketing-agency/",
+          "summary": "Contractor-marketing blog lists red flags: 12+ month minimums, auto-renewal, cancellation fees; contractors should own website, Google profile and ad accounts.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-competitors-outrank-on-google",
+      "segments": [
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Newer or worse competitors show up above you on Google.",
+      "root_cause": "More and fresher reviews, active Google profiles, paid placement.",
+      "financial_consequence": "Fewer calls from the highest-intent searches.",
+      "operational_consequence": "Relying on older channels.",
+      "personal_consequence": "Feels unfair; 'we've been here 20 years'.",
+      "competitive_consequence": "The top results take most of the calls.",
+      "cost_of_inaction": "Each month the gap in reviews and ranking widens.",
+      "seasonal_urgency": "Peak search seasons matter most.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "Why the new guy shows up above you",
+        "Twenty years in business doesn't rank on Google"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 3
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "url": "https://www.pinmeto.com/news/brightlocal-local-consumer-review-survey-2026/",
+          "summary": "Summary of BrightLocal 2026 survey: 74% only care about reviews from the last three months; 47% won't use a business with fewer than 20 reviews; replies expected.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "survey summary"
+        },
+        {
+          "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+          "summary": "BrightLocal 2026: 41% 'always' read reviews; share using AI tools for local recommendations rose from 6% (2025) to 45%.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "survey"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-few-recent-reviews",
+      "segments": [
+        "home-services"
+      ],
+      "service": "customer-reactivation",
+      "pain_point": "Not enough recent Google reviews.",
+      "root_cause": "No routine asking happy customers for reviews after the job.",
+      "financial_consequence": "Lose comparison-shoppers to companies with more and newer reviews.",
+      "operational_consequence": "Reputation depends on random customers remembering.",
+      "personal_consequence": "Embarrassment at a small or old review count.",
+      "competitive_consequence": "Most consumers weigh recent reviews heavily (BrightLocal 2026 summary).",
+      "cost_of_inaction": "Each finished job without an ask is a review lost forever.",
+      "seasonal_urgency": "Busy seasons produce the most reviewable jobs.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Your last review is from when?",
+        "Happy customers don't review unless you ask"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 3,
+        "frequency": 5,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.pinmeto.com/news/brightlocal-local-consumer-review-survey-2026/",
+          "summary": "Summary of BrightLocal 2026 survey: 74% only care about reviews from the last three months; 47% won't use a business with fewer than 20 reviews; replies expected.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "survey summary"
+        },
+        {
+          "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+          "summary": "BrightLocal 2026: 41% 'always' read reviews; share using AI tools for local recommendations rose from 6% (2025) to 45%.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "survey"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-seasonal-cash-gap",
+      "segments": [
+        "snow-removal",
+        "lawn-landscaping",
+        "roofing",
+        "hvac",
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Slow months don't cover payroll, trucks and insurance.",
+      "root_cause": "Revenue is seasonal; fixed costs aren't; no recurring revenue or off-season offer.",
+      "financial_consequence": "Borrowing or draining savings every winter or shoulder season.",
+      "operational_consequence": "Laying off good people and rehiring in spring.",
+      "personal_consequence": "Dread of the slow months.",
+      "competitive_consequence": "Competitors with year-round work keep the best crews.",
+      "cost_of_inaction": "Each slow month without work is cash you don't get back.",
+      "seasonal_urgency": "January and February for many exterior trades.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "Your truck payments don't take January off",
+        "How many slow months can you afford?"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 5,
+        "frequency": 4,
+        "urgency": 5,
+        "purchase_intent": 4,
+        "solvability": 3
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://fieldmotion.com/blog/seasonal-cash-flow-field-service/",
+          "summary": "Field-service guide: the gap between lowest monthly cash and payroll/fixed costs is the reserve needed; recurring service agreements smooth it; frozen-pipe callouts rise in January.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://www.housecallpro.com/resources/slow-business-season-survival",
+          "summary": "Housecall Pro: lines of credit to cover payroll in lean months; promotions to keep work flowing.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://hookagency.com/blog/home-service-company-challenges-faq/",
+          "summary": "Secondhand summary of Jobber research: 34% of service pros cite weather/seasonality as a top growth limit, 28% rising competition, 20% margin pressure.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "agency summary of vendor survey"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-cant-hire-unpredictable-demand",
+      "segments": [
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Can't hire or keep good people because work isn't predictable.",
+      "root_cause": "Good techs are scarce; you can't promise hours without steady jobs.",
+      "financial_consequence": "Turning down growth; overtime costs.",
+      "operational_consequence": "Owner stays on the tools.",
+      "personal_consequence": "Stuck at the same size.",
+      "competitive_consequence": "Labour is the top problem owners report; steady shops attract the scarce talent.",
+      "cost_of_inaction": "Each season without predictable work, good people leave.",
+      "seasonal_urgency": "Hiring for spring starts in winter.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "You can't hire your way out of an empty schedule"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 3,
+        "solvability": 3
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.nfib.com/news/analysis/small-business-optimism-remains-steadily-above-historical-average/",
+          "summary": "NFIB 2026: labour quality/availability the top single problem (26% in Sept per secondary summary); insurance cost named by 13% in Jan 2026, highest since Dec 2018.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "survey"
+        },
+        {
+          "url": "https://www.achrnews.com/articles/165993-big-red-flag-trades-looking-at-seismic-labor-shortage-by-2030",
+          "summary": "ACHR News (Mar 2026): DOL-based analysis expects ~192,000 HVAC tech and ~244,000 plumber openings by 2030.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "trade press"
+        },
+        {
+          "url": "https://www.jll.com/en-us/newsroom/critical-skilled-trades-shortage-threatens-economic-losses",
+          "summary": "JLL: ~2.1M skilled-trades roles could go unfilled by 2030; ~600K major-trade postings vs ~150K new apprentices.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "industry report"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-idle-techs-shoulder-season",
+      "segments": [
+        "hvac"
+      ],
+      "service": "customer-reactivation",
+      "pain_point": "Techs on the clock with nothing booked in shoulder season.",
+      "root_cause": "No maintenance agreements or reactivation to fill quiet weeks.",
+      "financial_consequence": "Paying wages on idle time.",
+      "operational_consequence": "Busywork; morale drops.",
+      "personal_consequence": "Pressure to cut hours or lay off.",
+      "competitive_consequence": "Companies with memberships fill those weeks.",
+      "cost_of_inaction": "Each idle day is paid and unrecoverable.",
+      "seasonal_urgency": "Shoulder months between heating and cooling.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "Your quiet weeks are on your customer list"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 4
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://chiirp.com/glossary/maintenance-plan",
+          "summary": "Vendor: best maintenance-plan leads are existing customers; SMS to past customers converts better than cold outreach; call every member 30 days before expiry.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://www.housecallpro.com/resources/marketing/value-of-hvac-maintenance-contracts/",
+          "summary": "Housecall Pro: maintenance customers likely call you first for service and replacement.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-call-only-website",
+      "segments": [
+        "home-services"
+      ],
+      "service": "website-funnel",
+      "pain_point": "The website's only option is 'call us'.",
+      "root_cause": "Site built as a brochure; no text, form or booking.",
+      "financial_consequence": "Lose customers who'd rather text or book, especially when you can't pick up.",
+      "operational_consequence": "All enquiries funnel to one overloaded phone.",
+      "personal_consequence": "Doesn't know these customers exist.",
+      "competitive_consequence": "Competitors with text and booking capture them.",
+      "cost_of_inaction": "Every evening visitor who won't call is gone.",
+      "seasonal_urgency": "Peak seasons push visitors after hours.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Half your customers would rather text",
+        "Your website closes at 5pm"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://modernize.com/homeowner-insights/2025-communication-preferences",
+          "summary": "Modernize homeowner research: 51% prefer text for first contact (2026, up from 29% in 2025); online booking as first contact only 7%.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "survey"
+        },
+        {
+          "url": "https://www.housecallpro.com/resources/home-service-customer-service-report-trends-statistics/",
+          "summary": "Housecall Pro survey of 1,040 homeowners: 80% factor in online booking when choosing a pro.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor survey"
+        },
+        {
+          "url": "https://reports.tinuiti.com/tinuiti-home-services-marketing-study/page-4.html",
+          "summary": "Tinuiti: 58% chose phone to book, nearly 3x online; text and phone tie for follow-up.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "survey"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-slow-mobile-site",
+      "segments": [
+        "home-services"
+      ],
+      "service": "website-funnel",
+      "pain_point": "Website is slow or awkward on a phone.",
+      "root_cause": "Built years ago for desktop; heavy images; tiny buttons.",
+      "financial_consequence": "Visitors leave before calling.",
+      "operational_consequence": "Ad spend wasted on a site that loses visitors.",
+      "personal_consequence": "Unaware.",
+      "competitive_consequence": "Faster sites win the impatient searcher.",
+      "cost_of_inaction": "Every visit lost.",
+      "seasonal_urgency": "Emergency searches are on phones.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Open your website on your phone right now"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 5
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "hypothesis"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-no-pricing-info",
+      "segments": [
+        "home-services"
+      ],
+      "service": "website-funnel",
+      "pain_point": "No pricing guidance anywhere, so people don't enquire or ask only for price.",
+      "root_cause": "Fear of competitors seeing prices; no 'starting from' or ranges.",
+      "financial_consequence": "Lose customers who choose on upfront pricing.",
+      "operational_consequence": "More 'how much?' calls.",
+      "personal_consequence": "Frustration with price shoppers.",
+      "competitive_consequence": "A survey summary says most customers pick contractors for clear upfront pricing.",
+      "cost_of_inaction": "Each visitor without a price anchor is likelier to leave.",
+      "seasonal_urgency": "Not seasonal.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "Hiding your prices doesn't stop price shoppers"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 4
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.achrnews.com/articles/166074-survey-25-of-residential-contractors-using-ai-to-boost-business",
+          "summary": "Coverage of ServiceTitan 2026 report: customers expect fast responses and pricing info; 73% say clear upfront pricing is the primary reason they choose a contractor.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "trade press"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-website-built-and-forgotten",
+      "segments": [
+        "home-services"
+      ],
+      "service": "website-funnel",
+      "pain_point": "Website hasn't been touched in years: old photos, no reviews, wrong services.",
+      "root_cause": "Built once by a friend or agency, never maintained.",
+      "financial_consequence": "Looks less trustworthy than competitors; fewer enquiries.",
+      "operational_consequence": "Customers ask about services you no longer offer.",
+      "personal_consequence": "Embarrassed to send people to it.",
+      "competitive_consequence": "Competitors look bigger and more current.",
+      "cost_of_inaction": "Every visitor judges you on it.",
+      "seasonal_urgency": "Busy-season searches matter most.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Would you hire you, from your website?"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 5
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "hypothesis"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-ads-to-homepage",
+      "segments": [
+        "home-services"
+      ],
+      "service": "website-funnel",
+      "pain_point": "Paid ads send people to a general homepage instead of a page for what they searched.",
+      "root_cause": "No landing pages; agency or DIY setup.",
+      "financial_consequence": "Higher cost per enquiry.",
+      "operational_consequence": "Mixed enquiries.",
+      "personal_consequence": "Unaware.",
+      "competitive_consequence": "Competitors with matching pages convert more cheaply.",
+      "cost_of_inaction": "Each click costs the same either way.",
+      "seasonal_urgency": "Peak seasons cost most.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "You're paying for clicks your website can't convert"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 3,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 5
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "hypothesis"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-estimate-drive-time-wasted",
+      "segments": [
+        "roofing",
+        "garage-floor-coating",
+        "lawn-landscaping",
+        "home-services"
+      ],
+      "service": "quote-follow-up",
+      "pain_point": "Driving out to estimates for people who were never going to buy.",
+      "root_cause": "No pre-qualification by phone or online before the visit.",
+      "financial_consequence": "Unpaid hours and fuel every week.",
+      "operational_consequence": "Evenings and weekends lost to estimates.",
+      "personal_consequence": "Exhausted; time away from family.",
+      "competitive_consequence": "Competitors who pre-qualify spend that time on real buyers.",
+      "cost_of_inaction": "Every week, the same unpaid hours.",
+      "seasonal_urgency": "Spring estimate season is the busiest.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "Your free estimate isn't free",
+        "Three questions to ask before you drive out"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 4
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.contractortalk.com/threads/charging-for-estimates.74657/",
+          "summary": "ContractorTalk: contractors charge a small, credited estimate fee or pre-qualify by phone to screen out tyre-kickers. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        },
+        {
+          "url": "https://www.lawnsite.com/threads/price-shoppers-annoying.39136/",
+          "summary": "LawnSite 'Price shoppers= annoying': stating a minimum price on the first call makes price shoppers decide quickly. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-slow-quote-turnaround",
+      "segments": [
+        "roofing",
+        "garage-floor-coating",
+        "home-services"
+      ],
+      "service": "quote-follow-up",
+      "pain_point": "Quotes go out days after the visit.",
+      "root_cause": "Quoting happens at night after field work.",
+      "financial_consequence": "Customers sign with whoever quoted first.",
+      "operational_consequence": "Backlog of quotes to write.",
+      "personal_consequence": "Late nights at the kitchen table.",
+      "competitive_consequence": "Fast quoters win.",
+      "cost_of_inaction": "Each day of delay lowers the odds.",
+      "seasonal_urgency": "Busy seasons stretch turnaround most.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "The fastest quote often wins, not the cheapest"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 4
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "url": "https://my.calltrackingmetrics.com/hubfs/CTM%20for%20Home%20Services%20%5BDynata%20Data%5D.pdf",
+          "summary": "CallTrackingMetrics/Dynata consumer survey: a speedy response was the #1 deciding factor for 60% of customers hiring a home services company (vendor-commissioned).",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-no-pipeline-visibility",
+      "segments": [
+        "home-services"
+      ],
+      "service": "quote-follow-up",
+      "pain_point": "No idea how many open quotes are out or what they're worth.",
+      "root_cause": "Quotes live in texts, emails and memory.",
+      "financial_consequence": "Money sits in forgotten quotes.",
+      "operational_consequence": "No forecast; surprises.",
+      "personal_consequence": "Low-level worry.",
+      "competitive_consequence": "Organised competitors close more of the same demand.",
+      "cost_of_inaction": "Quotes go stale weekly.",
+      "seasonal_urgency": "Not seasonal.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "How much money is sitting in your open quotes?"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 4
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "hypothesis"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-no-financing-option",
+      "segments": [
+        "hvac",
+        "roofing"
+      ],
+      "service": "website-funnel",
+      "pain_point": "Big-ticket jobs stall because the customer can't pay all at once.",
+      "root_cause": "No payment options offered or mentioned.",
+      "financial_consequence": "Lost or delayed replacements.",
+      "operational_consequence": "Quotes stuck pending.",
+      "personal_consequence": "Frustration.",
+      "competitive_consequence": "Competitors offering monthly payments win.",
+      "cost_of_inaction": "Each stalled quote risks going cold.",
+      "seasonal_urgency": "Emergency replacements in winter.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "The customer said yes to the job, not the price tag"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 3,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 2
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "url": "https://gethearth.com/how-to-prepare-for-a-slow-season-leveraging-financing-to-keep-jobs-coming-in/",
+          "summary": "Financing vendor: offering customer payment options keeps larger jobs moving in slow seasons.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-spring-renewals-lawn",
+      "segments": [
+        "lawn-landscaping"
+      ],
+      "service": "customer-reactivation",
+      "pain_point": "Last year's customers haven't renewed for spring, and competitors are already selling to them.",
+      "root_cause": "No winter contact or renewal process; assumed they'll come back.",
+      "financial_consequence": "Each customer not renewed is a whole season of revenue to replace.",
+      "operational_consequence": "Spring scramble to refill routes.",
+      "personal_consequence": "Worry about who'll come back.",
+      "competitive_consequence": "Competitors send renewals and early-bird offers in December-February.",
+      "cost_of_inaction": "Every week of silence gives competitors time.",
+      "seasonal_urgency": "Renewals and early bookings are sold now.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "Your competitors are selling your spring customers right now",
+        "Renew before they shop"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 5,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://lawnandlandscape.com/article/plan-ahead-for-spring",
+          "summary": "Lawn & Landscape: an operator sends renewal contracts in December and preps equipment at the same time.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "trade press"
+        },
+        {
+          "url": "https://www.getjobber.com/wp-content/uploads/2026/01/The-Year-Round-Revenue-Playbook-for-Landscapers-eBook.pdf",
+          "summary": "Jobber 2026 landscaper playbook: early-bird spring discounts, deposits to hold slots, prepaid visit bundles.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-past-customer-list-unused",
+      "segments": [
+        "home-services"
+      ],
+      "service": "customer-reactivation",
+      "pain_point": "Hundreds of past customers, never contacted again.",
+      "root_cause": "No reactivation or reminder system; focus on new leads.",
+      "financial_consequence": "The cheapest jobs to win are left on the table.",
+      "operational_consequence": "Paying for new leads while old customers forget you.",
+      "personal_consequence": "Unaware.",
+      "competitive_consequence": "Whoever contacts them next gets the work.",
+      "cost_of_inaction": "Each month they're likelier to forget your name.",
+      "seasonal_urgency": "Slow months are the best time to reactivate.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Your best leads are already in your phone",
+        "When did you last text your past customers?"
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 4,
+        "frequency": 5,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "url": "https://chiirp.com/glossary/maintenance-plan",
+          "summary": "Vendor: best maintenance-plan leads are existing customers; SMS to past customers converts better than cold outreach; call every member 30 days before expiry.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://servicetitan.com/press/servicetitan-report-finds-74-of-residential-contractors-see-ai-as-key",
+          "summary": "ServiceTitan 2026 Residential report (1,000 contractors): 74% see AI as important for efficiency but over half unsure where to begin; 66% name revenue growth as main goal, 53% customer retention.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor survey"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-no-maintenance-plans",
+      "segments": [
+        "hvac",
+        "plumbing"
+      ],
+      "service": "customer-reactivation",
+      "pain_point": "No recurring maintenance plans, so revenue resets every month.",
+      "root_cause": "Never set up or sold memberships.",
+      "financial_consequence": "No predictable base revenue; customers shop around next time.",
+      "operational_consequence": "Shoulder season gaps.",
+      "personal_consequence": "Cash anxiety.",
+      "competitive_consequence": "Membership shops get the first call for repairs and replacements.",
+      "cost_of_inaction": "Each one-off customer may call someone else next time.",
+      "seasonal_urgency": "Heating season jobs are the best time to sign customers up.",
+      "awareness_level": "solution-aware",
+      "content_angles": [
+        "One-off customers forget you",
+        "Who do your customers call first?"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 3,
+        "solvability": 4
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://chiirp.com/glossary/maintenance-plan",
+          "summary": "Vendor: best maintenance-plan leads are existing customers; SMS to past customers converts better than cold outreach; call every member 30 days before expiry.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://www.housecallpro.com/resources/marketing/value-of-hvac-maintenance-contracts/",
+          "summary": "Housecall Pro: maintenance customers likely call you first for service and replacement.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://servicetitan.com/press/servicetitan-report-finds-74-of-residential-contractors-see-ai-as-key",
+          "summary": "ServiceTitan 2026 Residential report (1,000 contractors): 74% see AI as important for efficiency but over half unsure where to begin; 66% name revenue growth as main goal, 53% customer retention.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor survey"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-membership-renewals-lapse",
+      "segments": [
+        "hvac",
+        "plumbing"
+      ],
+      "service": "customer-reactivation",
+      "pain_point": "Maintenance agreements expire because nobody calls to renew.",
+      "root_cause": "No renewal reminders.",
+      "financial_consequence": "Lost recurring revenue and first-call status.",
+      "operational_consequence": "Admin falls behind.",
+      "personal_consequence": "Unaware until it's gone.",
+      "competitive_consequence": "Competitors pick up lapsed members.",
+      "cost_of_inaction": "Each lapse is a member lost.",
+      "seasonal_urgency": "Renewal dates come every month.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Your members leave quietly"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 3,
+        "urgency": 3,
+        "purchase_intent": 3,
+        "solvability": 5
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://chiirp.com/glossary/maintenance-plan",
+          "summary": "Vendor: best maintenance-plan leads are existing customers; SMS to past customers converts better than cold outreach; call every member 30 days before expiry.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-one-and-done-no-ask",
+      "segments": [
+        "home-services"
+      ],
+      "service": "customer-reactivation",
+      "pain_point": "Jobs end without asking for a review, referral or next booking.",
+      "root_cause": "No post-job follow-up.",
+      "financial_consequence": "Lost referrals and reviews.",
+      "operational_consequence": "Growth depends on luck.",
+      "personal_consequence": "Unaware.",
+      "competitive_consequence": "Competitors with follow-up grow from every job.",
+      "cost_of_inaction": "Each job without an ask is a lost referral.",
+      "seasonal_urgency": "Busy seasons produce the most jobs.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "Your happiest customer will never call you again unless you ask"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 5,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 5
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "url": "https://www.pinmeto.com/news/brightlocal-local-consumer-review-survey-2026/",
+          "summary": "Summary of BrightLocal 2026 survey: 74% only care about reviews from the last three months; 47% won't use a business with fewer than 20 reviews; replies expected.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "survey summary"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-owner-burnout",
+      "segments": [
+        "home-services"
+      ],
+      "service": "ai-receptionist",
+      "pain_point": "Running everything, never off, burning out.",
+      "root_cause": "The owner is every role: sales, service, admin, phones.",
+      "financial_consequence": "Mistakes and missed opportunities when exhausted.",
+      "operational_consequence": "Business stops when the owner stops.",
+      "personal_consequence": "Burnout; strain at home.",
+      "competitive_consequence": "Rested competitors make better decisions.",
+      "cost_of_inaction": "Burnout compounds.",
+      "seasonal_urgency": "Peak seasons are worst.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "The business owns you",
+        "Which job could you hand off this week?"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 3
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://21hats.substack.com/p/business-owners-say-theyre-burning",
+          "summary": "Walmart Business survey of 500 small business owners: 62% experienced burnout at least once a month.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "newsletter citing survey"
+        },
+        {
+          "summary": "Burnout data is for small business owners generally, not trades specifically.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "founder reasoning, test on calls"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-no-time-for-family",
+      "segments": [
+        "home-services"
+      ],
+      "service": "ai-receptionist",
+      "pain_point": "Evenings and weekends go on callbacks and quotes, not family.",
+      "root_cause": "Admin can only happen after field work.",
+      "financial_consequence": "Indirect.",
+      "operational_consequence": "Work never ends.",
+      "personal_consequence": "Missing family time; guilt.",
+      "competitive_consequence": "Competitors with systems get their evenings back.",
+      "cost_of_inaction": "Every week of missed family time is gone.",
+      "seasonal_urgency": "Peak seasons.",
+      "awareness_level": "unaware",
+      "content_angles": [
+        "You started this for freedom. When did you last have an evening off?"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 3
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "hypothesis"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-ai-confusion",
+      "segments": [
+        "home-services"
+      ],
+      "service": "ai-receptionist",
+      "pain_point": "Knows AI could help but doesn't know where to start or who to trust.",
+      "root_cause": "Overwhelming tools and hype; no time to test.",
+      "financial_consequence": "Falling behind competitors who adopt simple tools.",
+      "operational_consequence": "Manual work continues.",
+      "personal_consequence": "Feels behind; scepticism of hype.",
+      "competitive_consequence": "Contractors are moving from adopting AI to using it day to day (ServiceTitan).",
+      "cost_of_inaction": "Each month waiting, others pull ahead.",
+      "seasonal_urgency": "Not seasonal.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "The only AI a service business needs first",
+        "AI isn't the point. Answering the phone is."
+      ],
+      "purchase_likelihood": "high",
+      "scores": {
+        "severity": 3,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 4,
+        "solvability": 5
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://servicetitan.com/press/servicetitan-report-finds-74-of-residential-contractors-see-ai-as-key",
+          "summary": "ServiceTitan 2026 Residential report (1,000 contractors): 74% see AI as important for efficiency but over half unsure where to begin; 66% name revenue growth as main goal, 53% customer retention.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor survey"
+        },
+        {
+          "url": "https://www.housecallpro.com/resources/ai-in-the-trades/",
+          "summary": "Housecall Pro AI reports: biggest barrier to AI isn't cost, it's clarity; faster customer response and fewer lost leads most-cited change from AI.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor survey"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-thin-margins-rising-costs",
+      "segments": [
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Margins squeezed by insurance, fuel, materials and labour costs.",
+      "root_cause": "Costs rise faster than prices; competing on price.",
+      "financial_consequence": "Net margins thin; little room for error.",
+      "operational_consequence": "Every wasted lead or idle hour hurts more.",
+      "personal_consequence": "Money worry.",
+      "competitive_consequence": "Price competitors drag the market down.",
+      "cost_of_inaction": "Each month at thin margins limits investment.",
+      "seasonal_urgency": "Insurance cost was a top-cited small business problem in early 2026 (NFIB).",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "When margins are thin, every missed call costs more"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 3,
+        "purchase_intent": 3,
+        "solvability": 2
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.nfib.com/news/analysis/small-business-optimism-remains-steadily-above-historical-average/",
+          "summary": "NFIB 2026: labour quality/availability the top single problem (26% in Sept per secondary summary); insurance cost named by 13% in Jan 2026, highest since Dec 2018.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "survey"
+        },
+        {
+          "url": "https://www.servicetitan.com/blog/hvac-profit-margins",
+          "summary": "ServiceTitan: 10-20% net is healthy for HVAC, many fall below 10%, some as low as 2-3%.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        },
+        {
+          "url": "https://www.housecallpro.com/resources/marketing/how-to/guide-to-hvac-profits-salaries-revenue/",
+          "summary": "Housecall Pro: most plumbing/HVAC businesses run 5-12% net; 15-20%+ is strong; target gross 50-55%.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "vendor"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-competing-on-price",
+      "segments": [
+        "home-services"
+      ],
+      "service": "website-funnel",
+      "pain_point": "Losing jobs to cheaper competitors.",
+      "root_cause": "Nothing communicates why you're worth more: reviews, proof, speed.",
+      "financial_consequence": "Discounting erodes margin.",
+      "operational_consequence": "More jobs for the same profit.",
+      "personal_consequence": "Resentment.",
+      "competitive_consequence": "Low-price competitors set the market.",
+      "cost_of_inaction": "Every discounted job lowers next year's price.",
+      "seasonal_urgency": "Not seasonal.",
+      "awareness_level": "problem-aware",
+      "content_angles": [
+        "You're not too expensive. You're unexplained."
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 4,
+        "frequency": 4,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 3
+      },
+      "status": "hypothesis",
+      "evidence": [
+        {
+          "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+          "level": "unverified",
+          "checked": "2026-12-09",
+          "source": "hypothesis"
+        }
+      ],
+      "date_verified": "2026-12-09",
+      "validated_on_calls": false
+    },
+    {
+      "id": "PP-distrust-of-marketing",
+      "segments": [
+        "home-services"
+      ],
+      "service": "lead-generation",
+      "pain_point": "Burned by agencies and lead companies, so won't trust anyone selling marketing.",
+      "root_cause": "Past contracts, shared leads, vanity reports.",
+      "financial_consequence": "Under-investing in what would work; doing nothing.",
+      "operational_consequence": "Stays dependent on referrals.",
+      "personal_consequence": "Scepticism, defensiveness.",
+      "competitive_consequence": "Competitors who found a good partner pull ahead.",
+      "cost_of_inaction": "Each year of doing nothing compounds.",
+      "seasonal_urgency": "Not seasonal.",
+      "awareness_level": "most-aware",
+      "content_angles": [
+        "You've been burned. Here's how to tell the difference.",
+        "What a good marketing partner should show you"
+      ],
+      "purchase_likelihood": "medium",
+      "scores": {
+        "severity": 3,
+        "frequency": 5,
+        "urgency": 2,
+        "purchase_intent": 3,
+        "solvability": 3
+      },
+      "status": "partly-verified",
+      "evidence": [
+        {
+          "url": "https://www.contractortalk.com/threads/tired-of-lead-and-seo-fees.248529/",
+          "summary": "ContractorTalk thread 'tired of lead and seo fees': paid several lead/SEO companies a few hundred a month, got promises but no results. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        },
+        {
+          "url": "https://ca.trustpilot.com/review/scorpion.co",
+          "summary": "Trustpilot reviews of the same agency: slow offboarding, little ad-spend transparency, 'they keep you in contract, they take your money', left with no website after contract.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "reviews"
+        },
+        {
+          "url": "https://ch.trustpilot.com/review/angi.com",
+          "summary": "Trustpilot reviews of Angi from contractors: fake or unresponsive leads, hard to get refunds, 'a waste of both time and money'.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "reviews"
+        },
+        {
+          "url": "https://www.plumbingzone.com/threads/seo-companies.18749/",
+          "summary": "PlumbingZone 'SEO companies': plumber described the calls as 'time wasters and tire kickers' and 'a huge waste of money'. Search summary only.",
+          "level": "search_snippet",
+          "checked": "2026-12-09",
+          "source_type": "owner forum"
+        }
+      ],
+      "date_verified": "2026-12-09",
       "validated_on_calls": false
     }
   ],
   "unavailable_sources": [
     {
-      "source": "weather.gov (NWS Gaylord / Detroit winter outlooks)",
-      "status": "blocked by this environment's network policy; seen only as search summaries"
+      "source": "Reddit (all subreddits)",
+      "status": "search tool refuses reddit.com; only third-party summaries of Reddit posts were seen",
+      "checked": "2026-12-09"
+    },
+    {
+      "source": "Owner forums (ContractorTalk, PlumbingZone, LawnSite, HVAC-Talk, Jobber Community)",
+      "status": "pages blocked by this environment's network policy; only search-result summaries were seen, so quotes are unconfirmed",
+      "checked": "2026-12-09"
+    },
+    {
+      "source": "weather.gov / NWS outlooks",
+      "status": "blocked; no forecasts used",
+      "checked": "2026-12-08"
     },
     {
       "source": "resources.sima.org",
-      "status": "blocked for direct reading; seen only as search summaries"
+      "status": "blocked for direct reading",
+      "checked": "2026-12-08"
     },
     {
-      "source": "Reddit (r/snowremoval etc.)",
-      "status": "no threads surfaced in search today"
+      "source": "YouTube interviews/comments and podcasts",
+      "status": "not searched yet (no transcript access)",
+      "checked": "2026-12-09"
     },
     {
-      "source": "PlowSite forums",
-      "status": "no threads surfaced in search today"
+      "source": "Public Facebook groups",
+      "status": "not accessible without login",
+      "checked": "2026-12-09"
     },
     {
-      "source": "Founder sales call transcripts",
-      "status": "none provided yet: add notes to research/call-notes/"
-    },
-    {
-      "source": "Industry podcasts / owner interviews",
-      "status": "not searched today"
+      "source": "Founder cold-call notes and sales transcripts",
+      "status": "none provided yet: research/call-notes/",
+      "checked": "2026-12-09"
     }
   ],
   "call_notes_dir": "research/call-notes/"

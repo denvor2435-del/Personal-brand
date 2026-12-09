@@ -1,0 +1,131 @@
+{
+  "schema": 2,
+  "video_id": "DNVR-20261210-07",
+  "date": "2026-12-10",
+  "slot": 7,
+  "funnel_stage": "MOFU",
+  "awareness_level": "problem-aware",
+  "segment": "roofing",
+  "delivery_style": "financial-breakdown",
+  "delivery_notes": "Matter-of-fact. The last line ('That's the job.') lands harder with a pause before it.",
+  "niche": "us-home-services",
+  "target_audience": "Owner of a residential roofing company (3-15 people) who sends estimates and rarely follows up.",
+  "service": "quote-follow-up",
+  "pain": {
+    "pain_point_id": "PP-quotes-no-follow-up",
+    "pain_point": "Quotes sent, never followed up; prospects hire whoever followed up first.",
+    "root_cause": "Quoting happens between storms; follow-up depends on the owner remembering.",
+    "financial_consequence": "Time spent estimating is wasted; the job goes elsewhere.",
+    "operational_consequence": "Conversations buried in texts; no pipeline view.",
+    "personal_consequence": "Midnight 'I forgot to text them back' moments.",
+    "seasonal_urgency": "An open quote loses value fast once they hire someone else."
+  },
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-quotes-no-follow-up",
+      "summary": "Contractor sales guide (roofing/exterior, adjacent): customers often get several quotes at once; consistent follow-up matters.",
+      "level": "search_snippet",
+      "url": "https://www.jobnimbus.com/blog/overcoming-the-top-sales-follow-up-mistakes-contractors-make"
+    },
+    {
+      "pain_point_id": "PP-quotes-no-follow-up",
+      "summary": "SIMA (search summary): follow up persistently, tailored to reliability concerns.",
+      "level": "search_snippet",
+      "url": "https://resources.sima.org/snow-and-ice-resource-center/outbound-sales-for-snow-removal-companies"
+    }
+  ],
+  "psychological_shift": "From 'they went with someone cheaper' to 'nobody followed up, so they went with someone who did'.",
+  "format": "talking-head",
+  "title": "Silence after a roofing quote isn't a no",
+  "hook": {
+    "spoken": "Silence after a roofing quote isn't a no. It's usually a nobody-followed-up.",
+    "on_screen_text": "Silence after a quote isn't a no",
+    "visual_hook": "You hold up a phone with an unanswered text thread titled 'Roof quote'."
+  },
+  "script": [
+    {
+      "section": "problem",
+      "line": "Silence after a roofing quote isn't a no. It's usually a nobody-followed-up."
+    },
+    {
+      "section": "loss",
+      "line": "Say you send twenty quotes a month and win five. Say just two of the silent ones would've signed with one more text. On a roof, that's real money you already did the hard work for. The drive, the climb, the measuring."
+    },
+    {
+      "section": "cause",
+      "line": "Follow-up depends on you remembering. And you're on a roof all day, quoting at night."
+    },
+    {
+      "section": "urgency",
+      "line": "Spring estimate season is coming. Set this up before the quotes pile up, not after."
+    },
+    {
+      "section": "action",
+      "line": "Simple rule. Follow up two days after the quote, and again a week later. Set it up to send itself. That's not pushy. That's the job."
+    }
+  ],
+  "on_screen_text": [
+    {
+      "section": "problem",
+      "text": "Silence after a quote isn't a no"
+    },
+    {
+      "section": "loss",
+      "text": "Example: 20 quotes, 5 wins, 2 lost to silence"
+    },
+    {
+      "section": "cause",
+      "text": "On the roof all day, quoting at night"
+    },
+    {
+      "section": "action",
+      "text": "Follow up: day 2 + day 7, automatically"
+    }
+  ],
+  "broll": [],
+  "editing_instructions": "Talking-head template. Jump cuts, no B-roll needed. Burn in on-screen text at the start of each section. Show the example numbers on screen labelled 'Example'.",
+  "estimated_duration_s": 42,
+  "caption": "Most silent quotes aren't a no. Follow up on day 2 and day 7, automatically. Set it up before spring.",
+  "hashtags": [
+    "#roofing",
+    "#roofingcontractor",
+    "#roofingbusiness",
+    "#homeservices"
+  ],
+  "cta": "Comment DAY2 if you'll set it up",
+  "end_card_text": "Day 2. Day 7.",
+  "business_outcome": "Roofing owners engaging with follow-up; positions automated quote follow-up.",
+  "claims": [
+    {
+      "claim": "Twenty quotes a month, five won, two more with one follow-up",
+      "source": "Hypothetical example, said with 'say' on camera and 'Example' on screen",
+      "hypothetical": true
+    },
+    {
+      "claim": "Spring estimate season is coming for roofers",
+      "source": "Roofing seasonality: busiest March-May, spring promotions planned in January (JobNimbus, search level; RESEARCH_SOURCES roof_season)"
+    }
+  ],
+  "qc": {
+    "scores": {
+      "pain_depth": 22,
+      "audience_relevance": 18,
+      "seasonal_urgency": 17,
+      "hook": 14,
+      "credibility": 8,
+      "commercial_purpose": 9
+    },
+    "total": 88,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "The climb, the measuring and the spring estimate season are roofing-specific.",
+    "notes": "Figures are a labelled hypothetical; forum owners report silence after quotes and partial recovery with follow-up (search level)."
+  }
+}

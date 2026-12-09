@@ -1,0 +1,131 @@
+{
+  "schema": 2,
+  "video_id": "DNVR-20261210-03",
+  "date": "2026-12-10",
+  "slot": 3,
+  "funnel_stage": "TOFU",
+  "awareness_level": "problem-aware",
+  "segment": "lawn-landscaping",
+  "delivery_style": "financial-breakdown",
+  "delivery_notes": "Count the numbers on your fingers. Keep it calm, not salesy.",
+  "niche": "us-home-services",
+  "target_audience": "Owner of a lawn care or landscaping company (2-15 people) with last season's residential customers.",
+  "service": "customer-reactivation",
+  "pain": {
+    "pain_point_id": "PP-spring-renewals-lawn",
+    "pain_point": "Last year's customers haven't renewed for spring, and competitors are already selling to them.",
+    "root_cause": "No winter contact or renewal process; assumed they'll come back.",
+    "financial_consequence": "Each customer not renewed is a whole season of revenue to replace.",
+    "operational_consequence": "Spring scramble to refill routes.",
+    "personal_consequence": "Worry about who'll come back.",
+    "seasonal_urgency": "Renewals and early bookings are sold now."
+  },
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-spring-renewals-lawn",
+      "summary": "Lawn & Landscape: an operator sends renewal contracts in December and preps equipment at the same time.",
+      "level": "search_snippet",
+      "url": "https://lawnandlandscape.com/article/plan-ahead-for-spring"
+    },
+    {
+      "pain_point_id": "PP-spring-renewals-lawn",
+      "summary": "Jobber 2026 landscaper playbook: early-bird spring discounts, deposits to hold slots, prepaid visit bundles.",
+      "level": "search_snippet",
+      "url": "https://www.getjobber.com/wp-content/uploads/2026/01/The-Year-Round-Revenue-Playbook-for-Landscapers-eBook.pdf"
+    }
+  ],
+  "psychological_shift": "From 'they'll call me in spring' to 'if I don't contact them this winter, someone else will'.",
+  "format": "talking-head",
+  "title": "Your competitors are already selling spring. Maybe to your customers.",
+  "hook": {
+    "spoken": "Lawn guys: your competitors are already selling spring. Maybe to your customers.",
+    "on_screen_text": "Your competitors are selling spring. Maybe to your customers.",
+    "visual_hook": "You hold up a phone with a text drafted to a customer: 'Want your spot back for spring?'"
+  },
+  "script": [
+    {
+      "section": "problem",
+      "line": "Lawn guys: your competitors are already selling spring. Maybe to your customers."
+    },
+    {
+      "section": "loss",
+      "line": "Let's say you lose eight customers over winter. Say each paid forty bucks a cut, thirty cuts a season. That's nearly ten thousand dollars to replace, with new customers who cost money to find."
+    },
+    {
+      "section": "cause",
+      "line": "Most owners don't talk to customers between the last cleanup and the first mow. Meanwhile, other companies send renewals and early-bird offers in winter."
+    },
+    {
+      "section": "urgency",
+      "line": "Spring gets booked before spring. Every week you stay quiet, your customers can hear from someone else first."
+    },
+    {
+      "section": "action",
+      "line": "So this month, text every customer from last season. Thank them, and ask if they want their spot on your route again. Renew before they shop."
+    }
+  ],
+  "on_screen_text": [
+    {
+      "section": "problem",
+      "text": "Your competitors are selling spring. Maybe to your customers."
+    },
+    {
+      "section": "loss",
+      "text": "Example: 8 customers x $40 x 30 cuts ≈ $9,600"
+    },
+    {
+      "section": "cause",
+      "text": "Silent from last cleanup to first mow"
+    },
+    {
+      "section": "action",
+      "text": "Text every customer this month"
+    }
+  ],
+  "broll": [],
+  "editing_instructions": "Talking-head template. Jump cuts, no B-roll needed. Burn in on-screen text at the start of each section. Show the example maths on screen with the word 'Example'.",
+  "estimated_duration_s": 44,
+  "caption": "Every customer who doesn't come back in spring is a hole you pay to fill. Text last season's customers this month. Renew before they shop.",
+  "hashtags": [
+    "#lawncare",
+    "#landscaping",
+    "#lawncarebusiness",
+    "#homeservices"
+  ],
+  "cta": "Save this and send the texts this week",
+  "end_card_text": "Renew before they shop",
+  "business_outcome": "Lawn owners acting on renewals; positions customer reactivation.",
+  "claims": [
+    {
+      "claim": "Eight customers at forty dollars a cut, thirty cuts a season (about $9,600)",
+      "source": "Hypothetical example, said with 'let's say' on camera and 'Example' on screen",
+      "hypothetical": true
+    },
+    {
+      "claim": "Other companies send renewals and early-bird offers in winter",
+      "source": "Lawn & Landscape (renewals in December); Jobber 2026 landscaper playbook (early-bird offers). See RESEARCH_SOURCES lawn_renew, jobber_lawn."
+    }
+  ],
+  "qc": {
+    "scores": {
+      "pain_depth": 22,
+      "audience_relevance": 19,
+      "seasonal_urgency": 19,
+      "hook": 14,
+      "credibility": 7,
+      "commercial_purpose": 9
+    },
+    "total": 90,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Route spots, per-cut pricing and the winter gap between last cleanup and first mow are lawn-specific.",
+    "notes": "Credibility 7: renewal timing from trade press and a vendor playbook; the figures are a labelled hypothetical."
+  }
+}

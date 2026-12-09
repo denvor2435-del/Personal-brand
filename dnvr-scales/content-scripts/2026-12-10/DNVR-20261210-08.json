@@ -1,0 +1,123 @@
+{
+  "schema": 2,
+  "video_id": "DNVR-20261210-08",
+  "date": "2026-12-10",
+  "slot": 8,
+  "funnel_stage": "BOFU",
+  "awareness_level": "solution-aware",
+  "segment": "hvac",
+  "delivery_style": "objection-handling",
+  "delivery_notes": "Calm and confident. Pause before the final 'Free.'",
+  "niche": "us-home-services",
+  "target_audience": "Owner of a 2-15 person HVAC company who has been burned by marketing before and is busy in heating season.",
+  "service": "lead-generation",
+  "pain": {
+    "pain_point_id": "PP-distrust-of-marketing",
+    "pain_point": "Burned by agencies and lead companies, so won't trust anyone selling marketing.",
+    "root_cause": "Past contracts, shared leads, vanity reports.",
+    "financial_consequence": "Under-investing in what would work; doing nothing.",
+    "operational_consequence": "Stays dependent on referrals.",
+    "personal_consequence": "Scepticism, defensiveness.",
+    "seasonal_urgency": "Not seasonal."
+  },
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-distrust-of-marketing",
+      "summary": "ContractorTalk thread 'tired of lead and seo fees': paid several lead/SEO companies a few hundred a month, got promises but no results. Search summary only.",
+      "level": "search_snippet",
+      "url": "https://www.contractortalk.com/threads/tired-of-lead-and-seo-fees.248529/"
+    },
+    {
+      "pain_point_id": "PP-distrust-of-marketing",
+      "summary": "Trustpilot reviews of the same agency: slow offboarding, little ad-spend transparency, 'they keep you in contract, they take your money', left with no website after contract.",
+      "level": "search_snippet",
+      "url": "https://ca.trustpilot.com/review/scorpion.co"
+    },
+    {
+      "pain_point_id": "PP-distrust-of-marketing",
+      "summary": "Trustpilot reviews of Angi from contractors: fake or unresponsive leads, hard to get refunds, 'a waste of both time and money'.",
+      "level": "search_snippet",
+      "url": "https://ch.trustpilot.com/review/angi.com"
+    }
+  ],
+  "psychological_shift": "From 'every marketer is the same' to 'this one checks what's broken before selling me anything'.",
+  "format": "direct-response",
+  "title": "HVAC owners: you don't need another company promising more calls",
+  "hook": {
+    "spoken": "HVAC owners. You don't need another marketing company promising you more calls.",
+    "on_screen_text": "You don't need more promises",
+    "visual_hook": "You tear a page titled 'GUARANTEED LEADS' in half."
+  },
+  "script": [
+    {
+      "section": "problem",
+      "line": "HVAC owners. You don't need another marketing company promising you more calls."
+    },
+    {
+      "section": "loss",
+      "line": "If you've been burned before, you know how it goes. A retainer, a report, and not one job you could point to. Fair enough."
+    },
+    {
+      "section": "cause",
+      "line": "The problem is they started with more leads, before checking what happens to the calls you already get."
+    },
+    {
+      "section": "urgency",
+      "line": "It's heating season. If calls are leaking, they're leaking now."
+    },
+    {
+      "section": "action",
+      "line": "So here's what I do first. DM me the word AUDIT. I'll call your business like a customer, see what happens when nobody picks up, and test your website on a phone. Then I send you a short video of what I found. Free."
+    }
+  ],
+  "on_screen_text": [
+    {
+      "section": "problem",
+      "text": "You don't need more promises"
+    },
+    {
+      "section": "cause",
+      "text": "Fix the calls you already get first"
+    },
+    {
+      "section": "action",
+      "text": "DM AUDIT: free call + website check"
+    }
+  ],
+  "broll": [],
+  "editing_instructions": "Direct-response template (talking head). Bold captions. End card 'DM me AUDIT' held 3.5s.",
+  "estimated_duration_s": 42,
+  "caption": "Before more leads: what happens to the calls you already get? DM AUDIT. I'll call your business like a customer, test your website on a phone, and send you a short video of what I found. Free.",
+  "hashtags": [
+    "#hvac",
+    "#hvacbusiness",
+    "#hvaclife",
+    "#homeservices"
+  ],
+  "cta": "DM me AUDIT",
+  "end_card_text": "DM me AUDIT",
+  "business_outcome": "Qualified DMs from HVAC owners; free audits that turn into booked calls.",
+  "claims": [],
+  "qc": {
+    "scores": {
+      "pain_depth": 22,
+      "audience_relevance": 19,
+      "seasonal_urgency": 17,
+      "hook": 14,
+      "credibility": 8,
+      "commercial_purpose": 10
+    },
+    "total": 90,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Speaks to HVAC owners in heating season burned by retainers; the audit (test call, missed-call handling, mobile website) is built for phone-driven trades.",
+    "notes": "CONFIRM before posting: you can deliver the free audit as described (a test call to their business, plus a short recorded video). It extends the existing AUDIT lead magnet."
+  }
+}

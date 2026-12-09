@@ -120,5 +120,7 @@
     },
     "niche_specific_reason": "Truck/plow payments vs storm-by-storm capacity is specific to snow operations; 'yesterday's snow' can't be swapped to another trade.",
     "notes": "Credibility 8: SIMA cash-flow point seen only as a search summary; no numbers used."
-  }
+  },
+  "segment": "snow-removal",
+  "delivery_style": "straight-talk"
 }

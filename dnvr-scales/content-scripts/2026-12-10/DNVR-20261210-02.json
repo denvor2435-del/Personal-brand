@@ -1,0 +1,127 @@
+{
+  "schema": 2,
+  "video_id": "DNVR-20261210-02",
+  "date": "2026-12-10",
+  "slot": 2,
+  "funnel_stage": "TOFU",
+  "awareness_level": "unaware",
+  "segment": "plumbing",
+  "delivery_style": "storytelling",
+  "delivery_notes": "Tell it like a story you heard: slow at the start, faster when the calls hit.",
+  "niche": "us-home-services",
+  "target_audience": "Owner-operator plumber (1-10 people) in a cold-climate state who handles emergency calls.",
+  "service": "ai-receptionist",
+  "pain": {
+    "pain_point_id": "PP-peak-call-wave-overflow",
+    "pain_point": "Calls arrive in a wave after a freeze, storm or thaw and you can only take one.",
+    "root_cause": "Demand is event-driven; a one- or two-person company has no overflow.",
+    "financial_consequence": "The biggest revenue days of the year leak the most calls.",
+    "operational_consequence": "Phone rings constantly; scheduling becomes chaos; the wrong jobs get booked first.",
+    "personal_consequence": "Overwhelm: the best weeks feel like the worst.",
+    "seasonal_urgency": "Cold snaps and storms happen every winter; the next wave is the one to prepare for (no forecast claimed)."
+  },
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-peak-call-wave-overflow",
+      "summary": "CBS local reports: plumbers expect burst-pipe calls when pipes thaw; heating repair demand rises alongside; some homeowners wait days in big freezes.",
+      "level": "search_snippet",
+      "url": "https://www.cbsnews.com/philadelphia/news/deep-freeze-places-plumbers-in-high-demand"
+    },
+    {
+      "pain_point_id": "PP-peak-call-wave-overflow",
+      "summary": "West Michigan plumbing company took as many as 60 calls in a single day during a sub-freezing stretch.",
+      "level": "search_snippet",
+      "url": "https://www.aol.com/articles/plumbers-see-more-frozen-pipes-031607928.html"
+    },
+    {
+      "pain_point_id": "PP-peak-call-wave-overflow",
+      "summary": "North Texas plumber received 2,200 calls in 24 hours during a deep freeze (extreme event).",
+      "level": "search_snippet",
+      "url": "https://www.cbsnews.com/texas/news/texas-plumber-calls-24-hours/"
+    }
+  ],
+  "psychological_shift": "From 'winter's great, the phone never stops' to 'the phone never stopping is exactly when I lose the most jobs'.",
+  "format": "talking-head",
+  "title": "The freeze isn't the busy part. The thaw is.",
+  "hook": {
+    "spoken": "The freeze isn't when a plumber's phone blows up. It's the thaw.",
+    "on_screen_text": "The freeze isn't the busy part. The thaw is.",
+    "visual_hook": "You hold up a glass of ice, then tip it so water spills out."
+  },
+  "script": [
+    {
+      "section": "problem",
+      "line": "The freeze isn't when a plumber's phone blows up. It's the thaw."
+    },
+    {
+      "section": "loss",
+      "line": "Pipes freeze overnight. Nothing happens. Then it warms up, the ice melts, and the pipes that cracked start leaking. All at once, all over town. Every one of those callers needs someone today. And you can only be in one basement."
+    },
+    {
+      "section": "cause",
+      "line": "Emergency work doesn't come in a line. It comes in a wave. One or two people can't answer a wave."
+    },
+    {
+      "section": "urgency",
+      "line": "Cold snaps happen every winter. The next thaw brings the same wave, whether you're ready or not."
+    },
+    {
+      "section": "action",
+      "line": "So before the next one, decide what happens to the call you can't take. If the answer is voicemail, that caller is already ringing the next plumber."
+    }
+  ],
+  "on_screen_text": [
+    {
+      "section": "problem",
+      "text": "The freeze isn't the busy part. The thaw is."
+    },
+    {
+      "section": "loss",
+      "text": "Everyone calls at once"
+    },
+    {
+      "section": "cause",
+      "text": "Emergencies come in waves"
+    },
+    {
+      "section": "action",
+      "text": "What happens to the call you can't take?"
+    }
+  ],
+  "broll": [],
+  "editing_instructions": "Talking-head template. Jump cuts, no B-roll needed. Burn in on-screen text at the start of each section. Slower cuts during the story in LOSS.",
+  "estimated_duration_s": 45,
+  "caption": "Burst pipes often show up when it warms up, not when it freezes. Every call comes at once. Decide now what happens to the ones you can't take.",
+  "hashtags": [
+    "#plumbing",
+    "#plumbingbusiness",
+    "#plumberlife",
+    "#homeservices"
+  ],
+  "cta": "Follow for what to do about it",
+  "end_card_text": "The call you can't take",
+  "business_outcome": "Plumbers recognising the wave; warms them to overflow answering / AI receptionist.",
+  "claims": [],
+  "qc": {
+    "scores": {
+      "pain_depth": 23,
+      "audience_relevance": 19,
+      "seasonal_urgency": 19,
+      "hook": 15,
+      "credibility": 8,
+      "commercial_purpose": 9
+    },
+    "total": 93,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Freeze-thaw burst-pipe waves are specific to plumbing in cold climates; 'one basement' is a plumber's reality.",
+    "notes": "Credibility 8: local news reports of plumbers expecting burst calls on the thaw (search level). No forecast claimed."
+  }
+}

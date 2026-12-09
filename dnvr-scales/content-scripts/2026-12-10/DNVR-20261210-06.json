@@ -1,0 +1,127 @@
+{
+  "schema": 2,
+  "video_id": "DNVR-20261210-06",
+  "date": "2026-12-10",
+  "slot": 6,
+  "funnel_stage": "MOFU",
+  "awareness_level": "problem-aware",
+  "segment": "garage-floor-coating",
+  "delivery_style": "demonstration",
+  "delivery_notes": "Show it on your phone for real. Keep it practical.",
+  "niche": "us-home-services",
+  "target_audience": "Owner of a garage floor coating / epoxy company (1-10 people) whose website has a phone number and photos but no form or text option.",
+  "service": "website-funnel",
+  "pain": {
+    "pain_point_id": "PP-call-only-website",
+    "pain_point": "The website's only option is 'call us'.",
+    "root_cause": "Site built as a brochure; no text, form or booking.",
+    "financial_consequence": "Lose customers who'd rather text or book, especially when you can't pick up.",
+    "operational_consequence": "All enquiries funnel to one overloaded phone.",
+    "personal_consequence": "Doesn't know these customers exist.",
+    "seasonal_urgency": "Peak seasons push visitors after hours."
+  },
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-call-only-website",
+      "summary": "Modernize homeowner research: 51% prefer text for first contact (2026, up from 29% in 2025); online booking as first contact only 7%.",
+      "level": "search_snippet",
+      "url": "https://modernize.com/homeowner-insights/2025-communication-preferences"
+    },
+    {
+      "pain_point_id": "PP-call-only-website",
+      "summary": "Housecall Pro survey of 1,040 homeowners: 80% factor in online booking when choosing a pro.",
+      "level": "search_snippet",
+      "url": "https://www.housecallpro.com/resources/home-service-customer-service-report-trends-statistics/"
+    },
+    {
+      "pain_point_id": "PP-call-only-website",
+      "summary": "Tinuiti: 58% chose phone to book, nearly 3x online; text and phone tie for follow-up.",
+      "level": "search_snippet",
+      "url": "https://reports.tinuiti.com/tinuiti-home-services-marketing-study/page-4.html"
+    }
+  ],
+  "psychological_shift": "From 'people can just call me' to 'people who won't call are leaving without a trace'.",
+  "format": "talking-head",
+  "title": "If your only button says 'Call us', you're losing the texters",
+  "hook": {
+    "spoken": "If your website's only button says 'call us', you're losing the texters.",
+    "on_screen_text": "Only button says \"Call us\"?",
+    "visual_hook": "You open a website on your phone, scroll, and tap a 'Call us' button, then shake your head."
+  },
+  "script": [
+    {
+      "section": "problem",
+      "line": "If your website's only button says 'call us', you're losing the texters."
+    },
+    {
+      "section": "loss",
+      "line": "Someone's browsing garage floors at nine at night. They won't call that late. If they can't message you, they close the tab, and you never know they were there."
+    },
+    {
+      "section": "cause",
+      "line": "Most contractor sites were built like a brochure. Not built to take a request when you're not there."
+    },
+    {
+      "section": "urgency",
+      "line": "If winter's slower for you, this is the time to fix it, before spring estimates pick up."
+    },
+    {
+      "section": "action",
+      "line": "Open your site on your phone now. Can someone text you or ask for a quote in under a minute? If not, add a text button and a short form. Name, address, a photo."
+    }
+  ],
+  "on_screen_text": [
+    {
+      "section": "problem",
+      "text": "Only button says \"Call us\"?"
+    },
+    {
+      "section": "loss",
+      "text": "They close the tab. You never know."
+    },
+    {
+      "section": "cause",
+      "text": "Built like a brochure"
+    },
+    {
+      "section": "action",
+      "text": "Text button + short quote form"
+    }
+  ],
+  "broll": [],
+  "editing_instructions": "Talking-head template with phone demonstration. Punch in on the phone screen; blur any real company name or customer data.",
+  "estimated_duration_s": 42,
+  "caption": "Lots of homeowners would rather text than call, especially at night. If your site only says 'call us', they leave without a trace.",
+  "hashtags": [
+    "#garagefloor",
+    "#epoxyflooring",
+    "#floorcoating",
+    "#homeservices"
+  ],
+  "cta": "Follow for the next fix",
+  "end_card_text": "Add a text button",
+  "business_outcome": "Coating owners checking their sites; DMs for website + quote funnel help.",
+  "claims": [],
+  "qc": {
+    "scores": {
+      "pain_depth": 21,
+      "audience_relevance": 18,
+      "seasonal_urgency": 16,
+      "hook": 14,
+      "credibility": 8,
+      "commercial_purpose": 10
+    },
+    "total": 87,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Garage floor buyers browsing at night and coating's winter slowdown tie it to this trade; the quote form asks for a garage photo.",
+    "notes": "Seasonal urgency 16: winter slowness is conditional ('if'). Text-preference evidence from homeowner surveys (search level). Use a public demo site or your own; never show a prospect's site without permission."
+  }
+}

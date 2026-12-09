@@ -1,43 +1,113 @@
 {
   "_comment": "DNVRLEADS content strategy. VIRAL reads this with ./dnvr config. The brief validator enforces the PLCUA structure, services, banned hooks, duration and QC scores defined here.",
-  "positioning": "DNVRLEADS helps snow removal companies stop losing customers, contracts and revenue during winter.",
-  "angle": "Talk about what owners are losing now, not what they could gain. Make owners recognise expensive problems they have ignored, accepted or failed to identify. Winter is already here: use real seasonal urgency, never invented urgency.",
+  "positioning": "DNVRLEADS helps owner-run US service businesses stop losing jobs, customers and revenue to missed calls, slow follow-up, weak websites and forgotten past customers.",
+  "angle": "Talk about what owners are losing now, not what they could gain. Make owners recognise expensive problems they have ignored, accepted or failed to identify. Every video speaks to one segment (HVAC, plumbing, snow, lawn, roofing...) through a problem they all share. Use real seasonal urgency for that segment, never invented urgency.",
   "not_for": "Followers, vanity metrics, or other marketing agency owners.",
   "services": {
     "lead-generation": {
-      "name": "Lead generation",
-      "solutions": ["Google Ads", "High-intent local search campaigns", "Residential and commercial enquiries", "Location-specific customer acquisition", "Weather-responsive campaigns"],
-      "pain_points": ["Expensive equipment sitting idle", "Unfilled service capacity", "Insurance and equipment payments continuing regardless of revenue", "Competitors capturing local demand", "Overdependence on referrals", "Customers located too far apart", "Unpredictable seasonal cash flow"],
-      "urgency": "Every snow event with unused capacity is an opportunity that can't be recovered."
+      "name": "Lead generation and paid advertising",
+      "solutions": [
+        "Google Ads and Local Services Ads",
+        "Meta (Facebook/Instagram) ads",
+        "High-intent local search campaigns",
+        "Location-specific customer acquisition",
+        "Weather- and season-responsive campaigns",
+        "Lead tracking to booked jobs"
+      ],
+      "pain_points": [
+        "Expensive equipment sitting idle",
+        "Unfilled service capacity",
+        "Insurance and equipment payments continuing regardless of revenue",
+        "Competitors capturing local demand",
+        "Overdependence on referrals",
+        "Customers located too far apart",
+        "Unpredictable seasonal cash flow",
+        "Shared leads from marketplaces",
+        "Agencies that report clicks, not booked jobs",
+        "Feast-or-famine schedules"
+      ],
+      "urgency": "Every week a crew or truck isn't full is capacity that can't be sold later."
     },
     "ai-receptionist": {
       "name": "AI receptionist and missed-call recovery",
-      "solutions": ["24/7 AI receptionist", "Missed-call text-back", "Automated enquiry qualification", "Service area verification", "Quote request collection"],
-      "pain_points": ["Missing calls while operating snowplows", "Losing urgent enquiries to competitors", "Returning calls after exhausting shifts", "Paying for advertising but failing to answer enquiries", "Losing potential repeat customers", "The whole business depending on the owner's availability"],
+      "solutions": [
+        "24/7 AI receptionist",
+        "Missed-call text-back",
+        "Automated enquiry qualification",
+        "Service area verification",
+        "Quote request collection"
+      ],
+      "pain_points": [
+        "Missing calls while operating snowplows",
+        "Losing urgent enquiries to competitors",
+        "Returning calls after exhausting shifts",
+        "Paying for advertising but failing to answer enquiries",
+        "Losing potential repeat customers",
+        "The whole business depending on the owner's availability"
+      ],
       "urgency": "Customers needing immediate snow removal may call another contractor rather than wait."
     },
     "website-funnel": {
       "name": "Website and quote funnel",
-      "solutions": ["Mobile-optimised websites", "Residential and commercial quote forms", "Service area information", "Click-to-call", "Automated enquiry confirmation"],
-      "pain_points": ["Visitors leaving without making contact", "Poor first impressions", "Difficulty requesting quotes", "Unclear service areas", "Wasted website traffic", "Competitors looking more professional", "Customers questioning reliability"],
+      "solutions": [
+        "Mobile-optimised websites",
+        "Residential and commercial quote forms",
+        "Service area information",
+        "Click-to-call",
+        "Automated enquiry confirmation"
+      ],
+      "pain_points": [
+        "Visitors leaving without making contact",
+        "Poor first impressions",
+        "Difficulty requesting quotes",
+        "Unclear service areas",
+        "Wasted website traffic",
+        "Competitors looking more professional",
+        "Customers questioning reliability"
+      ],
       "urgency": "Winter search demand is time-sensitive. Conversion problems need fixing while the demand exists."
     },
     "quote-follow-up": {
       "name": "Automated quote follow-up",
-      "solutions": ["Automated SMS and email follow-up", "Quote reminders", "CRM and pipeline management", "Prospect response notifications"],
-      "pain_points": ["Quotes forgotten", "Time wasted preparing estimates", "Prospects choosing faster competitors", "Paying for leads that never get followed up", "Revenue buried in text messages", "Owners forgetting conversations in busy periods"],
+      "solutions": [
+        "Automated SMS and email follow-up",
+        "Quote reminders",
+        "CRM and pipeline management",
+        "Prospect response notifications"
+      ],
+      "pain_points": [
+        "Quotes forgotten",
+        "Time wasted preparing estimates",
+        "Prospects choosing faster competitors",
+        "Paying for leads that never get followed up",
+        "Revenue buried in text messages",
+        "Owners forgetting conversations in busy periods"
+      ],
       "urgency": "An open quote loses value once the prospect hires someone else."
     },
     "customer-reactivation": {
       "name": "Customer reactivation",
-      "solutions": ["Past-customer database reactivation", "Seasonal contract renewal campaigns", "Service reminders", "Repeat customer campaigns", "Spring landscaping cross-sell"],
-      "pain_points": ["Starting from zero every winter", "Past customers moving to competitors", "Paying to acquire customers again", "Low retention", "Inconsistent seasonal income", "Not monetising existing relationships"],
+      "solutions": [
+        "Past-customer database reactivation",
+        "Seasonal contract renewal campaigns",
+        "Service reminders",
+        "Repeat customer campaigns",
+        "Spring landscaping cross-sell"
+      ],
+      "pain_points": [
+        "Starting from zero every winter",
+        "Past customers moving to competitors",
+        "Paying to acquire customers again",
+        "Low retention",
+        "Inconsistent seasonal income",
+        "Not monetising existing relationships"
+      ],
       "urgency": "Previous customers may already be arranging service elsewhere."
     }
   },
   "pillar_allocation_weekly": {
     "lead-generation": 0.35,
-    "ai-receptionist": 0.30,
+    "ai-receptionist": 0.3,
     "website-funnel": 0.15,
     "quote-follow-up": 0.15,
     "customer-reactivation": 0.05
@@ -48,10 +118,22 @@
     "MOFU": "Explain underlying causes. Teach the fix. Demonstrate systems. Build credibility.",
     "BOFU": "Demonstrate a DNVRLEADS service. Handle a buying objection. Generate qualified enquiries with a clear conversion CTA."
   },
-  "awareness_levels": ["unaware", "problem-aware", "solution-aware", "product-aware", "most-aware"],
+  "awareness_levels": [
+    "unaware",
+    "problem-aware",
+    "solution-aware",
+    "product-aware",
+    "most-aware"
+  ],
   "script_framework": {
     "name": "PLCUA",
-    "sections": ["problem", "loss", "cause", "urgency", "action"],
+    "sections": [
+      "problem",
+      "loss",
+      "cause",
+      "urgency",
+      "action"
+    ],
     "definitions": {
       "problem": "Direct, specific pattern interrupt that makes the owner recognise a problem.",
       "loss": "The money, customers, contracts, time or profit being lost or at risk.",
@@ -83,15 +165,40 @@
       "Your competitor doesn't need better equipment if they're answering the calls you're missing.",
       "If your customers are scattered across the whole city, your routes could be eating your profit."
     ],
-    "banned_patterns": ["want more customers", "how to scale your business", "marketing tips", "six figures", "why you need ai", "here's how to scale", "make more money"]
+    "banned_patterns": [
+      "want more customers",
+      "how to scale your business",
+      "marketing tips",
+      "six figures",
+      "why you need ai",
+      "here's how to scale",
+      "make more money"
+    ]
   },
   "seasonal_rules": [
-    "Winter is already here. Check current conditions in the target market before writing weather-specific content.",
-    "Many commercial contracts are awarded before winter begins. In winter, focus on remaining capacity, urgent residential demand, replacement contracts, enquiry conversion and protecting existing revenue.",
-    "Never invent snowfall forecasts, contract deadlines or scarcity."
+    "Urgency must be true for the segment and the month (see intelligence/SEASONAL_INTELLIGENCE.md).",
+    "Check current conditions before writing weather-specific content. Never invent forecasts, deadlines, price rises or scarcity.",
+    "Snow: most commercial contracts are awarded before winter; in season focus on storm-day calls, residential demand, capacity and renewals.",
+    "Lawn and landscaping: spring renewals and early bookings are sold in winter; that's real urgency now.",
+    "HVAC and plumbing: cold snaps and thaws create call waves; speak about the next one, never predict it."
   ],
-  "duration_s": {"min": 20, "max": 45},
-  "style_rules": ["Short, punchy sentences", "Natural spoken English", "American industry terms", "No introductions", "No corporate jargon", "No motivational fluff", "No exaggerated promises", "No fake testimonials or client results", "No unsupported statistics", "No fearmongering", "Label hypothetical financial examples out loud"],
+  "duration_s": {
+    "min": 20,
+    "max": 45
+  },
+  "style_rules": [
+    "Short, punchy sentences",
+    "Natural spoken English",
+    "American industry terms",
+    "No introductions",
+    "No corporate jargon",
+    "No motivational fluff",
+    "No exaggerated promises",
+    "No fake testimonials or client results",
+    "No unsupported statistics",
+    "No fearmongering",
+    "Label hypothetical financial examples out loud"
+  ],
   "quality_rubric": {
     "pain_depth": 25,
     "audience_relevance": 20,
@@ -108,7 +215,78 @@
     "Artificial urgency",
     "Attracts marketers instead of business owners",
     "Promotes something DNVRLEADS cannot deliver",
-    "Could apply to any industry by swapping the niche name"
+    "Generic: could apply to any business (coaches, e-commerce, SaaS). It must be specific to owner-run service businesses that live on calls, quotes, crews and trucks, and fit the named segment."
   ],
-  "success_metrics": ["qualified owner enquiries", "relevant inbound DMs", "booked appointments", "sales opportunities", "paying clients", "revenue attributed to content"]
+  "success_metrics": [
+    "qualified owner enquiries",
+    "relevant inbound DMs",
+    "booked appointments",
+    "sales opportunities",
+    "paying clients",
+    "revenue attributed to content"
+  ],
+  "icp": {
+    "_source": "intelligence/ICP_MASTER.md (evidence, assumptions and how to test them)",
+    "who": "Owner-operator of a US residential home service business with 2-15 people, roughly $300K-$3M a year in revenue (hypothesis), who still answers the phone, quotes the jobs and often still works in the field.",
+    "decision_maker": "The owner, usually alone; sometimes with a spouse who runs the office.",
+    "exclude": [
+      "Solo start-ups under roughly $150K revenue (can't fund a retainer; hypothesis)",
+      "Multi-location companies with a call centre, CRM team and in-house marketer (long sales cycles)",
+      "Commercial-only B2B contractors on tender cycles",
+      "Aspiring agency owners, marketers and coaches"
+    ],
+    "entry_offer_hypothesis": "Fastest first sale: missed-call recovery / AI receptionist (low trust needed, measurable in weeks), then customer reactivation (uses the owner's own list). Lead generation retainers follow once trust exists. Test on calls.",
+    "segments": {
+      "home-services": {
+        "name": "All owner-run home service businesses (cross-segment)",
+        "tier": 1
+      },
+      "hvac": {
+        "name": "HVAC (heating and cooling)",
+        "tier": 1,
+        "why": "Emergency, phone-driven, high-ticket replacements; heating season now."
+      },
+      "plumbing": {
+        "name": "Plumbing",
+        "tier": 1,
+        "why": "Emergency, phone-driven; freeze-thaw call waves in winter."
+      },
+      "snow-removal": {
+        "name": "Snow removal and plowing",
+        "tier": 1,
+        "why": "In season Dec-Mar; storm-day call spikes while the owner plows."
+      },
+      "lawn-landscaping": {
+        "name": "Lawn care and landscaping",
+        "tier": 1,
+        "why": "Spring renewals and early bookings are sold Dec-Mar; repeat-customer business."
+      },
+      "roofing": {
+        "name": "Roofing",
+        "tier": 2,
+        "why": "High ticket; ice dams in winter, hail/storm demand in spring; heavy competition."
+      },
+      "electrical": {
+        "name": "Electrical",
+        "tier": 2,
+        "why": "Phone-driven service work; less evidence gathered so far."
+      },
+      "garage-floor-coating": {
+        "name": "Garage floor coating / epoxy",
+        "tier": 2,
+        "why": "The agency's current cold-call niche (EPOXY-ICP.md); quote-heavy, visual."
+      }
+    }
+  },
+  "delivery_styles": {
+    "straight-talk": "Direct to camera, calm and clear.",
+    "storytelling": "A short story (a call, a job, a day) that lands on the loss.",
+    "humour": "Self-aware, light, relatable owner moment. Never mocks the customer or the owner.",
+    "walk-and-talk": "Filmed walking (outside, a yard, a street). Same script, more energy.",
+    "financial-breakdown": "Walks through the money, every figure labelled as an example or sourced.",
+    "demonstration": "Shows the thing on a phone or screen: a missed-call text, a website test, a follow-up.",
+    "uncomfortable-truth": "Says the thing owners don't want to hear, respectfully.",
+    "objection-handling": "Starts from a buyer's objection and answers it honestly."
+  },
+  "creative_freedom": "Scripts are word for word so the founder never has to think, but only the hook and the action line are fixed. Everything in between can be said in his own words and personality, as long as the loss, cause and urgency stay the same and no new numbers or claims are added."
 }

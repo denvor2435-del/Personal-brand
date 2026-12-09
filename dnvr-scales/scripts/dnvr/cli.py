@@ -305,9 +305,11 @@ def cmd_pains(a):
         r = painpoints.check()
         p(r)
         sys.exit(0 if r["ok"] else 1)
-    for x in painpoints.load()["pain_points"]:
-        lv = ",".join(sorted({e.get("level", "?") for e in x.get("evidence", [])}))
-        print(f"{x['id']:<28} {x['service']:<22} [{lv}] {x['pain_point']}")
+    if a.action == "render":
+        print(painpoints.render_markdown())
+        return
+    for x in painpoints.ranked(a.segment):
+        print(f"{painpoints.rank_score(x):>3}  {x['id']:<34} {x['service']:<22} {x.get('status', '?'):<15} {x['pain_point']}")
 
 
 def cmd_pillars(a):
@@ -382,7 +384,7 @@ def main(argv=None):
     s = add("workflow", cmd_workflow, "workflow status/reset"); s.add_argument("action", choices=["status", "reset"])
     s.add_argument("--date"); s.add_argument("--step")
     s = add("tz", cmd_tz, "show a time in UK/ET/CT"); s.add_argument("time"); s.add_argument("--zone", default="Europe/London"); s.add_argument("--date")
-    s = add("pains", cmd_pains, "pain point database: list/check"); s.add_argument("action", choices=["list", "check"])
+    s = add("pains", cmd_pains, "pain point database: list (ranked) / check / render"); s.add_argument("action", choices=["list", "check", "render"]); s.add_argument("--segment", default=None)
     s = add("pillars", cmd_pillars, "last 7 days of briefs by service vs target mix"); s.add_argument("--date")
     s = add("dashboard", cmd_dashboard, "start the local dashboard"); s.add_argument("--port", type=int, default=8765)
 

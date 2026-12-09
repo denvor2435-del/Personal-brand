@@ -1,0 +1,127 @@
+{
+  "schema": 2,
+  "video_id": "DNVR-20261210-05",
+  "date": "2026-12-10",
+  "slot": 5,
+  "funnel_stage": "MOFU",
+  "awareness_level": "solution-aware",
+  "segment": "home-services",
+  "delivery_style": "walk-and-talk",
+  "delivery_notes": "Walk at an easy pace. Talk to the camera like a mate warning you.",
+  "niche": "us-home-services",
+  "target_audience": "Owner of a 3-15 person home service business currently paying an agency or SEO company monthly.",
+  "service": "lead-generation",
+  "pain": {
+    "pain_point_id": "PP-agency-retainer-no-results",
+    "pain_point": "Paid a marketing company every month and can't point to booked jobs.",
+    "root_cause": "Agency paid regardless of results; reports clicks and impressions; nothing tracks calls to jobs.",
+    "financial_consequence": "Thousands a year with no measurable return.",
+    "operational_consequence": "Owner can't tell what's working.",
+    "personal_consequence": "Feels taken for a fool; distrusts every agency after.",
+    "seasonal_urgency": "Contracts auto-renew."
+  },
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-agency-retainer-no-results",
+      "summary": "ContractorTalk thread 'tired of lead and seo fees': paid several lead/SEO companies a few hundred a month, got promises but no results. Search summary only.",
+      "level": "search_snippet",
+      "url": "https://www.contractortalk.com/threads/tired-of-lead-and-seo-fees.248529/"
+    },
+    {
+      "pain_point_id": "PP-agency-retainer-no-results",
+      "summary": "PlumbingZone 'SEO companies': plumber described the calls as 'time wasters and tire kickers' and 'a huge waste of money'. Search summary only.",
+      "level": "search_snippet",
+      "url": "https://www.plumbingzone.com/threads/seo-companies.18749/"
+    },
+    {
+      "pain_point_id": "PP-agency-retainer-no-results",
+      "summary": "Trustpilot reviews of the same agency: slow offboarding, little ad-spend transparency, 'they keep you in contract, they take your money', left with no website after contract.",
+      "level": "search_snippet",
+      "url": "https://ca.trustpilot.com/review/scorpion.co"
+    }
+  ],
+  "psychological_shift": "From 'marketing doesn't work for us' to 'I've been measuring the wrong thing'.",
+  "format": "talking-head",
+  "title": "Three questions to ask your marketing company this week",
+  "hook": {
+    "spoken": "If your marketing company can't tell you how many jobs you booked, that's your answer.",
+    "on_screen_text": "How many jobs did your marketing book?",
+    "visual_hook": "You're walking outside, phone in hand, and hold up a printed report full of graphs."
+  },
+  "script": [
+    {
+      "section": "problem",
+      "line": "If your marketing company can't tell you how many jobs you booked, that's your answer."
+    },
+    {
+      "section": "loss",
+      "line": "You pay every month and get a report full of clicks and rankings. But you can't point to the jobs it paid for."
+    },
+    {
+      "section": "cause",
+      "line": "A lot of agencies get paid the same whether you book work or not. So they report clicks, not booked jobs."
+    },
+    {
+      "section": "urgency",
+      "line": "Contracts renew. Every month you wait is another invoice for the same report."
+    },
+    {
+      "section": "action",
+      "line": "Ask them three things this week. How many booked jobs came from you last month? Do I own my website and my Google profile? Can I leave month to month? If they dodge any of those, you know."
+    }
+  ],
+  "on_screen_text": [
+    {
+      "section": "problem",
+      "text": "How many jobs did your marketing book?"
+    },
+    {
+      "section": "cause",
+      "text": "Clicks ≠ booked jobs"
+    },
+    {
+      "section": "urgency",
+      "text": "Contracts renew"
+    },
+    {
+      "section": "action",
+      "text": "1. Booked jobs? 2. Do I own it? 3. Month to month?"
+    }
+  ],
+  "broll": [],
+  "editing_instructions": "Talking-head template, filmed walking. Keep motion, light stabilisation, fewer jump cuts. Number the three questions on screen as you say them.",
+  "estimated_duration_s": 42,
+  "caption": "Clicks don't pay payroll. Ask your marketing company three questions this week: booked jobs, ownership, and month to month.",
+  "hashtags": [
+    "#homeservices",
+    "#contractor",
+    "#tradesbusiness",
+    "#smallbusinessowner"
+  ],
+  "cta": "Save this for your next marketing call",
+  "end_card_text": "3 questions",
+  "business_outcome": "Owners auditing their current agency; builds trust and positions transparent lead generation.",
+  "claims": [],
+  "qc": {
+    "scores": {
+      "pain_depth": 22,
+      "audience_relevance": 19,
+      "seasonal_urgency": 16,
+      "hook": 15,
+      "credibility": 8,
+      "commercial_purpose": 10
+    },
+    "total": 90,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Speaks to trade owners paying retainers for calls and booked jobs; 'booked jobs' and 'Google profile' are home-service measures.",
+    "notes": "Seasonal urgency 16: renewal urgency is real but not seasonal. Agency complaints come from forum summaries and reviews (search level). Don't name any agency."
+  }
+}

@@ -1,5 +1,7 @@
 # Epoxy Flooring ICP (client side)
 
+> **2026-12-09:** the content brand now targets all owner-run US home service businesses; the full ICP is in `dnvr-scales/intelligence/ICP_MASTER.md`, with garage floor coating as one tier 2 segment. This file stays the cold-call ICP for the epoxy niche. Research-call answers here also feed `dnvr-scales/research/call-notes/`.
+
 Use it for research calls, cold-call wording, the Module 3 offer and the DNV Leads account.
 
 > **My notes:**

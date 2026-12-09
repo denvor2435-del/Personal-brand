@@ -10,7 +10,7 @@
     "founder_story": "UK founder building a US-focused lead generation agency from zero, documented in public. Works shifts and cold-calls US business owners around them.",
     "agency_positioning": "DNVRLEADS helps snow removal companies stop losing customers, contracts and revenue during winter."
   },
-  "active_niche": "snow-removal",
+  "active_niche": "us-home-services",
   "offer": {
     "core": "Five services: lead generation (Google Ads, weather-responsive local campaigns), AI receptionist + missed-call recovery, website + quote funnel, automated quote follow-up, customer reactivation. Details in config/content-strategy.json.",
     "lead_magnet": "Free website and lead-flow audit (recorded screen-share teardown of the owner's site and Google profile).",

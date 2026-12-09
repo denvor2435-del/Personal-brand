@@ -114,5 +114,7 @@
     },
     "niche_specific_reason": "Quoting between night plowing shifts in December is snow-specific; the timing of the follow-up loss is the storm calendar.",
     "notes": "Follow-up evidence is from adjacent trades (roofing/exterior) plus a SIMA search summary."
-  }
+  },
+  "segment": "snow-removal",
+  "delivery_style": "straight-talk"
 }

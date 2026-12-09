@@ -23,4 +23,4 @@ The user is taking Mino Lee's content course. Its notes are in `mino-lee-content
 - Agency checkpoints come first. Content must never eat into dial time.
 
 ## DNVR SCALES content system (`dnvr-scales/`)
-The automated multi-agent pipeline (VIRAL, CUT and OPS subagents, `./dnvr` CLI, dashboard) lives in `dnvr-scales/`. Its rules are in `dnvr-scales/CLAUDE.md`. Run its commands from that folder (`cd dnvr-scales`). The slash commands (`/run-daily`, `/generate-scripts`, ...) and agents are linked into `.claude/` here.
+The automated multi-agent pipeline (VIRAL, CUT and OPS subagents, `./dnvr` CLI, dashboard) lives in `dnvr-scales/`. The client-side ICP research (all US home service segments, 55 ranked pain points, objections, language, seasonal urgency) is in `dnvr-scales/intelligence/`. Its rules are in `dnvr-scales/CLAUDE.md`. Run its commands from that folder (`cd dnvr-scales`). The slash commands (`/run-daily`, `/generate-scripts`, ...) and agents are linked into `.claude/` here.

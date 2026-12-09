@@ -15,6 +15,9 @@ The main Claude Code session coordinates three subagents in `.claude/agents/`:
 Daily flow (`/run-daily`, or `./dnvr run-daily`, which is resumable with state in `data/dnvr.db`):
 1. OPS checks the calendar and past performance → 2. VIRAL writes 8 briefs → 3. OPS plans filming → 4. the founder films and uploads to `raw-footage/` → 5. CUT edits → 6. the founder approves → 7. OPS queues → 8. metrics and leads collected → 9. VIRAL uses `analytics/insights.json`.
 
+## Shared intelligence (`intelligence/`)
+All three agents read these before working: `ICP_MASTER.md`, `CUSTOMER_PSYCHOLOGY.md`, `PAIN_POINT_DATABASE.md` (generated from `research/pain-points.json` by `./dnvr pains render`), `CUSTOMER_LANGUAGE.md`, `DAILY_ROUTINE.md`, `BUYING_BEHAVIOUR.md`, `OBJECTION_DATABASE.md`, `SEASONAL_INTELLIGENCE.md`, `CONTENT_STRATEGY.md` (summary of `config/content-strategy.json`), `RESEARCH_SOURCES.md`. They are a living system: market feedback in `research/call-notes/` (calls, sales calls, DMs, appointments, won/lost deals) updates them, and the founder's calls outrank desk research. Label everything **[source]** or **[hypothesis]**.
+
 Statuses: IDEA → SCRIPTED → READY_TO_FILM → FILMED → EDITING → REVIEW → APPROVED → SCHEDULED → PUBLISHED → ANALYSED. Change them only through `./dnvr` (it enforces the order and logs every change).
 
 ## Rules (non-negotiable)

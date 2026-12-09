@@ -45,7 +45,7 @@ def _valid_url(u):
         return False
 
 
-REQUIRED_V2 = ["video_id", "date", "slot", "funnel_stage", "awareness_level", "target_audience", "service",
+REQUIRED_V2 = ["video_id", "date", "slot", "funnel_stage", "awareness_level", "segment", "delivery_style", "target_audience", "service",
                "pain", "supporting_research", "psychological_shift", "format", "title", "hook", "script",
                "on_screen_text", "broll", "editing_instructions", "estimated_duration_s", "caption", "cta",
                "business_outcome", "qc"]
@@ -78,6 +78,11 @@ def validate_v2(brief, has_clients=False):
         errors.append(f"format must be one of {TEMPLATES}")
     if brief["awareness_level"] not in st["awareness_levels"]:
         errors.append(f"awareness_level must be one of {st['awareness_levels']}")
+    segs = st.get("icp", {}).get("segments", {})
+    if segs and brief["segment"] not in segs:
+        errors.append(f"segment must be one of {sorted(segs)}")
+    if st.get("delivery_styles") and brief["delivery_style"] not in st["delivery_styles"]:
+        errors.append(f"delivery_style must be one of {sorted(st['delivery_styles'])}")
     if brief["service"] not in st["services"]:
         errors.append(f"service must be one of {list(st['services'])}")
     pain = brief["pain"]
@@ -416,13 +421,15 @@ def render_v2(br, out: Path):
     st = _strategy()
     p, qc = br["pain"], br["qc"]
     L = [f"# {br['video_id']} · {br['funnel_stage']} · {br['title']}", "",
-         f"**Service:** {st['services'][br['service']]['name']} · **Awareness:** {br['awareness_level']} · **Format:** {br['format']} · **~{br['estimated_duration_s']}s** · **QC {qc['total']}/100**",
+         f"**Segment:** {st.get('icp', {}).get('segments', {}).get(br['segment'], {}).get('name', br['segment'])} · **Style:** {br['delivery_style']} · **Service:** {st['services'][br['service']]['name']} · **Awareness:** {br['awareness_level']} · **Format:** {br['format']} · **~{br['estimated_duration_s']}s** · **QC {qc['total']}/100**",
          f"**Target customer:** {br['target_audience']}", "",
          "## Pain", f"- **Pain point:** {p['pain_point']}", f"- **Root cause:** {p['root_cause']}",
          f"- **Financial consequence:** {p['financial_consequence']}", f"- **Seasonal urgency:** {p['seasonal_urgency']}",
          f"- **Psychological shift:** {br['psychological_shift']}", "",
          "## Hook", f"- **Say:** {br['hook']['spoken']}", f"- **Visual hook:** {br['hook']['visual_hook']}", "",
-         "## Script (word for word)"]
+         "## Script (word for word)",
+         "_Keep the PROBLEM (hook) and ACTION lines as written. Say the middle in your own words: same loss, same cause, no new numbers._"
+         + (f" {br['delivery_notes']}" if br.get("delivery_notes") else ""), ""]
     for x in br["script"]:
         L += [f"**{x['section'].upper()}:** {x['line']}", ""]
     L += ["## On-screen text"] + [f"- ({o['section']}) {o['text']}" for o in br["on_screen_text"]]

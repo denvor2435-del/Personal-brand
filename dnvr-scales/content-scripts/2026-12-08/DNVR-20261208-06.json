@@ -114,5 +114,7 @@
     },
     "niche_specific_reason": "Ties the website to night-time snow searches and an owner who's plowing; the urgency is the snow-season search window.",
     "notes": "Website problems are common to other trades; kept niche-specific through storm-night timing and plowing. Pain depth 21 for that reason."
-  }
+  },
+  "segment": "snow-removal",
+  "delivery_style": "straight-talk"
 }

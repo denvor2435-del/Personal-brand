@@ -426,6 +426,39 @@ class TestStrategyV2(unittest.TestCase):
     def test_pain_database_valid(self):
         r = painpoints.check()
         self.assertTrue(r["ok"], r["errors"])
+        self.assertGreaterEqual(r["count"], 50)
+
+    def test_unknown_segment_rejected(self):
+        self.assertTrue(any("segment" in e for e in briefs.validate(v2(segment="dentists"))[0]))
+
+    def test_unknown_delivery_style_rejected(self):
+        self.assertTrue(any("delivery_style" in e for e in briefs.validate(v2(delivery_style="dance"))[0]))
+
+    def test_missing_segment_rejected(self):
+        b = v2()
+        del b["segment"]
+        self.assertIn("missing field: segment", briefs.validate(b)[0])
+
+    def test_pain_ranking_and_render(self):
+        ranked = painpoints.ranked()
+        scores = [painpoints.rank_score(p) for p in ranked]
+        self.assertEqual(scores, sorted(scores, reverse=True))
+        self.assertTrue(all(0 < s <= 100 for s in scores))
+        hvac = painpoints.ranked("hvac")
+        self.assertTrue(all("hvac" in p["segments"] or "home-services" in p["segments"] for p in hvac))
+        out = painpoints.render_markdown(TMP / "intel-test.md")
+        self.assertIn(ranked[0]["id"], out.read_text())
+
+    def test_verified_status_needs_strong_evidence(self):
+        data = painpoints.load()
+        orig = json.loads(json.dumps(data))
+        try:
+            data["pain_points"][0]["status"] = "verified"
+            data["pain_points"][0]["evidence"] = [{"summary": "snippet", "level": "search_snippet", "url": "https://example.com"}]
+            painpoints.FILE.write_text(json.dumps(data))
+            self.assertTrue(any("verified" in e for e in painpoints.check()["errors"]))
+        finally:
+            painpoints.FILE.write_text(json.dumps(orig))
 
     def test_on_screen_text_placed_at_section_start(self):
         b = v2()

@@ -1,0 +1,79 @@
+{
+  "slug": "us-home-services",
+  "name": "US owner-run home service businesses (multi-segment)",
+  "short_name": "home service owners",
+  "status": "active",
+  "audience": {
+    "who": "Owner-operators of US residential home service businesses with 2-15 people (HVAC, plumbing, snow removal, lawn/landscaping; also roofing, electrical, garage floor coating) who answer the phone and quote the jobs themselves.",
+    "company_size": "2-15 people; roughly $300K-$3M revenue (hypothesis, see intelligence/ICP_MASTER.md)",
+    "regions": [
+      "US-wide",
+      "cold-climate states for winter content (MI, OH, IL, WI, MN, PA, NY, New England)",
+      "Sunbelt for HVAC/roofing year-round",
+      "Michigan first for snow"
+    ],
+    "time_zones": [
+      "America/New_York",
+      "America/Chicago",
+      "America/Denver",
+      "America/Los_Angeles"
+    ],
+    "decision_maker": "Owner",
+    "buyers_they_sell_to": "Homeowners (and some property managers)"
+  },
+  "segments_file": "config/content-strategy.json (icp.segments)",
+  "intelligence_dir": "intelligence/",
+  "pain_points_to_validate": [
+    "Night and weekend emergency calls go to voicemail.",
+    "Missing calls while on a job.",
+    "Missing calls while operating the plow, during peak demand.",
+    "Calls arrive in a wave after a freeze, storm or thaw and you can only take one.",
+    "Most new callers hang up instead of leaving a voicemail.",
+    "Paying for ads or listings, then missing the calls they generate.",
+    "Quotes sent, never followed up; prospects hire whoever followed up first.",
+    "Calling back at the end of the day, after the customer has booked someone else.",
+    "Last year's customers haven't renewed for spring, and competitors are already selling to them.",
+    "Slow months don't cover payroll, trucks and insurance.",
+    "Busy months then dead months.",
+    "Truck, plow, insurance and loan payments continue whether or not the route is full."
+  ],
+  "keyword_bank": [
+    "missed call",
+    "voicemail",
+    "the phone",
+    "callback",
+    "estimate",
+    "quote",
+    "follow up",
+    "the schedule",
+    "slow season",
+    "busy season",
+    "word of mouth",
+    "Angi",
+    "Google",
+    "reviews",
+    "truck",
+    "crew",
+    "tech",
+    "service call",
+    "no-heat call",
+    "burst pipe",
+    "plow",
+    "route",
+    "renewals",
+    "spring cleanup",
+    "ice dam",
+    "maintenance plan",
+    "past customers"
+  ],
+  "seasonality": {
+    "peak": "Varies by segment: see intelligence/SEASONAL_INTELLIGENCE.md",
+    "selling_window": "Dec-Feb: HVAC/plumbing emergencies, snow in season, lawn renewals; Feb-May: roofing and spring estimates",
+    "content_angle_now": "Winter: missed calls during cold snaps and storms; lawn spring renewals; January cash gaps"
+  },
+  "facts": [],
+  "offer_angle": "Stop losing the jobs you already get: answer every call, follow up every quote, bring back past customers. Then add lead generation.",
+  "guarantee": null,
+  "competitor_creators_to_study": [],
+  "_pain_points_note": "Top 12 by rank from research/pain-points.json (full ranked list: intelligence/PAIN_POINT_DATABASE.md)."
+}

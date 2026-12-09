@@ -120,5 +120,7 @@
     },
     "niche_specific_reason": "Plowing with both hands busy during the exact hour of peak calls is unique to snow work.",
     "notes": "Credibility 8: evidence is vendor and trade-press snippets; script makes no numeric claims."
-  }
+  },
+  "segment": "snow-removal",
+  "delivery_style": "straight-talk"
 }

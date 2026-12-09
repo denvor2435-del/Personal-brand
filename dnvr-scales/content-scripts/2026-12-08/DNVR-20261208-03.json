@@ -113,5 +113,7 @@
     },
     "niche_specific_reason": "Route density during storms is specific to plow routes; the action (circle streets you already plow) only makes sense for route-based snow work.",
     "notes": "Credibility 7: no external source; the drive-time figure is a hypothetical labelled 'say' on camera and 'Example' on screen. Validate on calls."
-  }
+  },
+  "segment": "snow-removal",
+  "delivery_style": "straight-talk"
 }

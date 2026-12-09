@@ -114,5 +114,7 @@
     },
     "niche_specific_reason": "Ads running during storms while the owner plows is snow-specific; the text-back wording is written for plow customers.",
     "notes": "Credibility 8: Jobber guidance on response speed plus an ads-vendor snippet."
-  }
+  },
+  "segment": "snow-removal",
+  "delivery_style": "straight-talk"
 }

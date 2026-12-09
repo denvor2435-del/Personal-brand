@@ -23,6 +23,9 @@ Briefs in `content-scripts/<date>/` tell you how to cut each video:
 - `hook.on_screen_text` shows for the first 3s; `end_card_text` is the CTA card.
 - `broll` is optional for talking heads. Use only licensed, tagged clips; if none fit, skip and say so.
 - Never add text that isn't in the brief (no numbers, no claims).
+- `delivery_style` changes the edit: **walk-and-talk** → keep motion, light stabilisation, fewer jump cuts; **financial-breakdown** → each figure on screen with "Example" if the script calls it hypothetical; **demonstration** → punch in on the phone/screen, blur any customer data; **humour** → keep the pause before the punchline; **storytelling** → slower cuts in the first half.
+- The founder may say the middle of the script in his own words. Match subtitles to what he actually said (transcript), not the brief. If he changed the hook or action line, flag it.
+- Shared intelligence for context: `intelligence/CONTENT_STRATEGY.md`, `intelligence/CUSTOMER_LANGUAGE.md` (US words on screen: truck, not van).
 
 ## How to run
 - `./dnvr footage scan` registers new files; `./dnvr process` edits everything pending; `./dnvr process <id>` edits one.

@@ -116,5 +116,7 @@
     },
     "niche_specific_reason": "Handles the most likely buying objection for plow owners specifically; the service-area check and 'while you're in the truck' are snow-route specific.",
     "notes": "Claim 'plenty of people don't leave a message' is general and unsourced; kept soft (no number). Confirm you can deliver service-area checks before posting."
-  }
+  },
+  "segment": "snow-removal",
+  "delivery_style": "objection-handling"
 }

@@ -1,0 +1,121 @@
+{
+  "schema": 2,
+  "video_id": "DNVR-20261210-01",
+  "date": "2026-12-10",
+  "slot": 1,
+  "funnel_stage": "TOFU",
+  "awareness_level": "problem-aware",
+  "segment": "hvac",
+  "delivery_style": "uncomfortable-truth",
+  "delivery_notes": "Say the middle like you're letting them in on something. Pause before 'a seat at an auction'.",
+  "niche": "us-home-services",
+  "target_audience": "Owner of a 2-15 person residential HVAC company that buys leads from marketplaces or lead sites.",
+  "service": "lead-generation",
+  "pain": {
+    "pain_point_id": "PP-shared-marketplace-leads",
+    "pain_point": "Paying for leads that were sold to several competitors.",
+    "root_cause": "Marketplaces make more by selling one homeowner to multiple pros.",
+    "financial_consequence": "Low close rates and price wars; high-ticket installs against several bidders often lose money.",
+    "operational_consequence": "Racing to call first; quoting people who are shopping five companies.",
+    "personal_consequence": "Feels like paying to be in an auction.",
+    "seasonal_urgency": "Peak seasons raise competition for each lead."
+  },
+  "supporting_research": [
+    {
+      "pain_point_id": "PP-shared-marketplace-leads",
+      "summary": "Blog summarising contractor Reddit posts: one Texas HVAC owner reported about $3,400 on ~60 Angi leads, 7 jobs, and found the same leads went to four other HVAC companies; shared leads are the most common complaint.",
+      "level": "search_snippet",
+      "url": "https://www.bytesimple.io/blog/angi-leads-worth-it-reddit"
+    },
+    {
+      "pain_point_id": "PP-shared-marketplace-leads",
+      "summary": "Trustpilot reviews of Angi from contractors: fake or unresponsive leads, hard to get refunds, 'a waste of both time and money'.",
+      "level": "search_snippet",
+      "url": "https://ch.trustpilot.com/review/angi.com"
+    }
+  ],
+  "psychological_shift": "From 'leads are expensive' to 'I'm paying to enter an auction, not to get a customer'.",
+  "format": "talking-head",
+  "title": "That lead you paid for? Other companies might have it too",
+  "hook": {
+    "spoken": "That lead you just paid for? Other HVAC companies might have it too.",
+    "on_screen_text": "That lead you paid for? Others might have it too",
+    "visual_hook": "You hold up your phone showing a new-lead notification, then hold up three more fingers."
+  },
+  "script": [
+    {
+      "section": "problem",
+      "line": "That lead you just paid for? Other HVAC companies might have it too."
+    },
+    {
+      "section": "loss",
+      "line": "A lot of lead sites sell one homeowner to several contractors. So you're not quoting a customer. You're in a race. And on a big install, that race eats your margin."
+    },
+    {
+      "section": "cause",
+      "line": "You're paying for the right to compete, not for a customer. The lead site gets paid either way."
+    },
+    {
+      "section": "urgency",
+      "line": "Heating season is when the replacement leads come in. Every one you buy this winter, you're bidding against the same companies again."
+    },
+    {
+      "section": "action",
+      "line": "So check your last ten paid leads. How many did you actually win? If it's one or two, you're not buying leads. You're buying a seat at an auction."
+    }
+  ],
+  "on_screen_text": [
+    {
+      "section": "problem",
+      "text": "That lead you paid for? Others might have it too"
+    },
+    {
+      "section": "loss",
+      "text": "One homeowner. Several contractors."
+    },
+    {
+      "section": "cause",
+      "text": "You pay to compete, not for a customer"
+    },
+    {
+      "section": "action",
+      "text": "Last 10 paid leads: how many did you win?"
+    }
+  ],
+  "broll": [],
+  "editing_instructions": "Talking-head template. Jump cuts, no B-roll needed. Burn in on-screen text at the start of each section. Punch-in on 'a seat at an auction'.",
+  "estimated_duration_s": 43,
+  "caption": "Shared leads put you in a race on price. Check your last ten paid leads: how many did you actually win?",
+  "hashtags": [
+    "#hvac",
+    "#hvacbusiness",
+    "#hvaclife",
+    "#homeservices"
+  ],
+  "cta": "Comment how many of your last 10 you won",
+  "end_card_text": "How many did you win?",
+  "business_outcome": "Owner comments revealing lead spend; positions owned lead generation.",
+  "claims": [],
+  "qc": {
+    "scores": {
+      "pain_depth": 22,
+      "audience_relevance": 19,
+      "seasonal_urgency": 17,
+      "hook": 14,
+      "credibility": 8,
+      "commercial_purpose": 9
+    },
+    "total": 89,
+    "auto_reject": {
+      "no_specific_loss": false,
+      "no_clear_purpose": false,
+      "fabricated_evidence": false,
+      "artificial_urgency": false,
+      "attracts_marketers": false,
+      "undeliverable_solution": false,
+      "generic_any_industry": false
+    },
+    "niche_specific_reason": "Marketplace leads for HVAC replacements in heating season; the 'big install' margin and lead-site model are specific to home service trades.",
+    "notes": "Credibility 8: shared-lead model from contractor posts summarised on a blog plus Trustpilot reviews (search level). Hook says 'might', not 'always'."
+  }
+}

@@ -282,3 +282,10 @@ Process with `./dnvr process` once footage lands in `raw-footage/` (name files b
 - B-roll: Screenshot-style comment card with the objection (typed by you, no real names)
 - End card: DM 'FOLLOWUP'
 
+## Fri-09 BONUS · DNVR-20261218-09 · text-over-broll template · hopecore
+- Publish: 2026-12-18 22:00 ET (needs to be in REVIEW by the day before)
+- Editing: text-over-broll template, hopecore treatment: slow cuts (2-3s per shot), warm grade with light film grain, soft lowercase centred text instead of the usual bold captions, licensed emotional piano/ambient track low under the voice, swelling at 'So here's your sign', end on the sunrise shot. Loss section cooler grade, hope section warmer. No logo until the end card.
+- On-screen text: [problem] you didn't start this to miss every dinner | [loss] 11pm invoices. the call you missed. saturdays on quotes. | [cause] doing every job. loving one. | [action] this is your sign. hand one job off.
+- B-roll: Your own footage: phone lighting up on a kitchen table at night next to a plate (your own phone, no names on screen) | Your own footage: kitchen table at night, laptop and paperwork (blank or blurred, no real customer details) | Licensed stock: a work van at dawn, frost on the windscreen | Licensed stock: tradesperson's hands, boots, toolbox being closed at the end of a day | Licensed stock: empty chair at a family dinner table, warm light | Your own footage: sunrise from a car or window (end shot)
+- End card: hand one job off
+

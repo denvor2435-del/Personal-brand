@@ -50,3 +50,4 @@ Template per format (`style_templates`): website-audit → `website-audit`; scre
 - Demos keep the "DEMO" label on screen for the whole demo.
 - Hypothetical maths gets "Example" on screen.
 - The founder may improvise the middle: subtitles follow what he actually said. Flag if the hook or action line changed.
+- **Hopecore (bonus) videos:** text-over-broll template, 2-3s shots, warm grade with light grain, soft lowercase centred text instead of bold captions, licensed emotional track swelling at the turn to hope, end on the final shot named in the brief. No music without a licence entry.

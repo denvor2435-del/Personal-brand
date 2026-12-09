@@ -1,4 +1,4 @@
-# Week pack · 14 Dec 2026 · 40 scripts
+# Week pack · 14 Dec 2026 · 40 scripts + 1 bonus
 
 Audience: owners of US service businesses (home services, cleaning, auto). Each video: one trade, one loss, one action.
 **Your freedom:** the first line (PROBLEM) and the last line (ACTION) are fixed. Say everything in between your own way: same point, no new numbers or claims. Add humour where it fits.
@@ -7,9 +7,9 @@ Audience: owners of US service businesses (home services, cleaning, auto). Each 
 - **Sat 12 Dec** · 20 videos · direct-to-camera ×4, uncomfortable-truth ×3, financial-calculation ×2, walk-and-talk ×2, myth-vs-reality ×2, whiteboard-breakdown ×2, pov-scenario ×1, humorous-skit ×1, objection-response ×1, storytelling ×1, owner-checklist ×1
   - Slot: Sat 12 Dec 08:30 UK | 03:30 ET | 02:30 CT -> 11:30 UK (already in calendar: Batch A filming)
   - `Mon-01` · `Mon-02` · `Mon-03` · `Mon-04` · `Mon-05` · `Mon-07` · `Tue-01` · `Tue-02` · `Tue-03` · `Tue-04` · `Tue-05` · `Tue-07` · `Tue-08` · `Wed-01` · `Wed-02` · `Wed-03` · `Wed-04` · `Wed-05` · `Wed-07` · `Wed-08`
-- **Sun 13 Dec** · 20 videos · website-audit ×2, screen-recording ×2, direct-to-camera ×2, storytelling ×2, objection-response ×2, system-demonstration ×1, customer-journey ×1, uncomfortable-truth ×1, myth-vs-reality ×1, owner-checklist ×1, walk-and-talk ×1, humorous-skit ×1, pov-scenario ×1, financial-calculation ×1, whiteboard-breakdown ×1
+- **Sun 13 Dec** · 21 videos · website-audit ×2, screen-recording ×2, direct-to-camera ×2, storytelling ×2, objection-response ×2, system-demonstration ×1, customer-journey ×1, uncomfortable-truth ×1, myth-vs-reality ×1, owner-checklist ×1, walk-and-talk ×1, humorous-skit ×1, pov-scenario ×1, financial-calculation ×1, whiteboard-breakdown ×1, hopecore ×1
   - Slot: Sun 13 Dec 13:00 UK | 08:00 ET | 07:00 CT -> 14:30 UK (already in calendar: Batch B filming)
-  - `Mon-06` · `Mon-08` · `Tue-06` · `Wed-06` · `Thu-01` · `Thu-02` · `Thu-03` · `Thu-04` · `Thu-05` · `Thu-06` · `Thu-07` · `Thu-08` · `Fri-01` · `Fri-02` · `Fri-03` · `Fri-04` · `Fri-05` · `Fri-06` · `Fri-07` · `Fri-08`
+  - `Mon-06` · `Mon-08` · `Tue-06` · `Wed-06` · `Thu-01` · `Thu-02` · `Thu-03` · `Thu-04` · `Thu-05` · `Thu-06` · `Thu-07` · `Thu-08` · `Fri-01` · `Fri-02` · `Fri-03` · `Fri-04` · `Fri-05` · `Fri-06` · `Fri-07` · `Fri-08` · `Fri-09 BONUS`
 
 > Filming slots come from the cached calendar (`calendar/busy.json`): re-sync before the weekend. Talking videos take ~5-8 min each with retakes; screen videos ~10 min. If a block is too short, film the BOFU and Mon-Tue videos first.
 
@@ -57,6 +57,7 @@ Audience: owners of US service businesses (home services, cleaning, auto). Each 
 | Fri | 6 | MOFU | afternoon | 17:00 ET | Plumbing | screen-recording | Website and funnel conversion | If your plumbing site takes ages to load on a phone, people are hitting back. | 89 |
 | Fri | 7 | TOFU | evening | 19:00 ET | Lawn care and landscaping | direct-to-camera | Lead generation and lost revenue | If all your leads are price shoppers, your marketing is attracting them. | 87 |
 | Fri | 8 | BOFU | before-bed | 21:00 ET | Any trade | objection-response | Lead and quote follow-up | 'I don't want to bug customers by following up.' Silence costs you more. | 90 |
+| Fri | 9 | TOFU | before-bed | 22:00 ET | Any trade | hopecore | Missed calls and slow responses | You didn't start your own business to miss every dinner answering the phone. | 87 |
 
 ## Before you film or post these
 - `DNVR-20261214-06`: A public roofing website that is not a prospect; blur name, logo, number and URL. Adjust the three problems to what that site actually shows.
@@ -69,6 +70,7 @@ Audience: owners of US service businesses (home services, cleaning, auto). Each 
 - `DNVR-20261217-08`: A public cleaning website that is NOT a prospect; blur identifying details. Adjust the three problems to what it shows. resources/audit-checklist.md.
 - `DNVR-20261218-05`: Whiteboard or A3 paper and marker.
 - `DNVR-20261218-08`: resources/follow-up-texts.md (the three texts you send).
+- `DNVR-20261218-09`: A licensed emotional music track added to editing-assets/music/licenses.json, and licensed stock for the van/tradesperson/dinner-table shots.
 
 ---
 
@@ -1019,3 +1021,27 @@ Audience: owners of US service businesses (home services, cleaning, auto). Each 
 **Caption:** Following up isn't bugging people if it helps them decide. DM 'FOLLOWUP' for three texts you can copy. #homeservices #smallbusinessowner #contractor #smallbusiness
 **CTA:** DM 'FOLLOWUP'
 **⚠ Needs first:** resources/follow-up-texts.md (the three texts you send).
+
+## Fri-09 BONUS · You didn't start this to miss every dinner
+`DNVR-20261218-09` · **TOFU** · problem-aware · Any trade · hopecore · Missed calls and slow responses · ~45s · QC 87/100
+**Record:** Sun 13 Dec · **Publish:** Fri 18 Dec 22:00 ET · 21:00 CT · 19:00 PT · 03:00 (+1d) UK (before-bed)
+
+**How to record:** Voiceover: record on Sun 13 Dec in a quiet room (wardrobe or under a duvet works), phone 15 cm from your mouth, voice memo app, three full takes; it takes ~10 minutes. B-roll: film your own shots on your phone during the week (kitchen table at night, sunrise on the way to work), 5-10 seconds each, steady, slow movement. Stock shots come from a licensed library. No real customers, kids or names on screen.
+**Your delivery:** Voiceover only. Slow and low, close to the mic, like you're talking to one tired owner at midnight. Leave a breath between lines for the music. The turn to hope is 'It isn't normal.' Don't perform it. Keep it under 45 seconds: if your take runs long, shorten the pauses, not the words.
+**Visual hook:** Night. A phone lighting up face-up on a kitchen table next to a cold plate of dinner. Slow push in.
+
+**PROBLEM:** You didn't start your own business to miss every dinner answering the phone.
+
+**LOSS:** Invoices at the kitchen table at eleven. A missed call you'll never get back. Saturdays gone on quotes nobody answers. And somewhere along the way, you started calling that normal.
+
+**CAUSE:** It isn't normal. You're doing every job in the business. The one you love, and five you never signed up for.
+
+**URGENCY:** Christmas is next week. Don't spend another one with half your head still at work.
+
+**ACTION:** So here's your sign. Pick one job you shouldn't be doing, and hand it off before the new year. You built something real. Let it give you your life back.
+
+**On screen:** you didn't start this to miss every dinner · 11pm invoices. the call you missed. saturdays on quotes. · doing every job. loving one. · this is your sign. hand one job off.
+**B-roll:** Your own footage: phone lighting up on a kitchen table at night next to a plate (your own phone, no names on screen) · Your own footage: kitchen table at night, laptop and paperwork (blank or blurred, no real customer details) · Licensed stock: a work van at dawn, frost on the windscreen · Licensed stock: tradesperson's hands, boots, toolbox being closed at the end of a day · Licensed stock: empty chair at a family dinner table, warm light · Your own footage: sunrise from a car or window (end shot)
+**Caption:** For the owner reading this at 11pm with the invoices still open. You didn't build it to lose every evening to it. Pick one job to hand off before the new year. Save this for the night you need it. #hopecore #smallbusinessowner #homeservices #contractor #smallbusiness
+**CTA:** Save this for the night you need it, and send it to an owner who does
+**⚠ Needs first:** A licensed emotional music track added to editing-assets/music/licenses.json, and licensed stock for the van/tradesperson/dinner-table shots.

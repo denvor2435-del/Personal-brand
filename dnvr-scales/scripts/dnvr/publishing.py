@@ -69,6 +69,17 @@ def build_queue(start: date = None, days=7):
         free = [t for i in range(days) for t in _slot_times(start + timedelta(days=i))
                 if t > now + timedelta(minutes=30) and t.isoformat() not in taken]
         assigned = []
+        regular = []
+        for row in todo:  # bonus videos keep their own publish time instead of taking a regular slot
+            br = db.brief_of(row)
+            if br.get("bonus") and br.get("publish_time_et"):
+                t = tz.local(date.fromisoformat(br["date"]), br["publish_time_et"], "America/New_York").astimezone(tz.UTC)
+                if t > now and t.isoformat() not in taken:
+                    db.transition(con, row["id"], "SCHEDULED", "ops", f"bonus queued for {tz.fmt3(t)}", scheduled_at=t.isoformat())
+                    assigned.append(row["id"])
+                    continue
+            regular.append(row)
+        todo = regular
         for row, t in zip(todo, free):
             db.transition(con, row["id"], "SCHEDULED", "ops", f"queued for {tz.fmt3(t)}", scheduled_at=t.isoformat())
             assigned.append(row["id"])

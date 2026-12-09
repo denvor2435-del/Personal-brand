@@ -87,6 +87,9 @@ Run every Thursday for the following Mon-Fri (`/generate-week`). It replaces the
 8. **Search the archive before writing hooks:** `./dnvr archive search <words>`. The importer rejects any hook ≥ 80% similar to one already used.
 9. **Import:** `./dnvr week import --start <monday>` (validates all 5 days, checks weekly totals, writes `content-scripts/week-<monday>/WEEK-PACK.md`, `CUT-EDITING.md`, `OPS-PUBLISHING.md` and `content-scripts/ARCHIVE.md`). Fix every error.
 
+### Bonus videos (outside the 40)
+The founder can ask for extras (e.g. one **hopecore** video a week): `"bonus": true`, slot 9 or above, its own `publish_time_et`. They don't count towards the 20/15/5 or pillar totals. Hopecore = slow cinematic B-roll + voiceover + licensed emotional music, loss first then hope. It must still name the owner's real pains (calls, quotes, invoices, lost evenings) and point at something we can take off their plate; generic "keep going" motivation is still auto-rejected.
+
 ### Rubric v2 (pass 85)
 Pain depth 25 · ICP relevance 20 · hook 15 · seasonal urgency 15 · credibility 10 · commercial purpose 10 · natural delivery 5. Credibility ≤ 7 when the pain point is hypothesis-only.
 Auto-reject (`auto_reject_v2`, all false): generic motivation · targets agency owners · fabricated results · unsupported statistics · repetitive hook · artificial urgency · no specific purpose · a problem we can't solve · chases views over owners.

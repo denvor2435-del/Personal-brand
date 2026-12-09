@@ -536,8 +536,15 @@ class WeeklyEngineTests(unittest.TestCase):
             shutil.copytree(SRC / "content-scripts" / d, TMP / "content-scripts" / d,
                             ignore=shutil.ignore_patterns("*.md"), dirs_exist_ok=True)
         r = week.import_week(date.fromisoformat(WEEK))
-        self.assertEqual(r["imported"], 40, r)
+        self.assertEqual(r["imported"], 41, r)   # 40 + 1 bonus (hopecore)
         self.assertEqual(r["week_errors"], [])
+        self.assertEqual(r["counts"]["bonus"], ["DNVR-20261218-09"])
+        bonus = json.loads((SRC / "content-scripts" / "2026-12-18" / "DNVR-20261218-09.json").read_text())
+        self.assertEqual(week.times_for(bonus)["ET"], "22:00")
+        self.assertEqual(week.times_for(bonus)["UK"], "03:00 (+1d)")
+        # a bonus brief may not take a regular slot
+        bad = dict(bonus, slot=3)
+        self.assertTrue(any("bonus videos use slot" in e for e in briefs.validate_day([bad])[0]))
         self.assertEqual(r["counts"]["funnel"], {"TOFU": 20, "MOFU": 15, "BOFU": 5})
         for f in ("WEEK-PACK.md", "CUT-EDITING.md", "OPS-PUBLISHING.md"):
             self.assertTrue((TMP / "content-scripts" / f"week-{WEEK}" / f).exists())

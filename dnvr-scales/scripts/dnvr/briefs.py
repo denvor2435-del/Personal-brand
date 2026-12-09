@@ -306,6 +306,14 @@ def validate_day(briefs):
     errors = []
     counts = {f: 0 for f in FUNNELS}
     for br in briefs:
+        if br.get("bonus"):
+            if int(br.get("slot", 0)) <= b["posting"]["videos_per_day"]:
+                errors.append(f"{br.get('video_id')}: bonus videos use slot {b['posting']['videos_per_day'] + 1} or above")
+            if not re.fullmatch(r"\d{2}:\d{2}", str(br.get("publish_time_et", ""))):
+                errors.append(f"{br.get('video_id')}: bonus videos need their own publish_time_et")
+    bonus = [br for br in briefs if br.get("bonus")]
+    briefs = [br for br in briefs if not br.get("bonus")]
+    for br in briefs:
         counts[br.get("funnel_stage")] = counts.get(br.get("funnel_stage"), 0) + 1
     for f, n in want.items():
         if counts.get(f, 0) != n:
@@ -316,6 +324,8 @@ def validate_day(briefs):
     titles = [br.get("title", "").strip().lower() for br in briefs]
     if len(set(titles)) != len(titles):
         errors.append("duplicate titles in the day")
+    if bonus:
+        counts["bonus"] = len(bonus)
     return errors, counts
 
 

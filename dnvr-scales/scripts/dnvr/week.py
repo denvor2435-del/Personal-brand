@@ -41,6 +41,16 @@ def slot_times(d: date):
     return out
 
 
+def times_for(b):
+    """Publish times for a brief: its slot's times, or its own publish_time_et for bonus videos."""
+    d = date.fromisoformat(b["date"])
+    st = slot_times(d)
+    if not b.get("bonus") and int(b["slot"]) in st:
+        return st[int(b["slot"])]
+    et = tz.local(d, b["publish_time_et"], "America/New_York")
+    return {z: et.astimezone(ZoneInfo(name)).strftime("%H:%M") + ("" if et.astimezone(ZoneInfo(name)).date() == d else " (+1d)") for z, name in US_ZONES}
+
+
 def plan(start: date):
     st = strategy()
     wp = st["weekly_production"]
@@ -64,6 +74,8 @@ def check_week(items):
     st = strategy()
     wp = st["weekly_production"]
     errors, warnings = [], []
+    bonus = [b for b in items if b.get("bonus")]
+    items = [b for b in items if not b.get("bonus")]
     if len(items) != wp["videos_per_week"]:
         errors.append(f"week has {len(items)} briefs, need {wp['videos_per_week']}")
     fc = Counter(b.get("funnel_stage") for b in items)
@@ -86,7 +98,7 @@ def check_week(items):
     hooks = [briefs._norm_hook((b.get("hook") or {}).get("spoken")) for b in items]
     if len(set(hooks)) != len(hooks):
         errors.append("duplicate hooks in the week")
-    return errors, warnings, {"funnel": dict(fc), "pillars": dict(pc), "styles": dict(styles),
+    return errors, warnings, {"funnel": dict(fc), "pillars": dict(pc), "styles": dict(styles), "bonus": [b["video_id"] for b in bonus],
                               "segments": dict(Counter(b.get("segment") for b in items))}
 
 
@@ -105,7 +117,7 @@ def import_week(start: date, actor="viral"):
 
 
 def short_id(b):
-    return date.fromisoformat(b["date"]).strftime("%a") + "-" + f"{int(b['slot']):02d}"
+    return date.fromisoformat(b["date"]).strftime("%a") + "-" + f"{int(b['slot']):02d}" + (" BONUS" if b.get("bonus") else "")
 
 
 def _seg(segs, k):
@@ -138,11 +150,12 @@ def write_packs(start: date, items=None):
         rec.setdefault(b["recording_date"], []).append(b)
 
     def when(b):
-        t = slot_times(date.fromisoformat(b["date"]))[int(b["slot"])]
+        t = times_for(b)
         return f"{t['ET']} ET · {t['CT']} CT · {t['PT']} PT · {t['UK']} UK"
 
     # 1. Week pack for the founder (iPad)
-    L = [f"# Week pack · {monday(start).strftime('%d %b %Y')} · 40 scripts", "",
+    nb = sum(1 for b in items if b.get("bonus"))
+    L = [f"# Week pack · {monday(start).strftime('%d %b %Y')} · {len(items) - nb} scripts" + (f" + {nb} bonus" if nb else ""), "",
          "Audience: owners of US service businesses (home services, cleaning, auto). Each video: one trade, one loss, one action.",
          "**Your freedom:** the first line (PROBLEM) and the last line (ACTION) are fixed. Say everything in between your own way: same point, no new numbers or claims. Add humour where it fits.", "",
          "## Recording plan"]
@@ -159,7 +172,7 @@ def write_packs(start: date, items=None):
     L += ["", "## The week at a glance", "", "| Day | # | Funnel | Window | Publish | Trade | Format | Pillar | Hook | QC |", "|---|---|---|---|---|---|---|---|---|---|"]
     for d, bs in by_day.items():
         for b in bs:
-            t = slot_times(date.fromisoformat(b["date"]))[int(b["slot"])]
+            t = times_for(b)
             L.append(f"| {date.fromisoformat(d).strftime('%a')} | {b['slot']} | {b['funnel_stage']} | {b['publish_window']} | {t['ET']} ET | {_seg(segs, b['segment'])} | {b['delivery_style']} | {_svc(st, b['service'])} | {b['hook']['spoken']} | {b['qc']['total']} |")
     before = [b for b in items if b.get("requires")]
     if before:
@@ -203,7 +216,7 @@ def write_packs(start: date, items=None):
          "Posting windows are hypotheses (`intelligence/DAILY_ROUTINE.md`); log owner DMs per slot.", "",
          "| Publish (ET) | CT | PT | UK | Video | Funnel | Window | Trade | Pillar | CTA |", "|---|---|---|---|---|---|---|---|---|---|"]
     for b in sorted(items, key=lambda b: (b["date"], b["slot"])):
-        t = slot_times(date.fromisoformat(b["date"]))[int(b["slot"])]
+        t = times_for(b)
         O.append(f"| {date.fromisoformat(b['date']).strftime('%a %d')} {t['ET']} | {t['CT']} | {t['PT']} | {t['UK']} | `{b['video_id']}` | {b['funnel_stage']} | {b['publish_window']} | {b['segment']} | {b['service']} | {b['cta']} |")
     p3 = wd / "OPS-PUBLISHING.md"
     p3.write_text("\n".join(O) + "\n", encoding="utf-8")

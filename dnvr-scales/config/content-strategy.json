@@ -323,7 +323,8 @@
     "objection-response": "Start from a buyer's objection and answer it honestly.",
     "owner-checklist": "Give the owner a short check they can do today.",
     "build-in-public": "Show something you're genuinely building or testing this week. Only film it if it really happened.",
-    "customer-journey": "Follow a customer from search to call/quote and show where they drop off."
+    "customer-journey": "Follow a customer from search to call/quote and show where they drop off.",
+    "hopecore": "Bonus format: slow cinematic B-roll, voiceover, emotional music, loss first then hope. Must name the owner's real pains (calls, quotes, invoices, evenings); generic motivation is still auto-rejected."
   },
   "creative_freedom": "Scripts are word for word so the founder never has to think, but only the hook and the action line are fixed. Everything in between can be said in his own words and personality, as long as the loss, cause and urgency stay the same and no new numbers or claims are added.",
   "quality_rubrics": {
@@ -456,7 +457,8 @@
     "financial-calculation": "whiteboard",
     "build-in-public": "founder-documentary",
     "_default": "talking-head",
-    "_bofu_default": "direct-response"
+    "_bofu_default": "direct-response",
+    "hopecore": "text-over-broll"
   },
   "authority_without_testimonials": [
     "Live website audits of public sites (no revenue claims about them)",

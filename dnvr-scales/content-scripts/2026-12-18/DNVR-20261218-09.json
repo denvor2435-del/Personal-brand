@@ -1,0 +1,149 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261218-09",
+ "date": "2026-12-18",
+ "slot": 9,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "22:00",
+ "publish_window": "before-bed",
+ "awareness_level": "problem-aware",
+ "segment": "home-services",
+ "delivery_style": "hopecore",
+ "delivery_notes": "Voiceover only. Slow and low, close to the mic, like you're talking to one tired owner at midnight. Leave a breath between lines for the music. The turn to hope is 'It isn't normal.' Don't perform it. Keep it under 45 seconds: if your take runs long, shorten the pauses, not the words.",
+ "niche": "us-home-services",
+ "target_audience": "Owner-operator of a US service business (2-15 staff) who still answers the phone, writes the quotes and does the invoices at night.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-owner-burnout",
+  "pain_point": "Running everything, never off, burning out.",
+  "root_cause": "The owner is every role: sales, service, admin, phones.",
+  "financial_consequence": "Mistakes and missed opportunities when exhausted.",
+  "operational_consequence": "Business stops when the owner stops.",
+  "personal_consequence": "Burnout; strain at home.",
+  "seasonal_urgency": "Christmas week: the evenings owners lose to the phone and admin are the ones they notice most."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-owner-burnout",
+   "summary": "Walmart Business survey of 500 small business owners: 62% experienced burnout at least once a month.",
+   "level": "search_snippet",
+   "url": "https://21hats.substack.com/p/business-owners-say-theyre-burning"
+  },
+  {
+   "pain_point_id": "PP-owner-burnout",
+   "summary": "Burnout data is for small business owners generally, not trades specifically.",
+   "level": "unverified",
+   "source": "founder reasoning, test on calls"
+  },
+  {
+   "pain_point_id": "PP-owner-burnout",
+   "summary": "Swept State of Janitorial Business: about 71% of owners say they don't have enough time.",
+   "level": "search_snippet",
+   "url": "https://learn.sweptworks.com/state-of-janitorial-business"
+  }
+ ],
+ "psychological_shift": "From 'this is just what owning a business costs' to 'I can hand some of it off, starting with one job'.",
+ "format": "text-over-broll",
+ "title": "You didn't start this to miss every dinner",
+ "hook": {
+  "spoken": "You didn't start your own business to miss every dinner answering the phone.",
+  "on_screen_text": "you didn't start this to miss every dinner",
+  "visual_hook": "Night. A phone lighting up face-up on a kitchen table next to a cold plate of dinner. Slow push in."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "You didn't start your own business to miss every dinner answering the phone."
+  },
+  {
+   "section": "loss",
+   "line": "Invoices at the kitchen table at eleven. A missed call you'll never get back. Saturdays gone on quotes nobody answers. And somewhere along the way, you started calling that normal."
+  },
+  {
+   "section": "cause",
+   "line": "It isn't normal. You're doing every job in the business. The one you love, and five you never signed up for."
+  },
+  {
+   "section": "urgency",
+   "line": "Christmas is next week. Don't spend another one with half your head still at work."
+  },
+  {
+   "section": "action",
+   "line": "So here's your sign. Pick one job you shouldn't be doing, and hand it off before the new year. You built something real. Let it give you your life back."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "you didn't start this to miss every dinner"
+  },
+  {
+   "section": "loss",
+   "text": "11pm invoices. the call you missed. saturdays on quotes."
+  },
+  {
+   "section": "cause",
+   "text": "doing every job. loving one."
+  },
+  {
+   "section": "action",
+   "text": "this is your sign. hand one job off."
+  }
+ ],
+ "broll": [
+  "Your own footage: phone lighting up on a kitchen table at night next to a plate (your own phone, no names on screen)",
+  "Your own footage: kitchen table at night, laptop and paperwork (blank or blurred, no real customer details)",
+  "Licensed stock: a work van at dawn, frost on the windscreen",
+  "Licensed stock: tradesperson's hands, boots, toolbox being closed at the end of a day",
+  "Licensed stock: empty chair at a family dinner table, warm light",
+  "Your own footage: sunrise from a car or window (end shot)"
+ ],
+ "recording_instructions": "Voiceover: record on Sun 13 Dec in a quiet room (wardrobe or under a duvet works), phone 15 cm from your mouth, voice memo app, three full takes; it takes ~10 minutes. B-roll: film your own shots on your phone during the week (kitchen table at night, sunrise on the way to work), 5-10 seconds each, steady, slow movement. Stock shots come from a licensed library. No real customers, kids or names on screen.",
+ "editing_instructions": "text-over-broll template, hopecore treatment: slow cuts (2-3s per shot), warm grade with light film grain, soft lowercase centred text instead of the usual bold captions, licensed emotional piano/ambient track low under the voice, swelling at 'So here's your sign', end on the sunrise shot. Loss section cooler grade, hope section warmer. No logo until the end card.",
+ "estimated_duration_s": 45,
+ "caption": "For the owner reading this at 11pm with the invoices still open. You didn't build it to lose every evening to it. Pick one job to hand off before the new year. Save this for the night you need it.",
+ "hashtags": [
+  "#hopecore",
+  "#smallbusinessowner",
+  "#homeservices",
+  "#contractor",
+  "#smallbusiness"
+ ],
+ "cta": "Save this for the night you need it, and send it to an owner who does",
+ "end_card_text": "hand one job off",
+ "business_outcome": "Emotional reach and saves/shares among overworked owners; frames handing off the phone and admin (AI receptionist, follow-up automation) as relief, not a pitch.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Not generic motivation: every line is an owner-operator's real load (answering the phone at dinner, invoices at night, missed calls, Saturday quotes, doing every job) from PP-owner-burnout, and it points to handing off a job we can take over.",
+  "notes": "Bonus hopecore video requested by the founder. Reference TikToks could not be opened (tiktok.com blocked here), so the style is from the genre, not copied from them.",
+  "total": 87
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Hopecore genre (slow cinematic B-roll, voiceover, loss then hope). Founder's 4 TikTok references could not be opened here; nothing copied."
+ },
+ "bonus": true,
+ "requires": "A licensed emotional music track added to editing-assets/music/licenses.json, and licensed stock for the van/tradesperson/dinner-table shots."
+}

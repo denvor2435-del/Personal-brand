@@ -136,3 +136,18 @@ Snow-removal sources from 2026-12-08 are listed per pain point in `PAIN_POINT_DA
 - roofing seasonality ice dams spring storms
 
 Fetch attempts (2026-12-09): 10 forum/blog pages via the web-fetch agent, all failed (host not allowed by the network policy).
+
+## Added 2026-12-09 (weekly engine: cleaners, auto, holiday closures)
+All search-snippet level unless stated; pages not read in full (the network policy blocks many hosts here).
+- [Marchex: up to 21% of auto service calls go unanswered (2019 report)](https://www.marchex.com/up-to-21-percent-of-automotive-service-customer-calls-go-unanswered-creating-significant-revenue-leakage/): holds over 2 min → hang-ups +40%; 68% of callers who didn't get through didn't call back. Dated: say "a 2019 study".
+- [Ratchet+Wrench on CallRevu's mid-2026 benchmark](https://www.ratchetandwrench.com/news/researchreports/article/55396841/callrevu-releases-mid-year-2026-benchmark-report-3-takeaways-for-auto-shop-owners-can-take-to-reduce-hangups-and-increase-revenue)
+- [Mitchell 1 ShopConnection: bringing back lost customers](https://mitchell1.com/shopconnection/bringing-back-lost-customers): the "still in the area?" call.
+- [Kenect: getting lapsed service customers back](https://www.kenect.com/blog/how-to-get-lapsed-service-customers-back-this-week)
+- [Shop Owner Weekly: your best customers are leaving](https://buttondown.com/shopownerweekly/archive/your-best-customers-are-leaving-they-just-havent/)
+- [ServiceTitan: call trends in the trades](https://www.servicetitan.com/guides/call-trends-in-the-trades): ~10.7–12.1% of calls after hours.
+- [Stacker: seasonal search shifts in home services](https://stacker.com/stories/small-business/seasonal-search-shifts-home-services-demand-what-spikes-when-and-how-stay): furnace repair searches up in January (reported +137%); roof leak searches Nov–Jan.
+- [Jobber Home Service Economic Report, November 2026](https://www.getjobber.com/home-service-reports/november-2026): Q4 pattern, December rebound.
+- [Simpro: how to run a successful electrical business](https://www.simprogroup.com/blog/how-to-run-a-successful-electrical-business)
+- [Cleanfax carpet and floor survey](https://cleanfax.com/2025-carpet-floor-survey/): retention rated most important (~89%, 2019 figure via snippet).
+- [ZenMaid: keep cleaning clients for life](https://www.zenmaid.com/magazine/keep-cleaning-business-clients-for-life/): 2–5% monthly churn typical.
+- [Swept: state of the janitorial business](https://learn.sweptworks.com/state-of-janitorial-business): ~71% of owners short on time.

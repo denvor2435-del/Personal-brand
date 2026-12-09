@@ -1,0 +1,128 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261216-05",
+ "date": "2026-12-16",
+ "slot": 5,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "15:00",
+ "publish_window": "afternoon",
+ "awareness_level": "unaware",
+ "segment": "cleaning",
+ "delivery_style": "direct-to-camera",
+ "delivery_notes": "Say this as a genuine 'huh, I hadn't thought of that'.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential cleaning company (2-15 cleaners) with recurring clients.",
+ "service": "quote-follow-up",
+ "pain": {
+  "pain_point_id": "PP-quote-lost-in-email",
+  "pain_point": "Emailed quotes sit unread in spam or promotions folders.",
+  "root_cause": "Quotes go by email only, with no text to confirm they arrived.",
+  "financial_consequence": "Silence read as 'no' when the customer never saw it.",
+  "operational_consequence": "Owner chases nothing and assumes price was wrong.",
+  "personal_consequence": "Self-doubt about pricing.",
+  "seasonal_urgency": "Year-end budgets and new-year cleaning bookings are being decided now."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-quote-lost-in-email",
+   "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+   "level": "unverified",
+   "source": "hypothesis"
+  }
+ ],
+ "psychological_shift": "From 'they ghosted me' to 'they might not have seen it'.",
+ "format": "talking-head",
+ "title": "Your quote might be in their spam folder",
+ "hook": {
+  "spoken": "That cleaning quote you emailed might be sitting in their spam folder.",
+  "on_screen_text": "Your quote might be in spam",
+  "visual_hook": "You open a 'Promotions' tab on your iPad and point."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "That cleaning quote you emailed might be sitting in their spam folder."
+  },
+  {
+   "section": "loss",
+   "line": "You think they ghosted you. They might never have seen it. And you'll never chase a quote you think was a no."
+  },
+  {
+   "section": "cause",
+   "line": "Quotes from a new email address often land in promotions or spam. Email alone isn't enough."
+  },
+  {
+   "section": "urgency",
+   "line": "People are booking cleans before the holidays now. A quote they never saw can't win the job."
+  },
+  {
+   "section": "action",
+   "line": "So text everyone you emailed a quote to this month: 'Just checking my quote came through?'"
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Your quote might be in spam"
+  },
+  {
+   "section": "loss",
+   "text": "Not ghosted. Never seen."
+  },
+  {
+   "section": "cause",
+   "text": "Email alone isn't enough"
+  },
+  {
+   "section": "action",
+   "text": "Text: 'Did my quote come through?'"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone screen with missed calls (your own phone, no real names)"
+ ],
+ "recording_instructions": "Tripod at eye level, mid-shot, window light in front. Talk to one owner, not 'guys'. Natural pace.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 32,
+ "caption": "They might not have ghosted you. They might never have seen it. Text everyone you quoted this month.",
+ "hashtags": [
+  "#cleaningbusiness",
+  "#housecleaning",
+  "#cleaningcompany",
+  "#smallbusiness"
+ ],
+ "cta": "Send the texts today, then check the profile",
+ "end_card_text": "Did it come through?",
+ "business_outcome": "Cleaning owners texting quotes; positions quote follow-up automation.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 20,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 6,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 86,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential cleaning company: the emailed quotes sit unread in spam or promotions folders"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

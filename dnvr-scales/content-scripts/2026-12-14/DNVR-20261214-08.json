@@ -1,0 +1,136 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261214-08",
+ "date": "2026-12-14",
+ "slot": 8,
+ "funnel_stage": "BOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "21:00",
+ "publish_window": "before-bed",
+ "awareness_level": "solution-aware",
+ "segment": "plumbing",
+ "delivery_style": "system-demonstration",
+ "delivery_notes": "Show, don't sell. Keep the demo real-time; no speeding up.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential plumbing company (1-10 plumbers) that takes emergency calls.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-missed-calls-on-the-job",
+  "pain_point": "Missing calls while on a job.",
+  "root_cause": "The owner is the technician, the salesperson and the receptionist; you can't answer from under a sink or on a roof.",
+  "financial_consequence": "Each missed call can be a whole job, plus every repeat job that customer would have given you.",
+  "operational_consequence": "Evenings spent returning voicemails to people who already hired someone.",
+  "personal_consequence": "Constant guilt and phone anxiety; never fully present on the job or at home.",
+  "seasonal_urgency": "Calls cluster in the hours you're busiest; the next busy day is never far away."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-missed-calls-on-the-job",
+   "summary": "Plumbing & Mechanical (citing Invoca): 27% of calls to home service businesses go unanswered; most of those callers then call the next contractor.",
+   "level": "search_snippet",
+   "url": "https://www.pmmag.com/articles/107694-the-hidden-cost-of-missed-calls-for-plumbers"
+  },
+  {
+   "pain_point_id": "PP-missed-calls-on-the-job",
+   "summary": "Search summary: CallRail's Jan 2025 small-business benchmark put home-services missed calls at 14%; definitions differ from Invoca's 27%.",
+   "level": "search_snippet",
+   "url": "https://www.signpost.com/blog/how-much-revenue-do-home-services-businesses-lose-from-missed-calls"
+  }
+ ],
+ "psychological_shift": "From 'I'll call them back' to 'they're already texting me the job'.",
+ "format": "screen-tutorial",
+ "title": "Demo: what your caller sees when you miss the call",
+ "hook": {
+  "spoken": "Watch what happens when a plumber misses a call with this switched on.",
+  "on_screen_text": "DEMO: missed call → instant text",
+  "visual_hook": "Two phones on the table: one rings, you let it ring out, the other lights up with a text."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Watch what happens when a plumber misses a call with this switched on."
+  },
+  {
+   "section": "loss",
+   "line": "This is a demo on my own number. I don't answer. Within seconds, the caller gets a text: 'Sorry I missed you, on a job. What do you need help with?' They reply, and you've got the job details before you've even put the tools down."
+  },
+  {
+   "section": "cause",
+   "line": "Without it, that caller is ringing the next plumber while you're under a sink."
+  },
+  {
+   "section": "urgency",
+   "line": "Frozen-pipe season means more calls while you're on jobs. Every unanswered one is someone else's job."
+  },
+  {
+   "section": "action",
+   "line": "If you want to see it on a call, DM me 'DEMO' and I'll show you how it would work for your business."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "DEMO: missed call → instant text"
+  },
+  {
+   "section": "loss",
+   "text": "Caller replies with the job details"
+  },
+  {
+   "section": "cause",
+   "text": "Without it: they ring the next plumber"
+  },
+  {
+   "section": "action",
+   "text": "DM 'DEMO'"
+  }
+ ],
+ "broll": [
+  "Second phone filming the text arriving",
+  "Zoom on the auto-text on screen"
+ ],
+ "recording_instructions": "Screen-record the demo on your own number and your own phone only. Say 'this is a demo on my own number' on camera. Face-cam for the hook and action.",
+ "editing_instructions": "screen-tutorial template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 43,
+ "caption": "This is a demo on my own number: miss a call, the caller gets a text in seconds. DM 'DEMO' and I'll show you how it would work for your business.",
+ "hashtags": [
+  "#plumbing",
+  "#plumber",
+  "#plumbingbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "DM 'DEMO'",
+ "end_card_text": "DM 'DEMO'",
+ "business_outcome": "DEMO DMs from plumbers; books AI receptionist / missed-call recovery calls.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 18,
+   "hook": 13,
+   "seasonal_urgency": 13,
+   "credibility": 9,
+   "commercial_purpose": 10,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential plumbing company: the missing calls while on a job"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Missed-call text-back working on YOUR OWN number (GoHighLevel or similar) before filming. Never show a client's number."
+}

@@ -1,0 +1,140 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261215-03",
+ "date": "2026-12-15",
+ "slot": 3,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "11:00",
+ "publish_window": "mid-morning",
+ "awareness_level": "problem-aware",
+ "segment": "cleaning",
+ "delivery_style": "humorous-skit",
+ "delivery_notes": "Make the glove fumble genuinely clumsy. Then drop the joke for the last line.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential cleaning company (2-15 cleaners) with recurring clients.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-missed-calls-on-the-job",
+  "pain_point": "Missing calls while on a job.",
+  "root_cause": "The owner is the technician, the salesperson and the receptionist; you can't answer from under a sink or on a roof.",
+  "financial_consequence": "Each missed call can be a whole job, plus every repeat job that customer would have given you.",
+  "operational_consequence": "Evenings spent returning voicemails to people who already hired someone.",
+  "personal_consequence": "Constant guilt and phone anxiety; never fully present on the job or at home.",
+  "seasonal_urgency": "Calls cluster in the hours you're busiest; the next busy day is never far away."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-missed-calls-on-the-job",
+   "summary": "Plumbing & Mechanical (citing Invoca): 27% of calls to home service businesses go unanswered; most of those callers then call the next contractor.",
+   "level": "search_snippet",
+   "url": "https://www.pmmag.com/articles/107694-the-hidden-cost-of-missed-calls-for-plumbers"
+  },
+  {
+   "pain_point_id": "PP-missed-calls-on-the-job",
+   "summary": "Search summary: CallRail's Jan 2025 small-business benchmark put home-services missed calls at 14%; definitions differ from Invoca's 27%.",
+   "level": "search_snippet",
+   "url": "https://www.signpost.com/blog/how-much-revenue-do-home-services-businesses-lose-from-missed-calls"
+  }
+ ],
+ "psychological_shift": "From 'it's funny' to 'that was actually a client'.",
+ "format": "talking-head",
+ "title": "Answering the phone in rubber gloves",
+ "hook": {
+  "spoken": "Ever tried answering your business phone in rubber gloves?",
+  "on_screen_text": "Business phone vs rubber gloves",
+  "visual_hook": "You, in yellow rubber gloves, failing to swipe to answer a ringing phone."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Ever tried answering your business phone in rubber gloves?"
+  },
+  {
+   "section": "loss",
+   "line": "Swipe. Nothing. Swipe again. It's gone. That was a new client asking for a weekly clean, and they've just booked the next company."
+  },
+  {
+   "section": "cause",
+   "line": "When you're cleaning, you can't answer. And most callers won't leave a message."
+  },
+  {
+   "section": "urgency",
+   "line": "January is when people book new-year deep cleans and new recurring slots."
+  },
+  {
+   "section": "action",
+   "line": "So keep a tally this week of every call you miss mid-clean. If it's more than a couple, you need something answering for you."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Business phone vs rubber gloves"
+  },
+  {
+   "section": "loss",
+   "text": "Missed call = next cleaning company"
+  },
+  {
+   "section": "cause",
+   "text": "Hands full = phone ignored"
+  },
+  {
+   "section": "action",
+   "text": "Tally your missed calls this week"
+  }
+ ],
+ "broll": [
+  "Yellow rubber gloves on a counter",
+  "Phone ringing on a kitchen worktop"
+ ],
+ "recording_instructions": "Play both roles; change one prop per character. Film each character's lines as separate clips, then face-cam for the lesson and action.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 31,
+ "caption": "Your hands are full. Your phone still rings. Tally the calls you miss mid-clean this week.",
+ "hashtags": [
+  "#cleaningbusiness",
+  "#housecleaning",
+  "#cleaningcompany",
+  "#smallbusiness"
+ ],
+ "cta": "Tag a cleaner who's done this",
+ "end_card_text": "Tally the missed calls",
+ "business_outcome": "Cleaning owners noticing missed calls; opens AI receptionist for cleaners.",
+ "claims": [
+  {
+   "claim": "People book new-year deep cleans and recurring slots in January",
+   "source": "Founder hypothesis from seasonal patterns; ZenMaid on recurring client churn (2-5% a month). Stated as general seasonal timing, no number"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 15,
+   "seasonal_urgency": 12,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential cleaning company: the missing calls while on a job"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

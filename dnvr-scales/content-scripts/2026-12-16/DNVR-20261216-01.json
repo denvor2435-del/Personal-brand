@@ -1,0 +1,144 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261216-01",
+ "date": "2026-12-16",
+ "slot": 1,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "07:00",
+ "publish_window": "morning",
+ "awareness_level": "problem-aware",
+ "segment": "home-services",
+ "delivery_style": "whiteboard-breakdown",
+ "delivery_notes": "Draw slowly, talk while drawing.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a US home service business (2-15 staff) who still answers the phone and does the estimates.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-feast-or-famine",
+  "pain_point": "Busy months then dead months.",
+  "root_cause": "Marketing stops when the owner is busy, so the pipeline empties for the following month.",
+  "financial_consequence": "Uneven cash flow; payroll pressure in slow months.",
+  "operational_consequence": "Over-hiring then laying off; burnout in peaks.",
+  "personal_consequence": "Constant stress about the next month.",
+  "seasonal_urgency": "Seasonality is the top cited growth limit for service pros (secondhand Jobber figure)."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-feast-or-famine",
+   "summary": "Secondhand summary of Jobber research: 34% of service pros cite weather/seasonality as a top growth limit, 28% rising competition, 20% margin pressure.",
+   "level": "search_snippet",
+   "url": "https://hookagency.com/blog/home-service-company-challenges-faq/"
+  },
+  {
+   "pain_point_id": "PP-feast-or-famine",
+   "summary": "Field-service guide: the gap between lowest monthly cash and payroll/fixed costs is the reserve needed; recurring service agreements smooth it; frozen-pipe callouts rise in January.",
+   "level": "search_snippet",
+   "url": "https://fieldmotion.com/blog/seasonal-cash-flow-field-service/"
+  }
+ ],
+ "psychological_shift": "From 'I market when I need work' to 'I market before I need work'.",
+ "format": "whiteboard",
+ "title": "Market only when slow? Here's the problem",
+ "hook": {
+  "spoken": "If you only market when it's slow, you'll always be slow at the same time.",
+  "on_screen_text": "Market only when slow = always slow",
+  "visual_hook": "You draw a wave on the board: busy, quiet, busy, quiet."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "If you only market when it's slow, you'll always be slow at the same time."
+  },
+  {
+   "section": "loss",
+   "line": "That's the feast-and-famine cycle. Busy months, no marketing. Quiet months, panic marketing that lands too late."
+  },
+  {
+   "section": "cause",
+   "line": "Calls from marketing take weeks to show up. So the gap is already baked in."
+  },
+  {
+   "section": "urgency",
+   "line": "For most trades, January and February are the quiet ones. That marketing needed to start now."
+  },
+  {
+   "section": "action",
+   "line": "So find your slowest month last year, count back six weeks, and put that date in your calendar."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Market only when slow = always slow"
+  },
+  {
+   "section": "loss",
+   "text": "Feast and famine"
+  },
+  {
+   "section": "cause",
+   "text": "Marketing takes weeks to land"
+  },
+  {
+   "section": "action",
+   "text": "Slowest month minus 6 weeks"
+  }
+ ],
+ "broll": [
+  "Close-up of the marker writing each point"
+ ],
+ "recording_instructions": "Whiteboard or A3 paper on a wall; write no more than three words per point. Film wide enough to see the board and your face.",
+ "editing_instructions": "whiteboard template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 31,
+ "caption": "Your slow month is booked, or not, six weeks earlier. Find your slowest month and count back. That's when marketing starts.",
+ "hashtags": [
+  "#homeservices",
+  "#smallbusinessowner",
+  "#contractor",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and mark the date in your calendar",
+ "end_card_text": "Count back six weeks",
+ "business_outcome": "Owners planning ahead; primes steady lead generation.",
+ "claims": [
+  {
+   "claim": "January and February are quiet for many trades",
+   "source": "Jobber seasonal patterns; Jobber research: 34% cite weather/seasonality as a top growth limit (secondhand)"
+  },
+  {
+   "claim": "Six weeks lead time",
+   "source": "Rule of thumb from the founder, said as advice, not a statistic"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a us home service business: the busy months then dead months"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Whiteboard or A3 paper and marker."
+}

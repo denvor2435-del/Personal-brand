@@ -1,0 +1,145 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261214-04",
+ "date": "2026-12-14",
+ "slot": 4,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "12:30",
+ "publish_window": "lunch",
+ "awareness_level": "problem-aware",
+ "segment": "hvac",
+ "delivery_style": "financial-calculation",
+ "delivery_notes": "Do the maths slowly; let them follow along.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential HVAC company (2-15 techs) in a cold-winter market.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-paid-leads-unanswered",
+  "pain_point": "Paying for ads or listings, then missing the calls they generate.",
+  "root_cause": "Ads keep running while the owner is plowing; no one catches the calls.",
+  "financial_consequence": "Paying for the lead, then losing it to a competitor.",
+  "operational_consequence": "Ad budget looks like it 'doesn't work'.",
+  "personal_consequence": "Distrust of marketing; stops investing.",
+  "seasonal_urgency": "Storm-day searches and calls spike while the owner is busiest."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-paid-leads-unanswered",
+   "summary": "Ads vendor: homeowners search on phones right after a storm; top results get the jobs.",
+   "level": "search_snippet",
+   "url": "https://99calls.com/learn/snow-removal-google-ads"
+  },
+  {
+   "pain_point_id": "PP-paid-leads-unanswered",
+   "summary": "Jobber: respond to calls and form submissions within minutes; speed wins time-sensitive snow jobs.",
+   "level": "search_snippet",
+   "url": "https://www.getjobber.com/academy/snow-removal/snow-removal-ads/"
+  }
+ ],
+ "psychological_shift": "From 'my ads are expensive' to 'my unanswered calls are expensive'.",
+ "format": "whiteboard",
+ "title": "Missed calls double your cost per lead",
+ "hook": {
+  "spoken": "Miss a quarter of your ad calls and every answered call costs a third more.",
+  "on_screen_text": "Missing ad calls makes every lead dearer",
+  "visual_hook": "You write '$2,000 ÷ 40' on a board, then cross out 40 and write 30."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Miss a quarter of your ad calls and every answered call costs a third more."
+  },
+  {
+   "section": "loss",
+   "line": "Say you spend two thousand dollars a month on ads and get forty calls. That's fifty dollars a call. Miss ten of them and you're paying about sixty-seven dollars for each one you actually answer."
+  },
+  {
+   "section": "cause",
+   "line": "The ads did their job. The phone didn't get picked up. And the report still says forty calls."
+  },
+  {
+   "section": "urgency",
+   "line": "Winter no-heat calls come in bursts. The busiest day is when the most paid calls go unanswered."
+  },
+  {
+   "section": "action",
+   "line": "So pull last month's call log and count the ad calls you missed. Then work out what each answered call really cost."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Missing ad calls makes every lead dearer"
+  },
+  {
+   "section": "loss",
+   "text": "Example: $2,000 ÷ 30 answered ≈ $67"
+  },
+  {
+   "section": "cause",
+   "text": "The ad worked. The phone didn't."
+  },
+  {
+   "section": "action",
+   "text": "Count missed ad calls from last month"
+  }
+ ],
+ "broll": [
+  "Close-up of the numbers being written",
+  "Calculator app on your iPad"
+ ],
+ "recording_instructions": "Write the numbers on A3 paper or a whiteboard as you say them (film over your shoulder). Face-cam for the problem and action lines.",
+ "editing_instructions": "whiteboard template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 41,
+ "caption": "Your cost per lead isn't what the ad platform says. It's what you paid per call you actually answered. Work it out from last month's log.",
+ "hashtags": [
+  "#hvac",
+  "#hvaclife",
+  "#hvacbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Check your call log, then visit the profile for the next step",
+ "end_card_text": "Cost per ANSWERED call",
+ "business_outcome": "HVAC owners measuring missed paid calls; bridges lead gen and AI receptionist.",
+ "claims": [
+  {
+   "claim": "$2,000 a month, 40 calls, 10 missed = about $67 per answered call",
+   "source": "Hypothetical example, said with 'say' on camera and 'Example' on screen",
+   "hypothetical": true
+  },
+  {
+   "claim": "Around a quarter of calls to home service businesses go unanswered",
+   "source": "Invoca via Plumbing & Mechanical (27%); CallRail benchmark puts it at 14%. Not spoken as a stat; the hook is a conditional"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 23,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential hvac company: the paying for ads or listings, then missing the calls they generate"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

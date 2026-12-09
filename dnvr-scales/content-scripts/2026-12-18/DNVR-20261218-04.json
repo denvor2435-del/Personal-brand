@@ -1,0 +1,141 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261218-04",
+ "date": "2026-12-18",
+ "slot": 4,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "12:30",
+ "publish_window": "lunch",
+ "awareness_level": "problem-aware",
+ "segment": "garage-floor-coating",
+ "delivery_style": "financial-calculation",
+ "delivery_notes": "Write the sum while talking.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a garage floor coating / epoxy company doing in-home estimates.",
+ "service": "quote-follow-up",
+ "pain": {
+  "pain_point_id": "PP-estimate-drive-time-wasted",
+  "pain_point": "Driving out to estimates for people who were never going to buy.",
+  "root_cause": "No pre-qualification by phone or online before the visit.",
+  "financial_consequence": "Unpaid hours and fuel every week.",
+  "operational_consequence": "Evenings and weekends lost to estimates.",
+  "personal_consequence": "Exhausted; time away from family.",
+  "seasonal_urgency": "Spring estimate season is the busiest."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-estimate-drive-time-wasted",
+   "summary": "ContractorTalk: contractors charge a small, credited estimate fee or pre-qualify by phone to screen out tyre-kickers. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.contractortalk.com/threads/charging-for-estimates.74657/"
+  },
+  {
+   "pain_point_id": "PP-estimate-drive-time-wasted",
+   "summary": "LawnSite 'Price shoppers= annoying': stating a minimum price on the first call makes price shoppers decide quickly. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.lawnsite.com/threads/price-shoppers-annoying.39136/"
+  }
+ ],
+ "psychological_shift": "From 'some people just don't reply' to 'I don't follow up'.",
+ "format": "whiteboard",
+ "title": "Twelve hours on estimates nobody replied to",
+ "hook": {
+  "spoken": "Six silent estimates is twelve hours of your week gone.",
+  "on_screen_text": "6 silent estimates = 12 hours",
+  "visual_hook": "You write '6 × 2 hrs = 12 hrs' on the board."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Six silent estimates is twelve hours of your week gone."
+  },
+  {
+   "section": "loss",
+   "line": "Say each in-home estimate takes two hours with the drive. Six people don't reply. That's twelve hours, a day and a half, for nothing."
+  },
+  {
+   "section": "cause",
+   "line": "The estimate isn't the problem. Nobody hears from you after it."
+  },
+  {
+   "section": "urgency",
+   "line": "Garage projects get decided before spring. Your quote's competing right now."
+  },
+  {
+   "section": "action",
+   "line": "So send one message two days after every estimate: 'Any questions on the quote? Happy to go through colour options.' Every time."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "6 silent estimates = 12 hours"
+  },
+  {
+   "section": "loss",
+   "text": "Example: 6 × 2 hrs"
+  },
+  {
+   "section": "cause",
+   "text": "No follow-up after the visit"
+  },
+  {
+   "section": "action",
+   "text": "One message at day 2"
+  }
+ ],
+ "broll": [
+  "Close-up of the numbers being written",
+  "Calculator app on your iPad"
+ ],
+ "recording_instructions": "Write the numbers on A3 paper or a whiteboard as you say them (film over your shoulder). Face-cam for the problem and action lines.",
+ "editing_instructions": "whiteboard template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 30,
+ "caption": "Every unanswered estimate is hours you already spent. Send one follow-up two days after every estimate.",
+ "hashtags": [
+  "#epoxyfloors",
+  "#garagefloor",
+  "#epoxybusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Save this, then check the profile for follow-up texts",
+ "end_card_text": "Day 2 follow-up. Every time.",
+ "business_outcome": "Epoxy owners adding follow-up; positions automated quote follow-up.",
+ "claims": [
+  {
+   "claim": "Six estimates at two hours each = twelve hours",
+   "source": "Hypothetical example, said with 'say' on camera; 'Example' on screen",
+   "hypothetical": true
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a garage floor coating / epoxy company doing in-home estimates.: the driving out to estimates for people who were never going to buy"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

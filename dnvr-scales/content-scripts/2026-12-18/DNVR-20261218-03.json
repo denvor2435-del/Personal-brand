@@ -1,0 +1,145 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261218-03",
+ "date": "2026-12-18",
+ "slot": 3,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "11:00",
+ "publish_window": "mid-morning",
+ "awareness_level": "unaware",
+ "segment": "roofing",
+ "delivery_style": "pov-scenario",
+ "delivery_notes": "Count the calls on your fingers.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential roofing company (crew of 3-15) relying on calls and inspections.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-peak-call-wave-overflow",
+  "pain_point": "Calls arrive in a wave after a freeze, storm or thaw and you can only take one.",
+  "root_cause": "Demand is event-driven; a one- or two-person company has no overflow.",
+  "financial_consequence": "The biggest revenue days of the year leak the most calls.",
+  "operational_consequence": "Phone rings constantly; scheduling becomes chaos; the wrong jobs get booked first.",
+  "personal_consequence": "Overwhelm: the best weeks feel like the worst.",
+  "seasonal_urgency": "Cold snaps and storms happen every winter; the next wave is the one to prepare for (no forecast claimed)."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-peak-call-wave-overflow",
+   "summary": "CBS local reports: plumbers expect burst-pipe calls when pipes thaw; heating repair demand rises alongside; some homeowners wait days in big freezes.",
+   "level": "search_snippet",
+   "url": "https://www.cbsnews.com/philadelphia/news/deep-freeze-places-plumbers-in-high-demand"
+  },
+  {
+   "pain_point_id": "PP-peak-call-wave-overflow",
+   "summary": "West Michigan plumbing company took as many as 60 calls in a single day during a sub-freezing stretch.",
+   "level": "search_snippet",
+   "url": "https://www.aol.com/articles/plumbers-see-more-frozen-pipes-031607928.html"
+  }
+ ],
+ "psychological_shift": "From 'they'll wait for me' to 'they'll book whoever answers'.",
+ "format": "talking-head",
+ "title": "After a storm, you're call number four",
+ "hook": {
+  "spoken": "After a storm, you're not the only roofer they're calling. You're number four.",
+  "on_screen_text": "After a storm, you're #4",
+  "visual_hook": "POV: a homeowner looking at a leak, phone in hand, scrolling roofers."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "After a storm, you're not the only roofer they're calling. You're number four."
+  },
+  {
+   "section": "loss",
+   "line": "Call one, voicemail. Call two, voicemail. Call three, someone picks up and books an inspection. Your number was fourth. You never even rang."
+  },
+  {
+   "section": "cause",
+   "line": "After a storm, everyone calls at once. If nobody answers in the first wave, you're not in the race."
+  },
+  {
+   "section": "urgency",
+   "line": "Winter storms and ice dams cause leaks now. The first credible roofer to respond has the edge."
+  },
+  {
+   "section": "action",
+   "line": "So tonight, say fifteen people call you in an hour. What happens? If the answer is voicemail, fix that first."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "After a storm, you're #4"
+  },
+  {
+   "section": "loss",
+   "text": "Voicemail, voicemail, booked"
+  },
+  {
+   "section": "cause",
+   "text": "Everyone calls at once"
+  },
+  {
+   "section": "action",
+   "text": "What happens at 15 calls an hour?"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone ringing then going to voicemail",
+  "Stock: water dripping from a ceiling"
+ ],
+ "recording_instructions": "Film it as a POV: hand-held phone, you playing the caller. Then switch to tripod face-cam for the cause and action lines.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 35,
+ "caption": "After a storm the first roofer to answer has the edge. What happens on your phone when fifteen people call in an hour?",
+ "hashtags": [
+  "#roofing",
+  "#roofer",
+  "#roofingcontractor",
+  "#smallbusiness"
+ ],
+ "cta": "Share with a roofer who's been there",
+ "end_card_text": "Answer the first wave",
+ "business_outcome": "Roofers rethinking storm overflow; primes AI receptionist.",
+ "claims": [
+  {
+   "claim": "The first credible roofer to respond after a storm has a real edge",
+   "source": "JobNimbus weather-based marketing for roofers (search snippet)"
+  },
+  {
+   "claim": "Fifteen people calling in an hour",
+   "source": "Hypothetical scenario, phrased as a question ('what happens when...'), not a statistic",
+   "hypothetical": true
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential roofing company: the calls arrive in a wave after a freeze, storm or thaw and you can only take one"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

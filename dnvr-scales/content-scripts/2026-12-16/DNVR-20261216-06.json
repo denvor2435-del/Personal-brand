@@ -1,0 +1,134 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261216-06",
+ "date": "2026-12-16",
+ "slot": 6,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "17:00",
+ "publish_window": "afternoon",
+ "awareness_level": "problem-aware",
+ "segment": "hvac",
+ "delivery_style": "customer-journey",
+ "delivery_notes": "Narrate like a customer, slightly impatient.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential HVAC company (2-15 techs) in a cold-winter market.",
+ "service": "website-funnel",
+ "pain": {
+  "pain_point_id": "PP-no-pricing-info",
+  "pain_point": "No pricing guidance anywhere, so people don't enquire or ask only for price.",
+  "root_cause": "Fear of competitors seeing prices; no 'starting from' or ranges.",
+  "financial_consequence": "Lose customers who choose on upfront pricing.",
+  "operational_consequence": "More 'how much?' calls.",
+  "personal_consequence": "Frustration with price shoppers.",
+  "seasonal_urgency": "Not seasonal."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-no-pricing-info",
+   "summary": "Coverage of ServiceTitan 2026 report: customers expect fast responses and pricing info; 73% say clear upfront pricing is the primary reason they choose a contractor.",
+   "level": "search_snippet",
+   "url": "https://www.achrnews.com/articles/166074-survey-25-of-residential-contractors-using-ai-to-boost-business"
+  }
+ ],
+ "psychological_shift": "From 'I have a website' to 'my website sells or it leaks'.",
+ "format": "screen-tutorial",
+ "title": "What a homeowner sees when they find you",
+ "hook": {
+  "spoken": "Here's what happens when a homeowner finds an HVAC company on Google.",
+  "on_screen_text": "The homeowner's journey",
+  "visual_hook": "Screen recording: Google search 'furnace repair near me' (blurred results)."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Here's what happens when a homeowner finds an HVAC company on Google."
+  },
+  {
+   "section": "loss",
+   "line": "They tap a result. Homepage. No price guide, no booking button, just 'Call us'. So they go back and tap the next one."
+  },
+  {
+   "section": "cause",
+   "line": "Coverage of ServiceTitan's 2026 survey says 73% of homeowners call clear upfront pricing a main reason they pick a contractor. Most sites hide it."
+  },
+  {
+   "section": "urgency",
+   "line": "January furnace searches spike. Every one of those visits is happening this month."
+  },
+  {
+   "section": "action",
+   "line": "So open your own site on your phone and ask: would I book from this? If not, add a price guide and a booking button."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "The homeowner's journey"
+  },
+  {
+   "section": "loss",
+   "text": "No price · no booking · 'Call us'"
+  },
+  {
+   "section": "cause",
+   "text": "73% want upfront pricing"
+  },
+  {
+   "section": "action",
+   "text": "Would YOU book from your site?"
+  }
+ ],
+ "broll": [
+  "Thumb scrolling search results",
+  "Zoom on the missing button"
+ ],
+ "recording_instructions": "Screen-record the journey on the iPad as a customer would do it (search, tap, scroll), talking over it. Blur any business you didn't build. Face-cam for the hook and action.",
+ "editing_instructions": "screen-tutorial template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "Walk through your own website like a customer this week. No price guide, no booking button? That's where they leave.",
+ "hashtags": [
+  "#hvac",
+  "#hvaclife",
+  "#hvacbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Check your site, then visit the profile",
+ "end_card_text": "Would you book from it?",
+ "business_outcome": "HVAC owners reviewing their sites; positions websites and booking funnels.",
+ "claims": [
+  {
+   "claim": "73% say clear upfront pricing is a primary reason they choose a contractor",
+   "source": "ServiceTitan 2026 report via ACHR News: https://www.achrnews.com/articles/166074-survey-25-of-residential-contractors-using-ai-to-boost-business"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 9,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential hvac company: the no pricing guidance anywhere, so people don't enquire or ask only for price"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

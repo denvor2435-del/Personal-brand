@@ -1,0 +1,128 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261217-04",
+ "date": "2026-12-17",
+ "slot": 4,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "12:30",
+ "publish_window": "lunch",
+ "awareness_level": "problem-aware",
+ "segment": "lawn-landscaping",
+ "delivery_style": "myth-vs-reality",
+ "delivery_notes": "Playful on the myth, serious on the reality.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a lawn care or landscaping company (2-15 people) planning spring now.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-boosted-posts-not-leads",
+  "pain_point": "Boosting Facebook posts gets likes, not enquiries.",
+  "root_cause": "Boost buys reach on a post, not a campaign built to collect leads.",
+  "financial_consequence": "Ad money spent on likes from people outside the area or not buying.",
+  "operational_consequence": "No way to tell if it worked.",
+  "personal_consequence": "Belief that 'Facebook doesn't work'.",
+  "seasonal_urgency": "Winter is when lawn companies pre-book spring."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-boosted-posts-not-leads",
+   "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+   "level": "unverified",
+   "source": "hypothesis"
+  }
+ ],
+ "psychological_shift": "From 'Facebook doesn't work' to 'I haven't run a real campaign'.",
+ "format": "talking-head",
+ "title": "Boosting a post isn't an ad campaign",
+ "hook": {
+  "spoken": "Hitting 'boost post' on Facebook isn't an ad campaign.",
+  "on_screen_text": "'Boost post' ≠ ad campaign",
+  "visual_hook": "You tap a 'Boost' button on a screen, then shake your head."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Hitting 'boost post' on Facebook isn't an ad campaign."
+  },
+  {
+   "section": "loss",
+   "line": "Myth: I tried Facebook ads, they don't work. Reality: boosting buys likes and views, often from people who'll never hire you."
+  },
+  {
+   "section": "cause",
+   "line": "A lead campaign targets your area, asks a question, and collects a name and number. A boost just shows a post."
+  },
+  {
+   "section": "urgency",
+   "line": "Winter is when lawn companies pre-book spring. The ones running real lead campaigns are filling their routes now."
+  },
+  {
+   "section": "action",
+   "line": "So before you say Facebook doesn't work, run one proper lead form campaign in your area. Then judge it."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "'Boost post' ≠ ad campaign"
+  },
+  {
+   "section": "loss",
+   "text": "Likes, not leads"
+  },
+  {
+   "section": "cause",
+   "text": "Lead form: area + question + number"
+  },
+  {
+   "section": "action",
+   "text": "Run one real lead campaign"
+  }
+ ],
+ "broll": [
+  "Text card 'MYTH' / 'REALITY'"
+ ],
+ "recording_instructions": "Tripod, mid-shot. Step to your left for 'myth', to your right for 'reality' (or hold up two cards). Keep it punchy.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 34,
+ "caption": "Boosting a post buys likes. A lead form campaign collects names and numbers. Try one properly before you judge Facebook.",
+ "hashtags": [
+  "#lawncare",
+  "#landscaping",
+  "#lawncarebusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Save this for spring planning, and check the profile",
+ "end_card_text": "Leads, not likes",
+ "business_outcome": "Lawn owners rethinking Facebook; positions paid ads / lead gen.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 20,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 6,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a lawn care or landscaping company: the boosting Facebook posts gets likes, not enquiries"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

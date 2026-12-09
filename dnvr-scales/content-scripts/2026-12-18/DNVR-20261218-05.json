@@ -1,0 +1,140 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261218-05",
+ "date": "2026-12-18",
+ "slot": 5,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "15:00",
+ "publish_window": "afternoon",
+ "awareness_level": "problem-aware",
+ "segment": "electrical",
+ "delivery_style": "whiteboard-breakdown",
+ "delivery_notes": "Draw the arrow at 'above you'.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential electrical contracting business (1-10 electricians).",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-few-recent-reviews",
+  "pain_point": "Not enough recent Google reviews.",
+  "root_cause": "No routine asking happy customers for reviews after the job.",
+  "financial_consequence": "Lose comparison-shoppers to companies with more and newer reviews.",
+  "operational_consequence": "Reputation depends on random customers remembering.",
+  "personal_consequence": "Embarrassment at a small or old review count.",
+  "seasonal_urgency": "Busy seasons produce the most reviewable jobs."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-few-recent-reviews",
+   "summary": "Summary of BrightLocal 2026 survey: 74% only care about reviews from the last three months; 47% won't use a business with fewer than 20 reviews; replies expected.",
+   "level": "search_snippet",
+   "url": "https://www.pinmeto.com/news/brightlocal-local-consumer-review-survey-2026/"
+  },
+  {
+   "pain_point_id": "PP-few-recent-reviews",
+   "summary": "BrightLocal 2026: 41% 'always' read reviews; share using AI tools for local recommendations rose from 6% (2025) to 45%.",
+   "level": "search_snippet",
+   "url": "https://www.brightlocal.com/research/local-consumer-review-survey/"
+  }
+ ],
+ "psychological_shift": "From 'I've been here longer' to 'recent reviews beat history'.",
+ "format": "whiteboard",
+ "title": "Why a newer electrician is above you on Google",
+ "hook": {
+  "spoken": "There's a newer electrician above you on Google. Here's probably why.",
+  "on_screen_text": "Newer electrician above you?",
+  "visual_hook": "You draw two boxes: 'you: 15 years' and 'them: 2 years', then draw an arrow up for them."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "There's a newer electrician above you on Google. Here's probably why."
+  },
+  {
+   "section": "loss",
+   "line": "BrightLocal's 2026 survey says most people only care about reviews from the last three months. Your old reviews don't count much."
+  },
+  {
+   "section": "cause",
+   "line": "You stopped asking after jobs. They ask after every one. And their Google profile is up to date."
+  },
+  {
+   "section": "urgency",
+   "line": "Holiday jobs are happening now. Every one is a review you could ask for."
+  },
+  {
+   "section": "action",
+   "line": "So check your Google Business Profile today: when was your last review? Then ask your next five customers."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Newer electrician above you?"
+  },
+  {
+   "section": "loss",
+   "text": "Most only care about the last 3 months of reviews"
+  },
+  {
+   "section": "cause",
+   "text": "They ask. You stopped."
+  },
+  {
+   "section": "action",
+   "text": "Check your last review date"
+  }
+ ],
+ "broll": [
+  "Close-up of the marker writing each point"
+ ],
+ "recording_instructions": "Whiteboard or A3 paper on a wall; write no more than three words per point. Film wide enough to see the board and your face.",
+ "editing_instructions": "whiteboard template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 32,
+ "caption": "Years in business don't rank you. Recent reviews help. Check your Google profile's last review date today.",
+ "hashtags": [
+  "#electrician",
+  "#electricalcontractor",
+  "#electrical",
+  "#smallbusiness"
+ ],
+ "cta": "Check yours, then visit the profile",
+ "end_card_text": "Recent beats old",
+ "business_outcome": "Electricians asking for reviews; positions lead generation / Google profile work.",
+ "claims": [
+  {
+   "claim": "74% only care about reviews from the last three months",
+   "source": "BrightLocal 2026 survey summary: https://www.pinmeto.com/news/brightlocal-local-consumer-review-survey-2026/ (said as 'most')"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 12,
+   "credibility": 9,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential electrical contracting business: the not enough recent Google reviews"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Whiteboard or A3 paper and marker."
+}

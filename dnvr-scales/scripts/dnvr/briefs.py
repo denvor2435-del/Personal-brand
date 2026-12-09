@@ -49,7 +49,9 @@ REQUIRED_V2 = ["video_id", "date", "slot", "funnel_stage", "awareness_level", "s
                "pain", "supporting_research", "psychological_shift", "format", "title", "hook", "script",
                "on_screen_text", "broll", "editing_instructions", "estimated_duration_s", "caption", "cta",
                "business_outcome", "qc"]
+REQUIRED_V3 = ["recording_date", "publish_time_et", "publish_window", "recording_instructions"]
 PLCUA = ["problem", "loss", "cause", "urgency", "action"]
+HOOK_SIMILARITY = 0.8
 STAGE_DIRECTIONS = re.compile(r"\[|\]|\((?:cut|pause|beat|b-roll|zoom|on screen)|\bcut to\b|\bb-roll\b|\bon-screen\b|\bon screen:", re.I)
 HYPOTHETICAL_WORDS = re.compile(r"\b(say|let's say|for example|imagine|hypothetical|hypothetically|if you)\b", re.I)
 
@@ -160,9 +162,26 @@ def validate_v2(brief, has_clients=False):
         if not isinstance(o, dict) or not o.get("text") or o.get("section") not in PLCUA:
             errors.append(f"on_screen_text[{i}] needs text and a PLCUA section")
 
+    # schema 3: weekly engine fields
+    if int(brief.get("schema", 2)) >= 3:
+        for k in REQUIRED_V3:
+            if not brief.get(k):
+                errors.append(f"missing field: {k}")
+        if not brief.get("broll"):
+            errors.append("schema 3 needs at least one b-roll suggestion")
+        if brief.get("publish_window") and brief["publish_window"] not in st.get("publish_windows", {}):
+            errors.append(f"publish_window must be one of {[w for w in st.get('publish_windows', {}) if not w.startswith('_')]}")
+        if brief.get("publish_time_et") and not re.fullmatch(r"\d{2}:\d{2}", str(brief["publish_time_et"])):
+            errors.append("publish_time_et must be HH:MM (America/New_York)")
+        if brief.get("recording_date") and str(brief["recording_date"]) > str(brief["date"]):
+            errors.append("recording_date must be on or before the publishing date")
+        if (brief.get("qc") or {}).get("rubric") != "v2":
+            errors.append("schema 3 briefs are scored with qc.rubric = 'v2'")
+
     # QC
     qc = brief["qc"]
-    rub = st["quality_rubric"]
+    rubric_name = (qc or {}).get("rubric", "v1")
+    rub = st.get("quality_rubrics", {}).get(rubric_name, st["quality_rubric"])
     sc = (qc or {}).get("scores") or {}
     for k, mx in rub.items():
         v = sc.get(k)
@@ -174,7 +193,11 @@ def validate_v2(brief, has_clients=False):
     if total < st["pass_mark"]:
         errors.append(f"QC score {total} below pass mark {st['pass_mark']}: rewrite")
     rej = qc.get("auto_reject") or {}
-    if len(rej) < len(st["auto_reject"]):
+    if rubric_name == "v2":
+        missing = [k for k in st.get("auto_reject_v2", {}) if k not in rej]
+        if missing:
+            errors.append(f"qc.auto_reject must answer every v2 check: missing {missing}")
+    elif len(rej) < len(st["auto_reject"]):
         errors.append("qc.auto_reject must answer every auto-reject check (true = fails)")
     failed = [k for k, v in rej.items() if v]
     if failed:
@@ -327,6 +350,13 @@ def import_day(d: str, actor="viral", partial=False):
             ok.append((p, br))
         if warns:
             report["warnings"][p.name] = warns
+    for p, br in items:
+        if int(br.get("schema", 1)) < 2:   # legacy v1 briefs predate the archive rule
+            continue
+        rep = repeated_hook(br, [b for _, b in items if int(b.get("schema", 1)) >= 2])
+        if rep:
+            report["errors"].setdefault(p.name, []).append(rep)
+            ok = [(q, b) for q, b in ok if b.get("video_id") != br.get("video_id")]
     day_errs, counts = validate_day([b for _, b in items])
     report["day_errors"] += day_errs
     report["counts"] = counts
@@ -358,6 +388,45 @@ def import_day(d: str, actor="viral", partial=False):
                 continue
             report["imported"].append(br["video_id"])
     return report
+
+
+def _norm_hook(s):
+    return " ".join(re.sub(r"[^a-z0-9' ]", " ", (s or "").lower()).split())
+
+
+def repeated_hook(br, batch=()):
+    """Return an error if this brief's spoken hook is too close to any other hook in the archive or batch."""
+    import difflib
+    mine = _norm_hook((br.get("hook") or {}).get("spoken"))
+    if not mine:
+        return None
+    others = [(b.get("video_id"), (b.get("hook") or {}).get("spoken")) for b in batch if b.get("video_id") != br.get("video_id")]
+    with db.tx() as con:
+        for r in con.execute("SELECT id, brief_json FROM videos WHERE id != ?", (br.get("video_id"),)).fetchall():
+            others.append((r["id"], (json.loads(r["brief_json"] or "{}").get("hook") or {}).get("spoken")))
+    for vid, h in others:
+        h = _norm_hook(h)
+        if h and difflib.SequenceMatcher(None, mine, h).ratio() >= HOOK_SIMILARITY:
+            return f"repetitive hook: too similar to {vid} (\"{h[:60]}\"). Write a new hook"
+    return None
+
+
+def search_archive(query, limit=50):
+    """Search every imported brief (title, hook, script, segment, service, style). All words must match."""
+    words = [w for w in _norm_hook(query).split() if w]
+    out = []
+    with db.tx() as con:
+        rows = con.execute("SELECT id, date, status, brief_json FROM videos ORDER BY date, slot").fetchall()
+    for r in rows:
+        b = json.loads(r["brief_json"] or "{}")
+        hay = _norm_hook(" ".join([b.get("title", ""), (b.get("hook") or {}).get("spoken", ""), script_text(b),
+                                   b.get("segment", ""), b.get("service", ""), b.get("delivery_style", ""), b.get("funnel_stage", ""),
+                                   (b.get("pain") or {}).get("pain_point_id", "")]))
+        if all(w in hay for w in words):
+            out.append({"id": r["id"], "date": r["date"], "status": r["status"], "funnel": b.get("funnel_stage"),
+                        "segment": b.get("segment"), "service": b.get("service"), "style": b.get("delivery_style"),
+                        "hook": (b.get("hook") or {}).get("spoken", ""), "title": b.get("title")})
+    return out[:limit] if limit else out
 
 
 def _has_clients():
@@ -422,8 +491,11 @@ def render_v2(br, out: Path):
     p, qc = br["pain"], br["qc"]
     L = [f"# {br['video_id']} · {br['funnel_stage']} · {br['title']}", "",
          f"**Segment:** {st.get('icp', {}).get('segments', {}).get(br['segment'], {}).get('name', br['segment'])} · **Style:** {br['delivery_style']} · **Service:** {st['services'][br['service']]['name']} · **Awareness:** {br['awareness_level']} · **Format:** {br['format']} · **~{br['estimated_duration_s']}s** · **QC {qc['total']}/100**",
-         f"**Target customer:** {br['target_audience']}", "",
-         "## Pain", f"- **Pain point:** {p['pain_point']}", f"- **Root cause:** {p['root_cause']}",
+         f"**Target customer:** {br['target_audience']}", ""]
+    if br.get("schema_version") == 3:
+        L += [f"**Record:** {br['recording_date']} · **Publish:** {br['date']} {br['publish_time_et']} ET ({br['publish_window']} window) · **Pillar:** {st.get('pillar_names', {}).get(br['service'], br['service'])}",
+              f"**How to record:** {br['recording_instructions']}"] + ([f"**Needs first:** {br['requires']}"] if br.get("requires") else []) + [""]
+    L += ["## Pain", f"- **Pain point:** {p['pain_point']}", f"- **Root cause:** {p['root_cause']}",
          f"- **Financial consequence:** {p['financial_consequence']}", f"- **Seasonal urgency:** {p['seasonal_urgency']}",
          f"- **Psychological shift:** {br['psychological_shift']}", "",
          "## Hook", f"- **Say:** {br['hook']['spoken']}", f"- **Visual hook:** {br['hook']['visual_hook']}", "",

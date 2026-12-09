@@ -1,0 +1,128 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261217-05",
+ "date": "2026-12-17",
+ "slot": 5,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "15:00",
+ "publish_window": "afternoon",
+ "awareness_level": "problem-aware",
+ "segment": "hvac",
+ "delivery_style": "owner-checklist",
+ "delivery_notes": "Tick each step with your fingers.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential HVAC company (2-15 techs) in a cold-winter market.",
+ "service": "quote-follow-up",
+ "pain": {
+  "pain_point_id": "PP-no-pipeline-visibility",
+  "pain_point": "No idea how many open quotes are out or what they're worth.",
+  "root_cause": "Quotes live in texts, emails and memory.",
+  "financial_consequence": "Money sits in forgotten quotes.",
+  "operational_consequence": "No forecast; surprises.",
+  "personal_consequence": "Low-level worry.",
+  "seasonal_urgency": "Not seasonal."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-no-pipeline-visibility",
+   "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+   "level": "unverified",
+   "source": "hypothesis"
+  }
+ ],
+ "psychological_shift": "From 'I've got a few quotes out' to 'I know exactly what's on the table'.",
+ "format": "talking-head",
+ "title": "How much money is sitting in your open quotes?",
+ "hook": {
+  "spoken": "How much money is sitting in your open quotes right now? Most owners don't know.",
+  "on_screen_text": "How much is in your open quotes?",
+  "visual_hook": "You hold up a notepad with a blank '$____'."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "How much money is sitting in your open quotes right now? Most owners don't know."
+  },
+  {
+   "section": "loss",
+   "line": "Replacement quotes, repairs, maintenance plans. If they're in your head, your inbox and a notepad, some of them are slipping."
+  },
+  {
+   "section": "cause",
+   "line": "There's no single list. So nobody follows up in order of value."
+  },
+  {
+   "section": "urgency",
+   "line": "Before Christmas, decisions stall. A follow-up now keeps your quote in front of them."
+  },
+  {
+   "section": "action",
+   "line": "So today: list every open quote, add the value, sort it biggest first. Then text the top five."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "How much is in your open quotes?"
+  },
+  {
+   "section": "loss",
+   "text": "Head · inbox · notepad"
+  },
+  {
+   "section": "cause",
+   "text": "No single list"
+  },
+  {
+   "section": "action",
+   "text": "List, sort, text the top 5"
+  }
+ ],
+ "broll": [
+  "Animated tick boxes (template)"
+ ],
+ "recording_instructions": "Tripod, mid-shot. Count the points on your fingers. Leave a beat after each point for the on-screen tick.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 30,
+ "caption": "If you can't say how much is in your open quotes, some of it's slipping. List them, sort by value, text the top five.",
+ "hashtags": [
+  "#hvac",
+  "#hvaclife",
+  "#hvacbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Do it today, then check the profile",
+ "end_card_text": "List it. Sort it. Text it.",
+ "business_outcome": "HVAC owners building a pipeline list; positions CRM and follow-up automation.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential hvac company: the no idea how many open quotes are out or what they're worth"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

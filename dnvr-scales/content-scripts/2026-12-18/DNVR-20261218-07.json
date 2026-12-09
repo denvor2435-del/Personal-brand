@@ -1,0 +1,134 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261218-07",
+ "date": "2026-12-18",
+ "slot": 7,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "19:00",
+ "publish_window": "evening",
+ "awareness_level": "problem-aware",
+ "segment": "lawn-landscaping",
+ "delivery_style": "direct-to-camera",
+ "delivery_notes": "Evening tone: honest, not preachy.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a lawn care or landscaping company (2-15 people) planning spring now.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-price-shoppers",
+  "pain_point": "Enquiries are mostly 'how much?' price shoppers.",
+  "root_cause": "Marketing and website attract bargain hunters; nothing pre-qualifies.",
+  "financial_consequence": "Time spent on quotes that never close; discounting to win.",
+  "operational_consequence": "Driving out to estimate for tyre-kickers.",
+  "personal_consequence": "Resentment; feeling undervalued.",
+  "seasonal_urgency": "Not seasonal."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-price-shoppers",
+   "summary": "PlumbingZone 'SEO companies': plumber described the calls as 'time wasters and tire kickers' and 'a huge waste of money'. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.plumbingzone.com/threads/seo-companies.18749/"
+  },
+  {
+   "pain_point_id": "PP-price-shoppers",
+   "summary": "LawnSite 'Price shoppers= annoying': stating a minimum price on the first call makes price shoppers decide quickly. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.lawnsite.com/threads/price-shoppers-annoying.39136/"
+  }
+ ],
+ "psychological_shift": "From 'customers are cheap' to 'my message attracts cheap'.",
+ "format": "talking-head",
+ "title": "Price shoppers aren't the problem",
+ "hook": {
+  "spoken": "If all your leads are price shoppers, your marketing is attracting them.",
+  "on_screen_text": "Price shoppers? Check your marketing",
+  "visual_hook": "You sit back, arms crossed, then lean forward."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "If all your leads are price shoppers, your marketing is attracting them."
+  },
+  {
+   "section": "loss",
+   "line": "Cheapest-wins ads, discounts in every post, no reason to pick you except price. So you get people who only care about price."
+  },
+  {
+   "section": "cause",
+   "line": "Your message decides who calls. Lead with price and you get shoppers."
+  },
+  {
+   "section": "urgency",
+   "line": "Spring contracts get decided over winter. Who you attract now is who you'll serve all season."
+  },
+  {
+   "section": "action",
+   "line": "So look at your last ten leads tonight. How many asked 'how much' before anything else? Then look at what your ads say."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Price shoppers? Check your marketing"
+  },
+  {
+   "section": "loss",
+   "text": "Lead with price, get shoppers"
+  },
+  {
+   "section": "cause",
+   "text": "Your message decides who calls"
+  },
+  {
+   "section": "action",
+   "text": "Check your last 10 leads"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone screen with missed calls (your own phone, no real names)"
+ ],
+ "recording_instructions": "Tripod at eye level, mid-shot, window light in front. Talk to one owner, not 'guys'. Natural pace.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 33,
+ "caption": "Your marketing attracts the customers you get. Check your last ten leads tonight. Then check what your ads say.",
+ "hashtags": [
+  "#lawncare",
+  "#landscaping",
+  "#lawncarebusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Comment 'SHOPPERS' if this is you",
+ "end_card_text": "Attract the right customers",
+ "business_outcome": "Lawn owners rethinking ad messaging; positions lead generation.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a lawn care or landscaping company: the enquiries are mostly 'how much?' price shoppers"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

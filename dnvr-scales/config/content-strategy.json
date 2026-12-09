@@ -68,12 +68,14 @@
       "urgency": "Winter search demand is time-sensitive. Conversion problems need fixing while the demand exists."
     },
     "quote-follow-up": {
-      "name": "Automated quote follow-up",
+      "name": "Lead and quote follow-up (CRM and automation)",
       "solutions": [
         "Automated SMS and email follow-up",
         "Quote reminders",
         "CRM and pipeline management",
-        "Prospect response notifications"
+        "Prospect response notifications",
+        "CRM setup: every lead and quote in one place",
+        "Automated follow-up texts and emails"
       ],
       "pain_points": [
         "Quotes forgotten",
@@ -86,7 +88,7 @@
       "urgency": "An open quote loses value once the prospect hires someone else."
     },
     "customer-reactivation": {
-      "name": "Customer reactivation",
+      "name": "Customer retention and reactivation",
       "solutions": [
         "Past-customer database reactivation",
         "Seasonal contract renewal campaigns",
@@ -173,7 +175,19 @@
       "why you need ai",
       "here's how to scale",
       "make more money"
-    ]
+    ],
+    "examples_from_founder": [
+      "Your competitor doesn't need to be better than you. They just need to answer the phone.",
+      "Stop buying leads until you've checked this.",
+      "Your employees might be getting paid to wait for customers.",
+      "Your website might be your most expensive employee.",
+      "You didn't lose that customer because of your price.",
+      "Being fully booked doesn't mean you're making money.",
+      "Your business shouldn't stop making money when you stop answering your phone.",
+      "You're paying Google to send customers you don't follow up with.",
+      "That quote you sent last Tuesday might already be worthless."
+    ],
+    "rule": "Adapt, don't reuse: never post the same hook twice. The importer rejects hooks too similar to any hook in the archive."
   },
   "seasonal_rules": [
     "Urgency must be true for the segment and the month (see intelligence/SEASONAL_INTELLIGENCE.md).",
@@ -227,7 +241,7 @@
   ],
   "icp": {
     "_source": "intelligence/ICP_MASTER.md (evidence, assumptions and how to test them)",
-    "who": "Owner-operator of a US residential home service business with 2-15 people, roughly $300K-$3M a year in revenue (hypothesis), who still answers the phone, quotes the jobs and often still works in the field.",
+    "who": "Owner-operator of a US service business that runs on calls, enquiries, estimates, appointments and completed jobs (home services, cleaning, auto repair and similar), 2-15 people, roughly $300K-$3M a year (hypothesis), who still answers the phone or runs the counter.",
     "decision_maker": "The owner, usually alone; sometimes with a spouse who runs the office.",
     "exclude": [
       "Solo start-ups under roughly $150K revenue (can't fund a retainer; hypothesis)",
@@ -275,6 +289,16 @@
         "name": "Garage floor coating / epoxy",
         "tier": 2,
         "why": "The agency's current cold-call niche (EPOXY-ICP.md); quote-heavy, visual."
+      },
+      "cleaning": {
+        "name": "Cleaning (residential and commercial)",
+        "tier": 2,
+        "why": "Recurring clients; retention is a top owner challenge; owner often still cleans."
+      },
+      "auto-services": {
+        "name": "Auto repair and auto services",
+        "tier": 2,
+        "why": "Phone-driven; calls on hold and unanswered; declined work and lapsed customers are recoverable."
       }
     }
   },
@@ -286,7 +310,167 @@
     "financial-breakdown": "Walks through the money, every figure labelled as an example or sourced.",
     "demonstration": "Shows the thing on a phone or screen: a missed-call text, a website test, a follow-up.",
     "uncomfortable-truth": "Says the thing owners don't want to hear, respectfully.",
-    "objection-handling": "Starts from a buyer's objection and answers it honestly."
+    "objection-handling": "Starts from a buyer's objection and answers it honestly.",
+    "direct-to-camera": "Straight to the lens, calm and clear (same as straight-talk).",
+    "whiteboard-breakdown": "Draw it on a whiteboard or big notepad: boxes, arrows, a timeline.",
+    "screen-recording": "Record your phone or laptop screen with your voice over it.",
+    "website-audit": "Walk through a public website on a phone and point out what loses customers. Blur names; no claims about their revenue.",
+    "pov-scenario": "Act out the customer's side ('it's 8am, water's coming through my ceiling...').",
+    "humorous-skit": "A short, self-aware skit (playing two people is fine). Respectful to owners and customers.",
+    "financial-calculation": "Work the numbers out on camera; every figure said as an example.",
+    "system-demonstration": "Show a system working (a demo set up on your own number/account). Always say it's a demo, not a client.",
+    "myth-vs-reality": "State the belief, then what's actually happening.",
+    "objection-response": "Start from a buyer's objection and answer it honestly.",
+    "owner-checklist": "Give the owner a short check they can do today.",
+    "build-in-public": "Show something you're genuinely building or testing this week. Only film it if it really happened.",
+    "customer-journey": "Follow a customer from search to call/quote and show where they drop off."
   },
-  "creative_freedom": "Scripts are word for word so the founder never has to think, but only the hook and the action line are fixed. Everything in between can be said in his own words and personality, as long as the loss, cause and urgency stay the same and no new numbers or claims are added."
+  "creative_freedom": "Scripts are word for word so the founder never has to think, but only the hook and the action line are fixed. Everything in between can be said in his own words and personality, as long as the loss, cause and urgency stay the same and no new numbers or claims are added.",
+  "quality_rubrics": {
+    "v1": {
+      "pain_depth": 25,
+      "audience_relevance": 20,
+      "seasonal_urgency": 20,
+      "hook": 15,
+      "credibility": 10,
+      "commercial_purpose": 10
+    },
+    "v2": {
+      "pain_depth": 25,
+      "audience_relevance": 20,
+      "hook": 15,
+      "seasonal_urgency": 15,
+      "credibility": 10,
+      "commercial_purpose": 10,
+      "natural_delivery": 5
+    }
+  },
+  "_rubric_note": "v2 (weekly engine, from 2026-12-14): pain depth 25, ICP relevance 20 (key audience_relevance), hook 15, genuine urgency 15 (key seasonal_urgency), credibility 10, commercial purpose 10, natural delivery 5. Briefs name their rubric in qc.rubric; schema-3 briefs must use v2.",
+  "auto_reject_v2": {
+    "generic_motivational": "Generic motivational content",
+    "targets_agency_owners": "Targets other agency owners or marketers",
+    "fabricated_results": "Fabricated results, testimonials, screenshots or experience",
+    "unsupported_statistics": "Statistics without a source in claims",
+    "repetitive_hook": "Hook repeats a previous hook (the importer also checks the archive)",
+    "artificial_urgency": "Invented deadlines, forecasts or scarcity",
+    "no_specific_purpose": "No specific psychological and commercial purpose",
+    "unsolvable_problem": "A problem DNVRLEADS services can't reasonably address",
+    "views_over_owners": "Optimised for views rather than relevant business owners"
+  },
+  "pillar_names": {
+    "lead-generation": "Lead generation and lost revenue",
+    "ai-receptionist": "Missed calls and slow responses",
+    "website-funnel": "Website and funnel conversion",
+    "quote-follow-up": "Lead and quote follow-up",
+    "customer-reactivation": "Customer retention and reactivation"
+  },
+  "pillar_allocation_weekly_counts": {
+    "lead-generation": 14,
+    "ai-receptionist": 12,
+    "website-funnel": 6,
+    "quote-follow-up": 6,
+    "customer-reactivation": 2
+  },
+  "weekly_production": {
+    "videos_per_week": 40,
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "per_day": {
+      "TOFU": 4,
+      "MOFU": 3,
+      "BOFU": 1
+    },
+    "week_totals": {
+      "TOFU": 20,
+      "MOFU": 15,
+      "BOFU": 5
+    },
+    "slot_plan": {
+      "1": {
+        "funnel": "TOFU",
+        "window": "morning"
+      },
+      "2": {
+        "funnel": "TOFU",
+        "window": "morning"
+      },
+      "3": {
+        "funnel": "TOFU",
+        "window": "mid-morning"
+      },
+      "4": {
+        "funnel": "MOFU",
+        "window": "lunch"
+      },
+      "5": {
+        "funnel": "MOFU",
+        "window": "afternoon"
+      },
+      "6": {
+        "funnel": "MOFU",
+        "window": "afternoon"
+      },
+      "7": {
+        "funnel": "TOFU",
+        "window": "evening"
+      },
+      "8": {
+        "funnel": "BOFU",
+        "window": "before-bed"
+      }
+    },
+    "generate_on": "Thursday before the production week, so scripts are ready for the weekend batch filming"
+  },
+  "publish_windows": {
+    "morning": {
+      "themes": "workload, empty schedules, employees, incoming jobs"
+    },
+    "mid-morning": {
+      "themes": "missed calls, customer communication, operational problems"
+    },
+    "lunch": {
+      "themes": "advertising spend, enquiries, outstanding estimates"
+    },
+    "afternoon": {
+      "themes": "scheduling, follow-up, customer complaints"
+    },
+    "evening": {
+      "themes": "revenue, profit, growth, tomorrow's workload"
+    },
+    "before-bed": {
+      "themes": "financial pressure, exhaustion, owner dependence"
+    },
+    "_note": "Hypotheses (intelligence/DAILY_ROUTINE.md). Times are ET from config/brand.json publish_times by slot; test with owner DMs per slot."
+  },
+  "style_templates": {
+    "website-audit": "website-audit",
+    "screen-recording": "screen-tutorial",
+    "system-demonstration": "screen-tutorial",
+    "customer-journey": "screen-tutorial",
+    "whiteboard-breakdown": "whiteboard",
+    "financial-calculation": "whiteboard",
+    "build-in-public": "founder-documentary",
+    "_default": "talking-head",
+    "_bofu_default": "direct-response"
+  },
+  "authority_without_testimonials": [
+    "Live website audits of public sites (no revenue claims about them)",
+    "System demonstrations, always labelled as demos",
+    "Labelled hypothetical financial breakdowns",
+    "Education on expensive mistakes",
+    "Build-in-public of systems really being built",
+    "Customer journey breakdowns",
+    "Objection breakdowns",
+    "Owner diagnostics they can do today"
+  ],
+  "cta_rules": {
+    "TOFU": "Recognition: comment, save, share, reflect. No pitch.",
+    "MOFU": "Check your own system, visit the profile, ask for the relevant resource.",
+    "BOFU": "DM a keyword (AUDIT, DEMO, FOLLOWUP), request an audit or book a call. Only offer what resources/ shows we can deliver."
+  }
 }

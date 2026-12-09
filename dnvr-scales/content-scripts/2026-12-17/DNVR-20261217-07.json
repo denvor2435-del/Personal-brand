@@ -1,0 +1,140 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261217-07",
+ "date": "2026-12-17",
+ "slot": 7,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "19:00",
+ "publish_window": "evening",
+ "awareness_level": "problem-aware",
+ "segment": "roofing",
+ "delivery_style": "walk-and-talk",
+ "delivery_notes": "Thoughtful, evening walk.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential roofing company (crew of 3-15) relying on calls and inspections.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-cant-hire-unpredictable-demand",
+  "pain_point": "Can't hire or keep good people because work isn't predictable.",
+  "root_cause": "Good techs are scarce; you can't promise hours without steady jobs.",
+  "financial_consequence": "Turning down growth; overtime costs.",
+  "operational_consequence": "Owner stays on the tools.",
+  "personal_consequence": "Stuck at the same size.",
+  "seasonal_urgency": "Hiring for spring starts in winter."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-cant-hire-unpredictable-demand",
+   "summary": "NFIB 2026: labour quality/availability the top single problem (26% in Sept per secondary summary); insurance cost named by 13% in Jan 2026, highest since Dec 2018.",
+   "level": "search_snippet",
+   "url": "https://www.nfib.com/news/analysis/small-business-optimism-remains-steadily-above-historical-average/"
+  },
+  {
+   "pain_point_id": "PP-cant-hire-unpredictable-demand",
+   "summary": "ACHR News (Mar 2026): DOL-based analysis expects ~192,000 HVAC tech and ~244,000 plumber openings by 2030.",
+   "level": "search_snippet",
+   "url": "https://www.achrnews.com/articles/165993-big-red-flag-trades-looking-at-seismic-labor-shortage-by-2030"
+  }
+ ],
+ "psychological_shift": "From 'I can't find good people' to 'I can't keep them busy'.",
+ "format": "talking-head",
+ "title": "You can't hire good people without steady work",
+ "hook": {
+  "spoken": "You can't keep good roofers if you can't promise them steady work.",
+  "on_screen_text": "No steady work, no good crew",
+  "visual_hook": "Walking past a row of houses, looking up at the roofs."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "You can't keep good roofers if you can't promise them steady work."
+  },
+  {
+   "section": "loss",
+   "line": "Good crews leave for whoever keeps them busy. Then busy season comes and you're short-handed, turning jobs down."
+  },
+  {
+   "section": "cause",
+   "line": "Work comes in waves because the leads come in waves. Storm, referral, quiet."
+  },
+  {
+   "section": "urgency",
+   "line": "NFIB says finding quality labour is still one of owners' top problems. Spring hiring starts now."
+  },
+  {
+   "section": "action",
+   "line": "So this week, write down how many jobs a month you'd need to keep one more roofer busy all year. That's your lead target."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "No steady work, no good crew"
+  },
+  {
+   "section": "loss",
+   "text": "Short-handed in busy season"
+  },
+  {
+   "section": "cause",
+   "text": "Leads come in waves"
+  },
+  {
+   "section": "action",
+   "text": "Set your monthly job target"
+  }
+ ],
+ "broll": [
+  "Wide shot of you walking",
+  "Close-up of typing a text on your phone"
+ ],
+ "recording_instructions": "Walk outside in daylight, phone hand-held at arm's length or on a gimbal, wide lens, clip mic on. Keep walking through the cuts.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 32,
+ "caption": "You can't hire on hope. Work out how many jobs a month keep one more roofer busy. That's your lead target.",
+ "hashtags": [
+  "#roofing",
+  "#roofer",
+  "#roofingcontractor",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and work out your number",
+ "end_card_text": "Steady leads, steady crew",
+ "business_outcome": "Roofers thinking about steady lead flow; positions lead generation.",
+ "claims": [
+  {
+   "claim": "Finding quality labour is one of the top problems for small business owners",
+   "source": "NFIB 2026 (labour quality the top single problem in Sept per secondary summary)"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential roofing company: the can't hire or keep good people because work isn't predictable"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261216-08",
+ "date": "2026-12-16",
+ "slot": 8,
+ "funnel_stage": "BOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "21:00",
+ "publish_window": "before-bed",
+ "awareness_level": "product-aware",
+ "segment": "hvac",
+ "delivery_style": "direct-to-camera",
+ "delivery_notes": "Late-night tone: tired owner to tired owner. No hype.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential HVAC company (2-15 techs) in a cold-winter market.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-cant-justify-receptionist",
+  "pain_point": "Can't justify a full-time receptionist, but can't answer the phone either.",
+  "root_cause": "Call volume is spiky and seasonal; a salary is fixed.",
+  "financial_consequence": "Either pay a salary for quiet weeks or lose calls in busy ones.",
+  "operational_consequence": "Owner keeps doing admin at night.",
+  "personal_consequence": "Stuck between two bad options.",
+  "seasonal_urgency": "Busiest seasons expose it."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-cant-justify-receptionist",
+   "summary": "Lawn owners on taking calls mid-job; one said hiring an office manager 'instantly removed 50% of my stress'. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.lawnsite.com/threads/phone-calls-while-working.367954/"
+  }
+ ],
+ "psychological_shift": "From 'I can't afford a receptionist' to 'I don't need to hire one'.",
+ "format": "direct-response",
+ "title": "You don't need to hire a receptionist",
+ "hook": {
+  "spoken": "You don't need to hire a full-time receptionist to stop missing calls.",
+  "on_screen_text": "No receptionist needed",
+  "visual_hook": "You sit down, tired, phone on the table. Calm."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "You don't need to hire a full-time receptionist to stop missing calls."
+  },
+  {
+   "section": "loss",
+   "line": "A full-time receptionist means a salary, taxes and someone to manage, for phones that are busy in waves. So most HVAC owners just answer it themselves, between jobs, at night, on weekends."
+  },
+  {
+   "section": "cause",
+   "line": "That's why you're always on. You're the receptionist."
+  },
+  {
+   "section": "urgency",
+   "line": "Winter is your busiest call season. This is when it's costing you most."
+  },
+  {
+   "section": "action",
+   "line": "An AI receptionist answers every call, books the job and texts you the details. If you want to see how it would work for your business, book fifteen minutes at dnvrleads.com."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "No receptionist needed"
+  },
+  {
+   "section": "loss",
+   "text": "Salary, taxes, managing someone"
+  },
+  {
+   "section": "cause",
+   "text": "You ARE the receptionist"
+  },
+  {
+   "section": "action",
+   "text": "Book 15 min: dnvrleads.com"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone screen with missed calls (your own phone, no real names)"
+ ],
+ "recording_instructions": "Tripod at eye level, mid-shot, window light in front. Talk to one owner, not 'guys'. Natural pace.",
+ "editing_instructions": "direct-response template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "You don't need to hire someone to stop missing calls. Book fifteen minutes at dnvrleads.com and I'll show you how an AI receptionist would work for your business.",
+ "hashtags": [
+  "#hvac",
+  "#hvaclife",
+  "#hvacbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Book 15 minutes at dnvrleads.com",
+ "end_card_text": "Book 15 min: dnvrleads.com",
+ "business_outcome": "Booked calls for AI receptionist from HVAC owners.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 13,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 10,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential hvac company: the can't justify a full-time receptionist, but can't answer the phone either"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "A working AI receptionist demo you can show on a 15-minute call, and the booking link live on dnvrleads.com."
+}

@@ -1,0 +1,134 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261216-04",
+ "date": "2026-12-16",
+ "slot": 4,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "12:30",
+ "publish_window": "lunch",
+ "awareness_level": "problem-aware",
+ "segment": "plumbing",
+ "delivery_style": "owner-checklist",
+ "delivery_notes": "Count on your fingers; brisk.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential plumbing company (1-10 plumbers) that takes emergency calls.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-lsa-junk-leads",
+  "pain_point": "Paying for Google Local Services leads that are spam, wrong service or out of area.",
+  "root_cause": "Pay-per-lead platforms charge for calls you can't use; disputes are slow.",
+  "financial_consequence": "Budget burned on unusable calls.",
+  "operational_consequence": "Time spent disputing and screening.",
+  "personal_consequence": "Feels cheated by the platform.",
+  "seasonal_urgency": "Costs swing by season and market."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-lsa-junk-leads",
+   "summary": "Agency blog: lead-quality complaints dominate contractor forums and refund disputes now take weeks; cites an untraceable 67% survey figure (do not cite).",
+   "level": "search_snippet",
+   "url": "https://pipelineon.com/blog/google-local-services-ads-2026/"
+  },
+  {
+   "pain_point_id": "PP-lsa-junk-leads",
+   "summary": "HVAC Google LSA cost per unique lead roughly flat: $55.72 (Dec 2024) to $54.05 (Dec 2025).",
+   "level": "search_snippet",
+   "url": "https://thedatadriventrades.substack.com/p/hvac-demand-trends-google-lsa-revenue-9d9"
+  }
+ ],
+ "psychological_shift": "From 'LSA is junk' to 'my settings are letting junk in'.",
+ "format": "talking-head",
+ "title": "Check your last 20 Google leads",
+ "hook": {
+  "spoken": "If you think your Google Local Services leads are junk, check these three things.",
+  "on_screen_text": "LSA leads junk? Check 3 things",
+  "visual_hook": "You hold up three fingers."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "If you think your Google Local Services leads are junk, check these three things."
+  },
+  {
+   "section": "loss",
+   "line": "One: how many were outside your service area? Two: how many were for work you don't do? Three: how many did you dispute? Junk you don't dispute, you pay for."
+  },
+  {
+   "section": "cause",
+   "line": "The settings decide who sees you. Wrong job types or a huge service area means junk in."
+  },
+  {
+   "section": "urgency",
+   "line": "January brings frozen-pipe calls. You want those leads, not the wrong ones."
+  },
+  {
+   "section": "action",
+   "line": "So go through your last twenty LSA leads today. Fix your job types and area, and dispute the bad ones."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "LSA leads junk? Check 3 things"
+  },
+  {
+   "section": "loss",
+   "text": "Out of area · wrong job · not disputed"
+  },
+  {
+   "section": "cause",
+   "text": "Settings decide who sees you"
+  },
+  {
+   "section": "action",
+   "text": "Review your last 20 leads"
+  }
+ ],
+ "broll": [
+  "Animated tick boxes (template)"
+ ],
+ "recording_instructions": "Tripod, mid-shot. Count the points on your fingers. Leave a beat after each point for the on-screen tick.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 36,
+ "caption": "Before you quit Local Services Ads, review your last twenty leads: area, job type, disputes. Fix the settings first.",
+ "hashtags": [
+  "#plumbing",
+  "#plumber",
+  "#plumbingbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Do it today, then visit the profile",
+ "end_card_text": "Fix settings before quitting",
+ "business_outcome": "Plumbers auditing LSA; positions managed lead generation.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 13,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential plumbing company: the paying for Google Local Services leads that are spam, wrong service or out of area"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

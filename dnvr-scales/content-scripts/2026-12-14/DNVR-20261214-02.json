@@ -1,0 +1,141 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261214-02",
+ "date": "2026-12-14",
+ "slot": 2,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "09:00",
+ "publish_window": "morning",
+ "awareness_level": "unaware",
+ "segment": "plumbing",
+ "delivery_style": "pov-scenario",
+ "delivery_notes": "Play the homeowner as stressed but polite. Then switch to you, calm.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential plumbing company (1-10 plumbers) that takes emergency calls.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-callers-dont-leave-voicemail",
+  "pain_point": "Most new callers hang up instead of leaving a voicemail.",
+  "root_cause": "Urgent customers want a person now; voicemail feels like a dead end.",
+  "financial_consequence": "The owner never knows the lead existed, so it can't even be called back.",
+  "operational_consequence": "Call-back lists miss most of the lost leads.",
+  "personal_consequence": "Thinks 'it's quiet today' when it isn't.",
+  "seasonal_urgency": "Higher in urgent seasons."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-callers-dont-leave-voicemail",
+   "summary": "Plumbing & Mechanical (citing Invoca): 27% of calls to home service businesses go unanswered; most of those callers then call the next contractor.",
+   "level": "search_snippet",
+   "url": "https://www.pmmag.com/articles/107694-the-hidden-cost-of-missed-calls-for-plumbers"
+  },
+  {
+   "pain_point_id": "PP-callers-dont-leave-voicemail",
+   "summary": "Exact share who don't leave voicemails not verified; Invoca summary says most missed callers call the next contractor.",
+   "level": "unverified",
+   "source": "founder reasoning, test on calls"
+  }
+ ],
+ "psychological_shift": "From 'if it's urgent they'll leave a message' to 'the urgent ones ring the next number'.",
+ "format": "talking-head",
+ "title": "Your business from the other side of the phone",
+ "hook": {
+  "spoken": "Let me show you your plumbing business from the other side of the phone.",
+  "on_screen_text": "Your business from the caller's side",
+  "visual_hook": "POV: phone to your ear, looking up at a 'leaking ceiling' (stock shot), it rings out."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Let me show you your plumbing business from the other side of the phone."
+  },
+  {
+   "section": "loss",
+   "line": "Water's coming through my ceiling. I call you. It rings, then voicemail. I don't leave a message. I call the next plumber on Google."
+  },
+  {
+   "section": "cause",
+   "line": "You'll never know I called. No message means no callback. And in your head, you didn't miss a job."
+  },
+  {
+   "section": "urgency",
+   "line": "Right now, with pipes freezing, the people calling you can't wait until you're off the tools."
+  },
+  {
+   "section": "action",
+   "line": "So tonight, look at your missed calls from last week and count how many didn't leave a voicemail. That's the number that matters."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Your business from the caller's side"
+  },
+  {
+   "section": "loss",
+   "text": "Rings out. No message. Next plumber."
+  },
+  {
+   "section": "cause",
+   "text": "No message = you never know"
+  },
+  {
+   "section": "action",
+   "text": "Count last week's missed calls"
+  }
+ ],
+ "broll": [
+  "Stock: water dripping through a ceiling",
+  "Close-up of your own phone ringing out to voicemail",
+  "Google Maps search 'plumber near me' on the iPad (no business names visible)"
+ ],
+ "recording_instructions": "Film it as a POV: hand-held phone, you playing the caller. Then switch to tripod face-cam for the cause and action lines.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "The customers you lose don't leave voicemails. Look at your missed calls tonight and count the ones with no message.",
+ "hashtags": [
+  "#plumbing",
+  "#plumber",
+  "#plumbingbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Share this with a plumber who's always on the tools",
+ "end_card_text": "Count the silent missed calls",
+ "business_outcome": "Plumbers checking missed calls; primes AI receptionist / missed-call text-back.",
+ "claims": [
+  {
+   "claim": "Many callers don't leave voicemails and call the next contractor",
+   "source": "Invoca via Plumbing & Mechanical (27% unanswered; callers move on). PP-callers-dont-leave-voicemail evidence"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 23,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 8,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 91,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential plumbing company: the most new callers hang up instead of leaving a voicemail"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

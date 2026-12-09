@@ -1,0 +1,148 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261216-02",
+ "date": "2026-12-16",
+ "slot": 2,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "09:00",
+ "publish_window": "morning",
+ "awareness_level": "unaware",
+ "segment": "hvac",
+ "delivery_style": "storytelling",
+ "delivery_notes": "Slow and quiet; it's a story told at night.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential HVAC company (2-15 techs) in a cold-winter market.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-after-hours-emergency-calls",
+  "pain_point": "Night and weekend emergency calls go to voicemail.",
+  "root_cause": "Nobody is on call or the owner switches off to sleep; no system catches the call.",
+  "financial_consequence": "Emergency jobs carry premium rates; one lost no-heat or burst-pipe call can be the most valuable job of the week.",
+  "operational_consequence": "Morning starts with callbacks to people already fixed by someone else.",
+  "personal_consequence": "Choice between never switching off and feeling like you're throwing money away.",
+  "seasonal_urgency": "Heating season and freeze-thaw cycles create after-hours emergencies now."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-after-hours-emergency-calls",
+   "summary": "Plumbing forum thread 'Anyone else losing jobs to missed calls?'; owners describe auto-texts like 'on a job, will call back within 2 hours'. Page blocked here; seen in search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.plumbingzone.com/threads/anyone-else-losing-jobs-to-missed-calls.91027/"
+  },
+  {
+   "pain_point_id": "PP-after-hours-emergency-calls",
+   "summary": "CBS local reports: plumbers expect burst-pipe calls when pipes thaw; heating repair demand rises alongside; some homeowners wait days in big freezes.",
+   "level": "search_snippet",
+   "url": "https://www.cbsnews.com/philadelphia/news/deep-freeze-places-plumbers-in-high-demand"
+  },
+  {
+   "url": "https://stacker.com/stories/small-business/seasonal-search-shifts-home-services-demand-what-spikes-when-and-how-stay",
+   "summary": "Stacker: furnace repair searches rise sharply in January.",
+   "level": "search_snippet"
+  }
+ ],
+ "psychological_shift": "From 'nobody needs me at 2am' to 'the 2am call is the best job'.",
+ "format": "talking-head",
+ "title": "The furnace that dies at 2am",
+ "hook": {
+  "spoken": "Picture this: it's 2am, it's freezing, and the furnace just died.",
+  "on_screen_text": "2am. Freezing. Furnace dead.",
+  "visual_hook": "Dark room, your face lit by a phone screen."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Picture this: it's 2am, it's freezing, and the furnace just died."
+  },
+  {
+   "section": "loss",
+   "line": "A homeowner calls the first HVAC company on Google. Voicemail. Calls the second. Voicemail. The third one picks up, or texts back. That company gets the job, and probably the replacement next year."
+  },
+  {
+   "section": "cause",
+   "line": "Around one in ten calls to the trades come after hours, according to ServiceTitan. Most small companies have nothing answering them."
+  },
+  {
+   "section": "urgency",
+   "line": "Furnace repair searches jump in January. More of those 2am calls are coming."
+  },
+  {
+   "section": "action",
+   "line": "So tonight, call your own number after hours. Hear what your customer hears."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "2am. Freezing. Furnace dead."
+  },
+  {
+   "section": "loss",
+   "text": "Voicemail. Voicemail. Third one answers."
+  },
+  {
+   "section": "cause",
+   "text": "~1 in 10 calls after hours (ServiceTitan)"
+  },
+  {
+   "section": "action",
+   "text": "Call your own number tonight"
+  }
+ ],
+ "broll": [
+  "Stock: dark house at night, thermostat close-up"
+ ],
+ "recording_instructions": "Sit down, closer framing, lower energy. Tell it like you're telling a mate. Pause before the turn in the story.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 35,
+ "caption": "At 2am the job goes to whoever answers. Call your own number after hours tonight. Hear what your customer hears.",
+ "hashtags": [
+  "#hvac",
+  "#hvaclife",
+  "#hvacbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Share with an HVAC owner who switches off at night",
+ "end_card_text": "Who answers at 2am?",
+ "business_outcome": "HVAC owners testing after-hours; primes AI receptionist.",
+ "claims": [
+  {
+   "claim": "Around 10.7-12.1% of calls to the trades arrive after hours",
+   "source": "ServiceTitan call trends in the trades (search snippet): https://www.servicetitan.com/guides/call-trends-in-the-trades"
+  },
+  {
+   "claim": "Furnace repair searches rise in January",
+   "source": "Stacker seasonal search shifts (reported +137%, not spoken)"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 23,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 8,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 91,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential hvac company: the night and weekend emergency calls go to voicemail"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261217-08",
+ "date": "2026-12-17",
+ "slot": 8,
+ "funnel_stage": "BOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "21:00",
+ "publish_window": "before-bed",
+ "awareness_level": "solution-aware",
+ "segment": "cleaning",
+ "delivery_style": "website-audit",
+ "delivery_notes": "Fair, not mocking.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential cleaning company (2-15 cleaners) with recurring clients.",
+ "service": "website-funnel",
+ "pain": {
+  "pain_point_id": "PP-no-quote-path-website",
+  "pain_point": "Website can't take a quote request; visitors who won't call just leave.",
+  "root_cause": "Sites built as a business card (number + photos), not for capturing requests out of hours.",
+  "financial_consequence": "Invisible lost enquiries: the owner never knows they visited.",
+  "operational_consequence": "All enquiries forced onto the phone the owner can't answer.",
+  "personal_consequence": "Business looks less professional than it is.",
+  "seasonal_urgency": "Snow searches happen when snow is on the ground: now."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-no-quote-path-website",
+   "summary": "Audit advice: a visible customer-path gap is harder for an owner to dismiss than design taste.",
+   "level": "search_snippet",
+   "url": "https://ecommerceparadise.com/how-to-turn-a-local-business-website-audit-into-a-sales-conversation/"
+  },
+  {
+   "pain_point_id": "PP-no-quote-path-website",
+   "summary": "Vendor: storm searches happen on phones.",
+   "level": "search_snippet",
+   "url": "https://99calls.com/learn/snow-removal-google-ads"
+  }
+ ],
+ "psychological_shift": "From 'my site's fine' to 'my site makes people work to book'.",
+ "format": "website-audit",
+ "title": "3 things stopping bookings on a cleaning website",
+ "hook": {
+  "spoken": "Three things on this cleaning website that stop people booking.",
+  "on_screen_text": "3 things stopping bookings",
+  "visual_hook": "Your face, then a blurred cleaning site on the iPad."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Three things on this cleaning website that stop people booking."
+  },
+  {
+   "section": "loss",
+   "line": "One: no price range anywhere. Two: the quote form asks for nothing useful, no bedrooms, no bathrooms. Three: no booking link, just 'we'll be in touch'."
+  },
+  {
+   "section": "cause",
+   "line": "Each one adds a step. Every extra step loses people, especially on a phone at night."
+  },
+  {
+   "section": "urgency",
+   "line": "New-year cleaning bookings get decided over the holidays, on phones."
+  },
+  {
+   "section": "action",
+   "line": "If you want me to look at yours, DM me 'AUDIT'. I'll check it on a phone, test your enquiry form and send you a short video. Free."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "3 things stopping bookings"
+  },
+  {
+   "section": "loss",
+   "text": "No range · useless form · no booking link"
+  },
+  {
+   "section": "cause",
+   "text": "Every step loses people"
+  },
+  {
+   "section": "action",
+   "text": "DM 'AUDIT'"
+  }
+ ],
+ "broll": [
+  "Zoom into each problem area on the screen recording",
+  "Thumb tapping a phone screen"
+ ],
+ "recording_instructions": "Screen-record the site on the iPad (Control Centre > Screen Recording, mic on). Use a public site that is NOT a prospect; blur name, logo, phone number and URL in the edit. Face-cam clip for the hook and action.",
+ "editing_instructions": "website-audit template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second. Blur all identifying details.",
+ "estimated_duration_s": 35,
+ "caption": "DM 'AUDIT' and I'll check your site on a phone, test your enquiry form and send you a short video. No business named in this video.",
+ "hashtags": [
+  "#cleaningbusiness",
+  "#housecleaning",
+  "#cleaningcompany",
+  "#smallbusiness"
+ ],
+ "cta": "DM 'AUDIT'",
+ "end_card_text": "DM 'AUDIT'",
+ "business_outcome": "AUDIT DMs from cleaning owners; books website discovery calls.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 13,
+   "seasonal_urgency": 13,
+   "credibility": 9,
+   "commercial_purpose": 10,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential cleaning company: the website can't take a quote request; visitors who won't call just leave"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "A public cleaning website that is NOT a prospect; blur identifying details. Adjust the three problems to what it shows. resources/audit-checklist.md."
+}

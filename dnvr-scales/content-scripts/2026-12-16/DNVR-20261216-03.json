@@ -1,0 +1,140 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261216-03",
+ "date": "2026-12-16",
+ "slot": 3,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "11:00",
+ "publish_window": "mid-morning",
+ "awareness_level": "problem-aware",
+ "segment": "garage-floor-coating",
+ "delivery_style": "uncomfortable-truth",
+ "delivery_notes": "Blunt but friendly.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a garage floor coating / epoxy company doing in-home estimates.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-slow-callback",
+  "pain_point": "Calling back at the end of the day, after the customer has booked someone else.",
+  "root_cause": "Callbacks wait until the job is done; there's no instant response.",
+  "financial_consequence": "Lost jobs despite 'calling everyone back'.",
+  "operational_consequence": "Wasted calls to people who already hired someone.",
+  "personal_consequence": "Frustration: 'I did call them back'.",
+  "seasonal_urgency": "Constant."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-slow-callback",
+   "summary": "CallTrackingMetrics/Dynata consumer survey: a speedy response was the #1 deciding factor for 60% of customers hiring a home services company (vendor-commissioned).",
+   "level": "search_snippet",
+   "url": "https://my.calltrackingmetrics.com/hubfs/CTM%20for%20Home%20Services%20%5BDynata%20Data%5D.pdf"
+  },
+  {
+   "pain_point_id": "PP-slow-callback",
+   "summary": "Search summary: ServiceTitan's 2026 residential survey found only about half of contractors respond to new leads within the first hour (exact page not confirmed).",
+   "level": "search_snippet",
+   "url": "https://www.servicetitan.com/blog/speed-to-lead-ai-virtual-agent"
+  }
+ ],
+ "psychological_shift": "From 'they went cheaper' to 'they went faster'.",
+ "format": "talking-head",
+ "title": "You're not losing on price",
+ "hook": {
+  "spoken": "Epoxy guys: you're probably not losing jobs on price. You're losing them on callback time.",
+  "on_screen_text": "You're losing on callback time",
+  "visual_hook": "You look at a stopwatch on your phone, then at the camera."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Epoxy guys: you're probably not losing jobs on price. You're losing them on callback time."
+  },
+  {
+   "section": "loss",
+   "line": "Someone fills in your form at lunch. You call back the next evening. By then, two other companies have already booked an estimate."
+  },
+  {
+   "section": "cause",
+   "line": "You're on a job all day, so enquiries wait until you're done. That's when they go cold."
+  },
+  {
+   "section": "urgency",
+   "line": "Winter is when people plan garage projects for spring. The ones who reply first get the estimates."
+  },
+  {
+   "section": "action",
+   "line": "So this week, time how long it takes you to reply to each new enquiry. If it's hours, that's your problem, not your price."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "You're losing on callback time"
+  },
+  {
+   "section": "loss",
+   "text": "Next-day callback = already booked"
+  },
+  {
+   "section": "cause",
+   "text": "On a job all day"
+  },
+  {
+   "section": "action",
+   "text": "Time your replies this week"
+  }
+ ],
+ "broll": [
+  "Stock: a quiet van yard or workshop early morning",
+  "Phone face-down on a table, not ringing"
+ ],
+ "recording_instructions": "Phone on a tripod at eye level, tight head-and-shoulders, window light in front. Slow and calm; no smile on the hook. One take per section is fine.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "In a CallTrackingMetrics survey, a fast response was the top deciding factor for most customers. Time your replies this week.",
+ "hashtags": [
+  "#epoxyfloors",
+  "#garagefloor",
+  "#epoxybusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and time your replies",
+ "end_card_text": "Reply before they compare",
+ "business_outcome": "Epoxy owners measuring response time; primes AI receptionist / instant reply.",
+ "claims": [
+  {
+   "claim": "A speedy response was the #1 deciding factor for 60% of customers hiring a home services company",
+   "source": "CallTrackingMetrics / Dynata (vendor-commissioned), in caption only, not spoken"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a garage floor coating / epoxy company doing in-home estimates.: the calling back at the end of the day, after the customer has booked someone else"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

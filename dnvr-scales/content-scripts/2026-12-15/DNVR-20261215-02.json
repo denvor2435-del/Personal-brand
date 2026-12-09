@@ -1,0 +1,133 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261215-02",
+ "date": "2026-12-15",
+ "slot": 2,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "09:00",
+ "publish_window": "morning",
+ "awareness_level": "unaware",
+ "segment": "hvac",
+ "delivery_style": "myth-vs-reality",
+ "delivery_notes": "Flip the card on the word 'reality'.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential HVAC company (2-15 techs) in a cold-winter market.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-overestimated-answer-rate",
+  "pain_point": "Owners think they answer almost every call; they don't.",
+  "root_cause": "Missed calls aren't tracked; the owner only remembers the calls they took.",
+  "financial_consequence": "Lost jobs are invisible, so nothing gets fixed.",
+  "operational_consequence": "No data to decide on hiring or answering help.",
+  "personal_consequence": "False confidence; surprise when shown real numbers.",
+  "seasonal_urgency": "Not seasonal; urgent whenever volume rises."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-overestimated-answer-rate",
+   "summary": "Service Direct (2019): local home service companies estimated they answered 97% of calls; they actually answered 66%.",
+   "level": "search_snippet",
+   "url": "https://blog.servicedirect.com/home-service-call-performance-report"
+  }
+ ],
+ "psychological_shift": "From 'we don't miss calls' to 'I don't know how many we miss'.",
+ "format": "talking-head",
+ "title": "You think you answer 97% of calls",
+ "hook": {
+  "spoken": "You probably think you answer almost every call. The numbers say otherwise.",
+  "on_screen_text": "You don't answer as many calls as you think",
+  "visual_hook": "You hold up a card '97%', then flip it to '66%'."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "You probably think you answer almost every call. The numbers say otherwise."
+  },
+  {
+   "section": "loss",
+   "line": "Myth: we answer pretty much everything. Reality: in a Service Direct study, local home service companies thought they answered 97% of calls. They actually answered 66%."
+  },
+  {
+   "section": "cause",
+   "line": "You remember the calls you took, not the ones you never saw. Missed calls don't feel like anything."
+  },
+  {
+   "section": "urgency",
+   "line": "Cold snaps bring calls in waves. That's exactly when your real answer rate drops."
+  },
+  {
+   "section": "action",
+   "line": "So check your phone's call log for last week. Count answered against missed. Know your real number."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "You don't answer as many calls as you think"
+  },
+  {
+   "section": "loss",
+   "text": "Thought 97%. Actually 66% (Service Direct)"
+  },
+  {
+   "section": "cause",
+   "text": "You don't see what you missed"
+  },
+  {
+   "section": "action",
+   "text": "Count answered vs missed"
+  }
+ ],
+ "broll": [
+  "Text card 'MYTH' / 'REALITY'"
+ ],
+ "recording_instructions": "Tripod, mid-shot. Step to your left for 'myth', to your right for 'reality' (or hold up two cards). Keep it punchy.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 33,
+ "caption": "You remember the calls you took, not the ones you missed. Check your real answer rate this week.",
+ "hashtags": [
+  "#hvac",
+  "#hvaclife",
+  "#hvacbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Share this with an HVAC owner who 'never misses a call'",
+ "end_card_text": "Know your real answer rate",
+ "business_outcome": "HVAC owners auditing answer rates; primes AI receptionist.",
+ "claims": [
+  {
+   "claim": "Companies estimated they answered 97% of calls; actually answered 66%",
+   "source": "Service Direct home service call performance report (2019): https://blog.servicedirect.com/home-service-call-performance-report"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 9,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential hvac company: the owners think they answer almost every call; they don't"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

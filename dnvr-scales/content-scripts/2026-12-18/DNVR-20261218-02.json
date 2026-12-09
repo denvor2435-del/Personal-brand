@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261218-02",
+ "date": "2026-12-18",
+ "slot": 2,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "09:00",
+ "publish_window": "morning",
+ "awareness_level": "problem-aware",
+ "segment": "snow-removal",
+ "delivery_style": "humorous-skit",
+ "delivery_notes": "Exaggerate the repeated 'Yep, coming'. Then calm, practical.",
+ "niche": "us-home-services",
+ "target_audience": "Owner-operator of a snow removal company with residential and commercial routes.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-storm-status-calls",
+  "pain_point": "During storms the phone floods with 'are you coming today?' calls.",
+  "root_cause": "No proactive updates; every customer has to call to find out.",
+  "financial_consequence": "Time spent on status calls instead of plowing; annoyed customers cancel.",
+  "operational_consequence": "Routes slow down; calls missed from new customers.",
+  "personal_consequence": "Stress and no sleep during storms.",
+  "seasonal_urgency": "Every snow event this winter."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-storm-status-calls",
+   "summary": "Routing vendor: during storms, 'are you coming today?' calls flood operators; recommends proactive route texts.",
+   "level": "search_snippet",
+   "url": "https://www.upperinc.com/blog/stop-snow-removal-customer-calls-during-a-storm.md"
+  }
+ ],
+ "psychological_shift": "From 'customers are annoying' to 'customers are uninformed'.",
+ "format": "talking-head",
+ "title": "'Are you coming today?'",
+ "hook": {
+  "spoken": "Snow guys, how many 'are you coming today?' calls did you get last storm?",
+  "on_screen_text": "'Are you coming today?'",
+  "visual_hook": "You in a beanie, phone ringing nonstop, answering 'Yep, coming' over and over."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Snow guys, how many 'are you coming today?' calls did you get last storm?"
+  },
+  {
+   "section": "loss",
+   "line": "Yep. Coming. Yes, today. Yes, you're on the list. Every call is someone you already plough for, and every one slows the route."
+  },
+  {
+   "section": "cause",
+   "line": "They call because they don't know. Nobody's told them where they are on the list."
+  },
+  {
+   "section": "urgency",
+   "line": "Every storm this winter will do the same, unless you change one thing."
+  },
+  {
+   "section": "action",
+   "line": "So before the next storm, set up one text to all your customers: 'Storm today. You're on the route. Expect us by mid-afternoon.'"
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "'Are you coming today?'"
+  },
+  {
+   "section": "loss",
+   "text": "Every call slows the route"
+  },
+  {
+   "section": "cause",
+   "text": "They don't know where they are"
+  },
+  {
+   "section": "action",
+   "text": "One storm text to everyone"
+  }
+ ],
+ "broll": [
+  "Beanie and gloves props",
+  "Stock: plough truck in falling snow"
+ ],
+ "recording_instructions": "Play both roles; change one prop per character. Film each character's lines as separate clips, then face-cam for the lesson and action.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 34,
+ "caption": "Most 'are you coming?' calls are just people who don't know. Text the whole route before the next storm.",
+ "hashtags": [
+  "#snowremoval",
+  "#snowplowing",
+  "#snowbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Tag a snow guy who lives this",
+ "end_card_text": "One text saves 50 calls? Try it",
+ "business_outcome": "Snow owners using route texts; positions AI receptionist and automated messaging.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 15,
+   "seasonal_urgency": 14,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner-operator of a snow removal company with residential and commercial routes.: the during storms the phone floods with 'are you coming today?' calls"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

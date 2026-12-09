@@ -1,0 +1,134 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261217-01",
+ "date": "2026-12-17",
+ "slot": 1,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "07:00",
+ "publish_window": "morning",
+ "awareness_level": "problem-aware",
+ "segment": "cleaning",
+ "delivery_style": "direct-to-camera",
+ "delivery_notes": "Morning, coffee, slightly fed up. Then practical.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential cleaning company (2-15 cleaners) with recurring clients.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-crew-paid-to-wait",
+  "pain_point": "Crew on the clock with no booked work: wages paid to wait for the phone.",
+  "root_cause": "Marketing only switched on when the calendar is already empty, so demand arrives weeks after the gap.",
+  "financial_consequence": "Wages, van costs and insurance run whether jobs exist or not.",
+  "operational_consequence": "Owner scrambles for filler jobs or sends people home.",
+  "personal_consequence": "Dread every quiet Monday; guilt about staff hours.",
+  "seasonal_urgency": "January and February are the slowest months for many trades."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-crew-paid-to-wait",
+   "summary": "Jobber Home Service Economic Report: Q4 seasonal pattern including a December rebound; growth tied to pricing and job mix.",
+   "level": "search_snippet",
+   "url": "https://www.getjobber.com/home-service-reports/november-2026"
+  },
+  {
+   "pain_point_id": "PP-crew-paid-to-wait",
+   "summary": "NFIB 2026: labour quality/availability the top single problem (26% in Sept per secondary summary); insurance cost named by 13% in Jan 2026, highest since Dec 2018.",
+   "level": "search_snippet",
+   "url": "https://www.nfib.com/news/analysis/small-business-optimism-remains-steadily-above-historical-average/"
+  }
+ ],
+ "psychological_shift": "From 'cancellations are bad luck' to 'cancellations need a backup list'.",
+ "format": "talking-head",
+ "title": "The 7am cancellation",
+ "hook": {
+  "spoken": "It's 7am, and your 9 o'clock clean just cancelled.",
+  "on_screen_text": "7am cancellation",
+  "visual_hook": "You look at a phone notification, sigh, put it down."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "It's 7am, and your 9 o'clock clean just cancelled."
+  },
+  {
+   "section": "loss",
+   "line": "Your cleaner's already on the way. You either pay them for a gap, or send them home and risk losing them."
+  },
+  {
+   "section": "cause",
+   "line": "There's no waitlist, no list of people who wanted a slot. So the gap stays empty."
+  },
+  {
+   "section": "urgency",
+   "line": "Holiday weeks bring more last-minute cancellations, and more people wanting a one-off clean."
+  },
+  {
+   "section": "action",
+   "line": "So start a waitlist this week: anyone who asked for a slot you couldn't give. Next cancellation, text the list."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "7am cancellation"
+  },
+  {
+   "section": "loss",
+   "text": "Pay for the gap or send them home"
+  },
+  {
+   "section": "cause",
+   "text": "No waitlist"
+  },
+  {
+   "section": "action",
+   "text": "Start a waitlist this week"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone screen with missed calls (your own phone, no real names)"
+ ],
+ "recording_instructions": "Tripod at eye level, mid-shot, window light in front. Talk to one owner, not 'guys'. Natural pace.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 30,
+ "caption": "A cancellation is only a loss if nobody's waiting. Start a waitlist this week.",
+ "hashtags": [
+  "#cleaningbusiness",
+  "#housecleaning",
+  "#cleaningcompany",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and start your waitlist",
+ "end_card_text": "Start a waitlist",
+ "business_outcome": "Cleaning owners building waitlists; positions lead generation and reactivation.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 6,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential cleaning company: the crew on the clock with no booked work: wages paid to wait for the phone"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

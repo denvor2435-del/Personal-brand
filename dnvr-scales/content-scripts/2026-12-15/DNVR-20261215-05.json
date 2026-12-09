@@ -1,0 +1,135 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261215-05",
+ "date": "2026-12-15",
+ "slot": 5,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "15:00",
+ "publish_window": "afternoon",
+ "awareness_level": "problem-aware",
+ "segment": "auto-services",
+ "delivery_style": "walk-and-talk",
+ "delivery_notes": "Walk briskly; casual but direct.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of an independent auto repair shop with a small front desk.",
+ "service": "quote-follow-up",
+ "pain": {
+  "pain_point_id": "PP-auto-declined-work-no-followup",
+  "pain_point": "Declined repairs are never followed up, so approved-later work goes elsewhere.",
+  "root_cause": "No system logs declined items and reminds the customer.",
+  "financial_consequence": "Work already diagnosed and quoted goes to another shop or never happens.",
+  "operational_consequence": "Advisors forget; the list lives on paper.",
+  "personal_consequence": "Frustration that customers 'shop around'.",
+  "seasonal_urgency": "Winter safety items (tyres, brakes, batteries) are timely now."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-auto-declined-work-no-followup",
+   "summary": "Messaging vendor: lapsed service customers can be won back with a direct text, often the same week.",
+   "level": "search_snippet",
+   "url": "https://www.kenect.com/blog/how-to-get-lapsed-service-customers-back-this-week"
+  },
+  {
+   "pain_point_id": "PP-auto-declined-work-no-followup",
+   "summary": "Shop-owner newsletter: best customers drift away quietly; declined work and lapsed visits go unchased.",
+   "level": "search_snippet",
+   "url": "https://buttondown.com/shopownerweekly/archive/your-best-customers-are-leaving-they-just-havent/"
+  }
+ ],
+ "psychological_shift": "From 'they declined' to 'they haven't been asked again'.",
+ "format": "talking-head",
+ "title": "The brake job they said no to",
+ "hook": {
+  "spoken": "That brake job your customer said no to last month? Someone else is doing it.",
+  "on_screen_text": "They said no to the brakes",
+  "visual_hook": "You walk past parked cars and hold up a printed repair order (blurred)."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "That brake job your customer said no to last month? Someone else is doing it."
+  },
+  {
+   "section": "loss",
+   "line": "You did the inspection, wrote it up, quoted it. They said 'not today'. Then nothing. When they're ready, they'll go wherever's closest."
+  },
+  {
+   "section": "cause",
+   "line": "Declined work sits on old repair orders. Nobody reminds the customer."
+  },
+  {
+   "section": "urgency",
+   "line": "Winter makes brakes, tyres and batteries a safety issue now, not later."
+  },
+  {
+   "section": "action",
+   "line": "So pull last month's declined work and text each customer about the exact item: 'Still want us to do those front brakes before the ice?'"
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "They said no to the brakes"
+  },
+  {
+   "section": "loss",
+   "text": "Diagnosed, quoted, then silence"
+  },
+  {
+   "section": "cause",
+   "text": "Declined work nobody chases"
+  },
+  {
+   "section": "action",
+   "text": "Text about the exact item"
+  }
+ ],
+ "broll": [
+  "Wide shot of you walking",
+  "Close-up of typing a text on your phone"
+ ],
+ "recording_instructions": "Walk outside in daylight, phone hand-held at arm's length or on a gimbal, wide lens, clip mic on. Keep walking through the cuts.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 33,
+ "caption": "Declined work isn't lost work. It's work nobody followed up. Text each customer about the exact item this week.",
+ "hashtags": [
+  "#autorepair",
+  "#autoshop",
+  "#mechanicshop",
+  "#smallbusiness"
+ ],
+ "cta": "Do it this week, then visit the profile",
+ "end_card_text": "Follow up the 'not today'",
+ "business_outcome": "Auto shop owners chasing declined work; positions automated follow-up.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of an independent auto repair shop with a small front desk.: the declined repairs are never followed up, so approved-later work goes elsewhere"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

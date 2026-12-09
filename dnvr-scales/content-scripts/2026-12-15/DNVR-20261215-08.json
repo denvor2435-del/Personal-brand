@@ -1,0 +1,135 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261215-08",
+ "date": "2026-12-15",
+ "slot": 8,
+ "funnel_stage": "BOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "21:00",
+ "publish_window": "before-bed",
+ "awareness_level": "solution-aware",
+ "segment": "roofing",
+ "delivery_style": "objection-response",
+ "delivery_notes": "Acknowledge the objection properly before answering. No eye-rolling.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential roofing company (crew of 3-15) relying on calls and inspections.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-distrust-of-marketing",
+  "pain_point": "Burned by agencies and lead companies, so won't trust anyone selling marketing.",
+  "root_cause": "Past contracts, shared leads, vanity reports.",
+  "financial_consequence": "Under-investing in what would work; doing nothing.",
+  "operational_consequence": "Stays dependent on referrals.",
+  "personal_consequence": "Scepticism, defensiveness.",
+  "seasonal_urgency": "Not seasonal."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-distrust-of-marketing",
+   "summary": "ContractorTalk thread 'tired of lead and seo fees': paid several lead/SEO companies a few hundred a month, got promises but no results. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.contractortalk.com/threads/tired-of-lead-and-seo-fees.248529/"
+  },
+  {
+   "pain_point_id": "PP-distrust-of-marketing",
+   "summary": "Trustpilot reviews of the same agency: slow offboarding, little ad-spend transparency, 'they keep you in contract, they take your money', left with no website after contract.",
+   "level": "search_snippet",
+   "url": "https://ca.trustpilot.com/review/scorpion.co"
+  }
+ ],
+ "psychological_shift": "From 'ads don't work' to 'I couldn't see what was happening'.",
+ "format": "direct-response",
+ "title": "'Advertising doesn't work for us'",
+ "hook": {
+  "spoken": "'Advertising doesn't work for roofers like us.' Here's what's usually going on.",
+  "on_screen_text": "'Advertising doesn't work for us'",
+  "visual_hook": "You read the comment off your phone, then look up."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "'Advertising doesn't work for roofers like us.' Here's what's usually going on."
+  },
+  {
+   "section": "loss",
+   "line": "Most roofers who say that tried something, paid for months, and couldn't tell what came of it. That's fair."
+  },
+  {
+   "section": "cause",
+   "line": "Usually it's not that ads can't work. Calls weren't tracked, nobody answered fast, or the site lost them. You can't fix what you can't see."
+  },
+  {
+   "section": "urgency",
+   "line": "Spring budgets get set in January. Don't repeat the same blind spend."
+  },
+  {
+   "section": "action",
+   "line": "If you want, DM me 'AUDIT'. I'll test-call your business, check your site on a phone and your Google profile, and send you a short video of what I find. Free."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "'Advertising doesn't work for us'"
+  },
+  {
+   "section": "loss",
+   "text": "Paid for months, couldn't see results"
+  },
+  {
+   "section": "cause",
+   "text": "Not tracked · not answered · site lost them"
+  },
+  {
+   "section": "action",
+   "text": "DM 'AUDIT'"
+  }
+ ],
+ "broll": [
+  "Screenshot-style comment card with the objection (typed by you, no real names)"
+ ],
+ "recording_instructions": "Start by reading the objection off your phone as if it's a comment, then look up and answer. Tripod, mid-shot.",
+ "editing_instructions": "direct-response template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 38,
+ "caption": "If ads 'didn't work', it's often tracking, answering or the site. DM 'AUDIT' and I'll send you a short video of what I find: test call, site on a phone, Google profile.",
+ "hashtags": [
+  "#roofing",
+  "#roofer",
+  "#roofingcontractor",
+  "#smallbusiness"
+ ],
+ "cta": "DM 'AUDIT'",
+ "end_card_text": "DM 'AUDIT'",
+ "business_outcome": "AUDIT DMs from roofers; books discovery calls.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 13,
+   "seasonal_urgency": 13,
+   "credibility": 9,
+   "commercial_purpose": 10,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential roofing company: the burned by agencies and lead companies, so won't trust anyone selling marketing"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "resources/audit-checklist.md (the free audit you deliver)."
+}

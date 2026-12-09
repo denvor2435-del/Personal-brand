@@ -1,0 +1,140 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261214-01",
+ "date": "2026-12-14",
+ "slot": 1,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "07:00",
+ "publish_window": "morning",
+ "awareness_level": "problem-aware",
+ "segment": "home-services",
+ "delivery_style": "uncomfortable-truth",
+ "delivery_notes": "Dead calm, slightly uncomfortable. Let the first line land before you move.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a US home service business (2-15 staff) who still answers the phone and does the estimates.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-crew-paid-to-wait",
+  "pain_point": "Crew on the clock with no booked work: wages paid to wait for the phone.",
+  "root_cause": "Marketing only switched on when the calendar is already empty, so demand arrives weeks after the gap.",
+  "financial_consequence": "Wages, van costs and insurance run whether jobs exist or not.",
+  "operational_consequence": "Owner scrambles for filler jobs or sends people home.",
+  "personal_consequence": "Dread every quiet Monday; guilt about staff hours.",
+  "seasonal_urgency": "January and February are the slowest months for many trades."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-crew-paid-to-wait",
+   "summary": "Jobber Home Service Economic Report: Q4 seasonal pattern including a December rebound; growth tied to pricing and job mix.",
+   "level": "search_snippet",
+   "url": "https://www.getjobber.com/home-service-reports/november-2026"
+  },
+  {
+   "pain_point_id": "PP-crew-paid-to-wait",
+   "summary": "NFIB 2026: labour quality/availability the top single problem (26% in Sept per secondary summary); insurance cost named by 13% in Jan 2026, highest since Dec 2018.",
+   "level": "search_snippet",
+   "url": "https://www.nfib.com/news/analysis/small-business-optimism-remains-steadily-above-historical-average/"
+  }
+ ],
+ "psychological_shift": "From 'it's a quiet week' to 'quiet weeks are booked (or not) six weeks earlier'.",
+ "format": "talking-head",
+ "title": "You're paying your crew to wait for the phone",
+ "hook": {
+  "spoken": "It's nine on Monday. Your crew's in the shop, waiting for the phone.",
+  "on_screen_text": "Your crew is waiting for the phone",
+  "visual_hook": "You stand still, arms folded, looking at a silent phone on the table."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "It's nine on Monday. Your crew's in the shop, waiting for the phone."
+  },
+  {
+   "section": "loss",
+   "line": "Every hour they stand there, you're paying wages, van costs and insurance for work that doesn't exist yet."
+  },
+  {
+   "section": "cause",
+   "line": "Most owners only start marketing once the calendar's already empty. But the calls from that marketing land weeks later."
+  },
+  {
+   "section": "urgency",
+   "line": "January is slow for a lot of trades. If you start then, you're paying for February's quiet now."
+  },
+  {
+   "section": "action",
+   "line": "So look at your calendar for January today. If there are gaps, start filling them this week, not when they arrive."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Your crew is waiting for the phone"
+  },
+  {
+   "section": "loss",
+   "text": "Wages, vans, insurance: still running"
+  },
+  {
+   "section": "cause",
+   "text": "Marketing starts too late"
+  },
+  {
+   "section": "action",
+   "text": "Check January's calendar today"
+  }
+ ],
+ "broll": [
+  "Stock: a quiet van yard or workshop early morning",
+  "Phone face-down on a table, not ringing"
+ ],
+ "recording_instructions": "Phone on a tripod at eye level, tight head-and-shoulders, window light in front. Slow and calm; no smile on the hook. One take per section is fine.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 34,
+ "caption": "An empty Monday isn't bad luck. It's usually marketing that started too late. Check January's calendar today. Save this for Monday.",
+ "hashtags": [
+  "#homeservices",
+  "#smallbusinessowner",
+  "#contractor",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and check January's calendar today",
+ "end_card_text": "Fill January before January",
+ "business_outcome": "Owners who recognise the gap; primes lead generation offer.",
+ "claims": [
+  {
+   "claim": "January is slow for a lot of trades",
+   "source": "Jobber Home Service Economic Reports (seasonal pattern); SEASONAL_INTELLIGENCE.md"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a us home service business: the crew on the clock with no booked work: wages paid to wait for the phone"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

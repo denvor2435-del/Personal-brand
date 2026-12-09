@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261217-03",
+ "date": "2026-12-17",
+ "slot": 3,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "11:00",
+ "publish_window": "mid-morning",
+ "awareness_level": "unaware",
+ "segment": "electrical",
+ "delivery_style": "uncomfortable-truth",
+ "delivery_notes": "Slight wince on 'you're also ignoring new customers'.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential electrical contracting business (1-10 electricians).",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-ignoring-unknown-numbers",
+  "pain_point": "Ignoring unknown numbers because of spam, and missing real customers.",
+  "root_cause": "Spam calls train owners not to pick up.",
+  "financial_consequence": "New customers are always unknown numbers.",
+  "operational_consequence": "Real leads screened out with spam.",
+  "personal_consequence": "Annoyance and suspicion of every call.",
+  "seasonal_urgency": "Not seasonal."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-ignoring-unknown-numbers",
+   "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+   "level": "unverified",
+   "source": "hypothesis"
+  }
+ ],
+ "psychological_shift": "From 'I don't answer unknown numbers' to 'my next customer is an unknown number'.",
+ "format": "talking-head",
+ "title": "Ignoring unknown numbers is ignoring customers",
+ "hook": {
+  "spoken": "If you ignore unknown numbers because of spam, you're also ignoring new customers.",
+  "on_screen_text": "Unknown numbers = new customers",
+  "visual_hook": "Phone screen showing 'Unknown' calling; you swipe it away."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "If you ignore unknown numbers because of spam, you're also ignoring new customers."
+  },
+  {
+   "section": "loss",
+   "line": "Every new customer is an unknown number. You screen them out with the spam calls."
+  },
+  {
+   "section": "cause",
+   "line": "Spam is real. But the fix isn't 'never answer'. It's having something that answers for you and sorts real callers from junk."
+  },
+  {
+   "section": "urgency",
+   "line": "Before the holidays people book electricians for lights, extensions and panel worries. Those are unknown numbers too."
+  },
+  {
+   "section": "action",
+   "line": "So switch on your phone's spam filter, and set up an auto-text for missed calls. Real customers will reply."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Unknown numbers = new customers"
+  },
+  {
+   "section": "loss",
+   "text": "Screened out with the spam"
+  },
+  {
+   "section": "cause",
+   "text": "Fix: filter + auto-text"
+  },
+  {
+   "section": "action",
+   "text": "Set it up today"
+  }
+ ],
+ "broll": [
+  "Stock: a quiet van yard or workshop early morning",
+  "Phone face-down on a table, not ringing"
+ ],
+ "recording_instructions": "Phone on a tripod at eye level, tight head-and-shoulders, window light in front. Slow and calm; no smile on the hook. One take per section is fine.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 33,
+ "caption": "Every new customer is an unknown number. Turn on spam filtering and an auto-text for missed calls.",
+ "hashtags": [
+  "#electrician",
+  "#electricalcontractor",
+  "#electrical",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and set it up today",
+ "end_card_text": "Filter spam, not customers",
+ "business_outcome": "Electricians fixing call screening; primes missed-call recovery.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential electrical contracting business: the ignoring unknown numbers because of spam, and missing real customers"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

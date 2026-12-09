@@ -1,0 +1,128 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261218-06",
+ "date": "2026-12-18",
+ "slot": 6,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "17:00",
+ "publish_window": "afternoon",
+ "awareness_level": "problem-aware",
+ "segment": "plumbing",
+ "delivery_style": "screen-recording",
+ "delivery_notes": "Show the real tool; use your own site or a demo site, not a prospect's.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential plumbing company (1-10 plumbers) that takes emergency calls.",
+ "service": "website-funnel",
+ "pain": {
+  "pain_point_id": "PP-slow-mobile-site",
+  "pain_point": "Website is slow or awkward on a phone.",
+  "root_cause": "Built years ago for desktop; heavy images; tiny buttons.",
+  "financial_consequence": "Visitors leave before calling.",
+  "operational_consequence": "Ad spend wasted on a site that loses visitors.",
+  "personal_consequence": "Unaware.",
+  "seasonal_urgency": "Emergency searches are on phones."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-slow-mobile-site",
+   "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+   "level": "unverified",
+   "source": "hypothesis"
+  }
+ ],
+ "psychological_shift": "From 'my site's fine on my computer' to 'my site loses people on phones'.",
+ "format": "screen-tutorial",
+ "title": "Test your website speed in 30 seconds",
+ "hook": {
+  "spoken": "If your plumbing site takes ages to load on a phone, people are hitting back.",
+  "on_screen_text": "Slow site = they hit back",
+  "visual_hook": "Screen recording: Google PageSpeed Insights with a test URL (yours or a demo)."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "If your plumbing site takes ages to load on a phone, people are hitting back."
+  },
+  {
+   "section": "loss",
+   "line": "Someone with a burst pipe isn't waiting for your homepage to load. They're tapping the next result."
+  },
+  {
+   "section": "cause",
+   "line": "Big images, old themes, plugins nobody removed. Built once, never checked."
+  },
+  {
+   "section": "urgency",
+   "line": "Frozen-pipe season means urgent searches on phones. Your speed matters most now."
+  },
+  {
+   "section": "action",
+   "line": "So go to PageSpeed Insights, paste your website, check the mobile score. If it's red, that's your first fix."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Slow site = they hit back"
+  },
+  {
+   "section": "loss",
+   "text": "Burst pipe ≠ patient"
+  },
+  {
+   "section": "cause",
+   "text": "Built once, never checked"
+  },
+  {
+   "section": "action",
+   "text": "Check PageSpeed Insights"
+  }
+ ],
+ "broll": [
+  "Zoom on the key parts of the screen recording"
+ ],
+ "recording_instructions": "Screen-record the iPad (mic on) while you talk through it. Separate face-cam clip for the hook and action.",
+ "editing_instructions": "screen-tutorial template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 28,
+ "caption": "Test your site at PageSpeed Insights (free, by Google). If the mobile score is red, fix that before spending on ads.",
+ "hashtags": [
+  "#plumbing",
+  "#plumber",
+  "#plumbingbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Test it today, then visit the profile",
+ "end_card_text": "Check your mobile score",
+ "business_outcome": "Plumbers testing site speed; positions website rebuilds.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential plumbing company: the website is slow or awkward on a phone"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261214-07",
+ "date": "2026-12-14",
+ "slot": 7,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "19:00",
+ "publish_window": "evening",
+ "awareness_level": "unaware",
+ "segment": "home-services",
+ "delivery_style": "myth-vs-reality",
+ "delivery_notes": "Evening energy: reflective, not shouty.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a US home service business (2-15 staff) who still answers the phone and does the estimates.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-fully-booked-low-margin",
+  "pain_point": "Fully booked but not profitable: busy with low-value jobs.",
+  "root_cause": "Marketing attracts whatever calls, not the work the owner wants.",
+  "financial_consequence": "Hours spent on low-margin work crowd out profitable jobs.",
+  "operational_consequence": "Long days with little left after costs.",
+  "personal_consequence": "Exhausted and confused why busy doesn't mean money.",
+  "seasonal_urgency": "Rising costs (insurance, labour) squeeze margins this winter."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-fully-booked-low-margin",
+   "summary": "Jobber Home Service Economic Report: Q4 seasonal pattern including a December rebound; growth tied to pricing and job mix.",
+   "level": "search_snippet",
+   "url": "https://www.getjobber.com/home-service-reports/november-2026"
+  },
+  {
+   "pain_point_id": "PP-fully-booked-low-margin",
+   "summary": "NFIB 2026: labour quality/availability the top single problem (26% in Sept per secondary summary); insurance cost named by 13% in Jan 2026, highest since Dec 2018.",
+   "level": "search_snippet",
+   "url": "https://www.nfib.com/news/analysis/small-business-optimism-remains-steadily-above-historical-average/"
+  },
+  {
+   "url": "https://www.nfib.com/news/analysis/small-business-optimism-remains-steadily-above-historical-average/",
+   "summary": "NFIB 2026: insurance cost named by 13% in Jan 2026, highest since Dec 2018.",
+   "level": "search_snippet"
+  }
+ ],
+ "psychological_shift": "From 'busy means good' to 'the right jobs mean good'.",
+ "format": "talking-head",
+ "title": "Fully booked doesn't mean you're making money",
+ "hook": {
+  "spoken": "Being fully booked doesn't mean you're making money.",
+  "on_screen_text": "Fully booked ≠ making money",
+  "visual_hook": "You point left at a card saying 'BOOKED', then right at one saying 'PROFIT'."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Being fully booked doesn't mean you're making money."
+  },
+  {
+   "section": "loss",
+   "line": "Myth: if the calendar's full, business is good. Reality: you can be busy all week on small, low-margin jobs and still have nothing left after wages and insurance."
+  },
+  {
+   "section": "cause",
+   "line": "Your marketing picks your work. If it brings any call, you get any job. That's how owners end up busy and broke."
+  },
+  {
+   "section": "urgency",
+   "line": "Costs keep going up. Small-business owners told NFIB insurance costs are at their highest concern since 2018."
+  },
+  {
+   "section": "action",
+   "line": "So tonight, look at last month's jobs and ask: which ones actually made money? That's the work to market for."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Fully booked ≠ making money"
+  },
+  {
+   "section": "loss",
+   "text": "Busy on low-margin jobs"
+  },
+  {
+   "section": "cause",
+   "text": "Your marketing picks your work"
+  },
+  {
+   "section": "action",
+   "text": "Which jobs made money last month?"
+  }
+ ],
+ "broll": [
+  "Text card 'MYTH' / 'REALITY'"
+ ],
+ "recording_instructions": "Tripod, mid-shot. Step to your left for 'myth', to your right for 'reality' (or hold up two cards). Keep it punchy.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "Busy and profitable aren't the same thing. Look at last month's jobs tonight. Which ones actually made money?",
+ "hashtags": [
+  "#homeservices",
+  "#smallbusinessowner",
+  "#contractor",
+  "#smallbusiness"
+ ],
+ "cta": "Comment 'BUSY' if this is you, and save it",
+ "end_card_text": "Market for the jobs that pay",
+ "business_outcome": "Owners re-evaluating their job mix; positions targeted lead generation.",
+ "claims": [
+  {
+   "claim": "Insurance cost named as top problem by 13% of owners in Jan 2026, highest since Dec 2018",
+   "source": "NFIB Small Business Economic Trends 2026 (via PP-thin-margins / nfib evidence)"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a us home service business: the fully booked but not profitable: busy with low-value jobs"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

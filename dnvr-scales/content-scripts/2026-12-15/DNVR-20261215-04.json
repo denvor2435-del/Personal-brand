@@ -1,0 +1,134 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261215-04",
+ "date": "2026-12-15",
+ "slot": 4,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "12:30",
+ "publish_window": "lunch",
+ "awareness_level": "problem-aware",
+ "segment": "roofing",
+ "delivery_style": "whiteboard-breakdown",
+ "delivery_notes": "Write as you talk; underline 'one number per channel' at the end.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential roofing company (crew of 3-15) relying on calls and inspections.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-no-call-tracking",
+  "pain_point": "Don't know which marketing actually makes the phone ring.",
+  "root_cause": "No call tracking or source tagging; 'how did you hear about us' is guesswork.",
+  "financial_consequence": "Money keeps going to channels that don't work.",
+  "operational_consequence": "Decisions made on gut feel.",
+  "personal_consequence": "Distrust of all marketing.",
+  "seasonal_urgency": "Before the next season's budget is set."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-no-call-tracking",
+   "summary": "ContractorTalk: a contractor reported an SEO service sending fake bot clicks; advice to track results with third-party software. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.contractortalk.com/threads/signs-your-seo-company-is-cheating.433105/"
+  }
+ ],
+ "psychological_shift": "From 'marketing is a guess' to 'I can measure which channel works'.",
+ "format": "whiteboard",
+ "title": "Which ad made your phone ring?",
+ "hook": {
+  "spoken": "Which ad made your phone ring last month? Don't know? Then you're guessing.",
+  "on_screen_text": "Which ad made the phone ring?",
+  "visual_hook": "You write 'Google? Facebook? Yard signs?' on a board with a question mark."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Which ad made your phone ring last month? Don't know? Then you're guessing."
+  },
+  {
+   "section": "loss",
+   "line": "You could be cutting the one channel that works and paying for the one that doesn't."
+  },
+  {
+   "section": "cause",
+   "line": "Every ad and listing sends calls to the same number. So every call looks the same."
+  },
+  {
+   "section": "urgency",
+   "line": "January is when roofers plan spring budgets. Plan blind and you'll repeat last year's mistakes."
+  },
+  {
+   "section": "action",
+   "line": "So give each channel its own tracking number before you spend another dollar. Then you'll know."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Which ad made the phone ring?"
+  },
+  {
+   "section": "loss",
+   "text": "Cutting the wrong channel"
+  },
+  {
+   "section": "cause",
+   "text": "One number for everything"
+  },
+  {
+   "section": "action",
+   "text": "One tracking number per channel"
+  }
+ ],
+ "broll": [
+  "Close-up of the marker writing each point"
+ ],
+ "recording_instructions": "Whiteboard or A3 paper on a wall; write no more than three words per point. Film wide enough to see the board and your face.",
+ "editing_instructions": "whiteboard template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 29,
+ "caption": "If every channel sends calls to one number, you'll never know what's working. One tracking number per channel.",
+ "hashtags": [
+  "#roofing",
+  "#roofer",
+  "#roofingcontractor",
+  "#smallbusiness"
+ ],
+ "cta": "Save this for your spring budget, and check the profile for more",
+ "end_card_text": "One number per channel",
+ "business_outcome": "Roofers asking about call tracking; positions lead gen with measurement.",
+ "claims": [
+  {
+   "claim": "Roofers plan spring promotions in January",
+   "source": "JobNimbus roofing marketing timing (search snippet)"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential roofing company: the don't know which marketing actually makes the phone ring"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Whiteboard or A3 paper and marker (see blockers)."
+}

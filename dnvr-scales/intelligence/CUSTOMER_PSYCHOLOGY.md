@@ -85,3 +85,8 @@ See `OBJECTION_DATABASE.md`. Top five: "I've been burned before", "customers hat
 - "If you can't name your cost per booked job, you don't know if your marketing works."
 - "Your best leads are customers you've already served."
 Say them with respect: the founder hasn't run a trade business, so frame as "here's what the data and owners say", never as a lecture.
+
+## 15. Added 2026-12-09: cleaners and auto shops [hypothesis until calls]
+- Cleaners fear the 7am cancellation and the quiet churn of recurring clients; they rarely see a quote ignored as a delivery problem.
+- Auto shop owners think the phone is "handled" because the service writer is there; they don't see the callers who hang up on hold.
+- Both feel "busy" is proof things work. The uncomfortable truth: busy and profitable aren't the same.

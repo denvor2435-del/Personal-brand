@@ -1,0 +1,140 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261218-08",
+ "date": "2026-12-18",
+ "slot": 8,
+ "funnel_stage": "BOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "21:00",
+ "publish_window": "before-bed",
+ "awareness_level": "solution-aware",
+ "segment": "home-services",
+ "delivery_style": "objection-response",
+ "delivery_notes": "Late, quiet, honest. You're on their side.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a US home service business (2-15 staff) who still answers the phone and does the estimates.",
+ "service": "quote-follow-up",
+ "pain": {
+  "pain_point_id": "PP-quotes-no-follow-up",
+  "pain_point": "Quotes sent, never followed up; prospects hire whoever followed up first.",
+  "root_cause": "Quoting happens between storms; follow-up depends on the owner remembering.",
+  "financial_consequence": "Time spent estimating is wasted; the job goes elsewhere.",
+  "operational_consequence": "Conversations buried in texts; no pipeline view.",
+  "personal_consequence": "Midnight 'I forgot to text them back' moments.",
+  "seasonal_urgency": "An open quote loses value fast once they hire someone else."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-quotes-no-follow-up",
+   "summary": "Contractor sales guide (roofing/exterior, adjacent): customers often get several quotes at once; consistent follow-up matters.",
+   "level": "search_snippet",
+   "url": "https://www.jobnimbus.com/blog/overcoming-the-top-sales-follow-up-mistakes-contractors-make"
+  },
+  {
+   "pain_point_id": "PP-quotes-no-follow-up",
+   "summary": "SIMA (search summary): follow up persistently, tailored to reliability concerns.",
+   "level": "search_snippet",
+   "url": "https://resources.sima.org/snow-and-ice-resource-center/outbound-sales-for-snow-removal-companies"
+  }
+ ],
+ "psychological_shift": "From 'following up is pushy' to 'following up is service'.",
+ "format": "direct-response",
+ "title": "'I don't want to bug customers'",
+ "hook": {
+  "spoken": "'I don't want to bug customers by following up.' Silence costs you more.",
+  "on_screen_text": "'I don't want to bug them'",
+  "visual_hook": "You read the comment off your phone, then put it down."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "'I don't want to bug customers by following up.' Silence costs you more."
+  },
+  {
+   "section": "loss",
+   "line": "One contractor wrote that following up at one to two days and again at one to two weeks gets replies from about a third. Without it, those quotes just die."
+  },
+  {
+   "section": "cause",
+   "line": "A follow-up isn't pushy if it helps. 'Any questions?' is service, not sales."
+  },
+  {
+   "section": "urgency",
+   "line": "Before the holidays, quotes get forgotten. A short message keeps yours alive."
+  },
+  {
+   "section": "action",
+   "line": "If you want my three follow-up texts that don't feel pushy, DM me 'FOLLOWUP' and I'll send them."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "'I don't want to bug them'"
+  },
+  {
+   "section": "loss",
+   "text": "Follow-ups got ~1 in 3 replying (one contractor)"
+  },
+  {
+   "section": "cause",
+   "text": "'Any questions?' is service"
+  },
+  {
+   "section": "action",
+   "text": "DM 'FOLLOWUP'"
+  }
+ ],
+ "broll": [
+  "Screenshot-style comment card with the objection (typed by you, no real names)"
+ ],
+ "recording_instructions": "Start by reading the objection off your phone as if it's a comment, then look up and answer. Tripod, mid-shot.",
+ "editing_instructions": "direct-response template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 33,
+ "caption": "Following up isn't bugging people if it helps them decide. DM 'FOLLOWUP' for three texts you can copy.",
+ "hashtags": [
+  "#homeservices",
+  "#smallbusinessowner",
+  "#contractor",
+  "#smallbusiness"
+ ],
+ "cta": "DM 'FOLLOWUP'",
+ "end_card_text": "DM 'FOLLOWUP'",
+ "business_outcome": "FOLLOWUP DMs; positions automated quote follow-up.",
+ "claims": [
+  {
+   "claim": "One contractor follows up at 1-2 days and 1-2 weeks and hears back from about 30-35%",
+   "source": "ContractorTalk 'Silence after giving quotes' (forum, search snippet only; said as 'one contractor wrote')"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 13,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 10,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a us home service business: the quotes sent, never followed up; prospects hire whoever followed up first"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "resources/follow-up-texts.md (the three texts you send)."
+}

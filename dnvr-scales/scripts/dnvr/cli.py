@@ -322,6 +322,38 @@ def cmd_pillars(a):
         print(f"  unassigned (old schema) {r['unassigned']}")
 
 
+def cmd_week(a):
+    from . import week
+    d = _date(a.start)
+    if a.action == "plan":
+        r = week.plan(d)
+        print(f"Week of {r['week_of']}: {r['videos']} videos · funnel {r['funnel_totals']} · pillars {r['pillar_targets']}")
+        for day in r["days"]:
+            print(f"\n{day['day']} {day['date']}")
+            for s_ in day["slots"]:
+                t = s_["times"]
+                print(f"  {s_['slot']}. {s_['funnel']:<5} {s_['window']:<12} {t['ET']} ET | {t['CT']} CT | {t['PT']} PT | {t['UK']} UK")
+        return
+    if a.action == "pack":
+        for x in week.write_packs(d):
+            print(paths.rel(x))
+        return
+    r = week.import_week(d)
+    p(r)
+    sys.exit(0 if not r["week_errors"] and all(not v["errors"] and not v["day_errors"] for v in r["days"].values()) else 1)
+
+
+def cmd_archive(a):
+    from . import briefs, week
+    if a.action == "build":
+        print(paths.rel(week.write_archive()))
+        return
+    rows = briefs.search_archive(" ".join(a.query or []), limit=a.limit)
+    for r in rows:
+        print(f"{r['date']}  {r['id']:<20} {r['status']:<13} {r['funnel'] or '':<5} {r['segment'] or '':<20} {r['style'] or '':<22} {r['hook']}")
+    print(f"{len(rows)} match(es)")
+
+
 def cmd_dashboard(a):
     sys.path.insert(0, str(paths.ROOT / "dashboard"))
     import server
@@ -386,6 +418,10 @@ def main(argv=None):
     s = add("tz", cmd_tz, "show a time in UK/ET/CT"); s.add_argument("time"); s.add_argument("--zone", default="Europe/London"); s.add_argument("--date")
     s = add("pains", cmd_pains, "pain point database: list (ranked) / check / render"); s.add_argument("action", choices=["list", "check", "render"]); s.add_argument("--segment", default=None)
     s = add("pillars", cmd_pillars, "last 7 days of briefs by service vs target mix"); s.add_argument("--date")
+    s = add("week", cmd_week, "weekly engine: plan / import / pack (40 scripts Mon-Fri)")
+    s.add_argument("action", choices=["plan", "import", "pack"]); s.add_argument("--start", help="any date in the week (Monday used)")
+    s = add("archive", cmd_archive, "search every script ever imported / build content-scripts/ARCHIVE.md")
+    s.add_argument("action", choices=["search", "build"]); s.add_argument("query", nargs="*"); s.add_argument("--limit", type=int, default=50)
     s = add("dashboard", cmd_dashboard, "start the local dashboard"); s.add_argument("--port", type=int, default=8765)
 
     a = ap.parse_args(argv)

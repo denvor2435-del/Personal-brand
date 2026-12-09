@@ -1,0 +1,140 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261215-07",
+ "date": "2026-12-15",
+ "slot": 7,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "19:00",
+ "publish_window": "evening",
+ "awareness_level": "unaware",
+ "segment": "electrical",
+ "delivery_style": "uncomfortable-truth",
+ "delivery_notes": "Serious, evening tone.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential electrical contracting business (1-10 electricians).",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-repair-not-replacement-leads",
+  "pain_point": "Getting small repair calls but not the replacements and installs that pay.",
+  "root_cause": "Marketing targets everything; replacement buyers search and compare differently.",
+  "financial_consequence": "Revenue per tech stays low; margins thin.",
+  "operational_consequence": "Trucks full of low-value jobs.",
+  "personal_consequence": "Working hard for little.",
+  "seasonal_urgency": "Heating replacements cluster in cold months."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-repair-not-replacement-leads",
+   "summary": "ServiceTitan: 10-20% net is healthy for HVAC, many fall below 10%, some as low as 2-3%.",
+   "level": "search_snippet",
+   "url": "https://www.servicetitan.com/blog/hvac-profit-margins"
+  },
+  {
+   "pain_point_id": "PP-repair-not-replacement-leads",
+   "summary": "Ratio of repair vs replacement leads not measured.",
+   "level": "unverified",
+   "source": "founder reasoning, test on calls"
+  }
+ ],
+ "psychological_shift": "From 'that's the work that comes in' to 'I choose the work through marketing'.",
+ "format": "talking-head",
+ "title": "Why you're stuck doing outlet swaps",
+ "hook": {
+  "spoken": "If all you get is outlet swaps, it's not bad luck. It's your marketing.",
+  "on_screen_text": "Outlet swaps aren't bad luck",
+  "visual_hook": "Close-up of a single outlet cover in your hand."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "If all you get is outlet swaps, it's not bad luck. It's your marketing."
+  },
+  {
+   "section": "loss",
+   "line": "Small jobs keep you busy and pay little. The panel upgrades and rewires go to whoever's marketing for them."
+  },
+  {
+   "section": "cause",
+   "line": "Your website, your Google profile, your ads talk about everything. So you get everything, mostly small."
+  },
+  {
+   "section": "urgency",
+   "line": "This is when people plan bigger home projects for the new year. Somebody's getting those calls."
+  },
+  {
+   "section": "action",
+   "line": "So tonight, write down the three jobs you actually want more of. Then check if your website even mentions them."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Outlet swaps aren't bad luck"
+  },
+  {
+   "section": "loss",
+   "text": "Small jobs keep you busy, not rich"
+  },
+  {
+   "section": "cause",
+   "text": "Market everything, get anything"
+  },
+  {
+   "section": "action",
+   "text": "Write your 3 target jobs"
+  }
+ ],
+ "broll": [
+  "Stock: a quiet van yard or workshop early morning",
+  "Phone face-down on a table, not ringing"
+ ],
+ "recording_instructions": "Phone on a tripod at eye level, tight head-and-shoulders, window light in front. Slow and calm; no smile on the hook. One take per section is fine.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 33,
+ "caption": "Your marketing picks your work. Write the three jobs you want more of, then check your site even mentions them.",
+ "hashtags": [
+  "#electrician",
+  "#electricalcontractor",
+  "#electrical",
+  "#smallbusiness"
+ ],
+ "cta": "Comment the job you want more of",
+ "end_card_text": "Market the work you want",
+ "business_outcome": "Electricians reviewing positioning; primes targeted lead generation.",
+ "claims": [
+  {
+   "claim": "Electrical profitability depends on job selection and quoting",
+   "source": "Simpro electrical business guide (search snippet)"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 12,
+   "credibility": 8,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential electrical contracting business: the getting small repair calls but not the replacements and installs that pay"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

@@ -37,3 +37,9 @@ QC rubric out of 100 (pain depth 25, audience 20, seasonal urgency 20, hook 15, 
 
 ## Measuring
 Success = owner DMs, booked calls, clients, revenue. Views only matter as a leading signal. Analytics group by service, segment, delivery style and funnel.
+
+## Weekly engine (2026-12-09)
+- 40 scripts a week, Mon-Fri × 8. Slots 1-3 and 7 TOFU, 4-6 MOFU, 8 BOFU (20/15/5). Pillars: lead gen 14, missed calls 12, website 6, quote follow-up 6, retention 2.
+- Publish windows (ET): 07:00 & 09:00 morning (workload, staff) · 11:00 mid-morning (missed calls) · 12:30 lunch (ad spend, estimates) · 15:00 & 17:00 afternoon (scheduling, follow-up) · 19:00 evening (revenue, profit) · 21:00 before bed (pressure, owner dependence). Hypotheses: test with owner DMs per slot.
+- Rubric v2 (pass 85): pain 25, ICP 20, hook 15, urgency 15, credibility 10, commercial purpose 10, natural delivery 5. Nine auto-reject checks.
+- Authority without testimonials: audits (blurred), demos on our own number, labelled example maths, sourced education, build-in-public, checklists.

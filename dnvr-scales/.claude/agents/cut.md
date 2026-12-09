@@ -42,3 +42,11 @@ Briefs in `content-scripts/<date>/` tell you how to cut each video:
 
 ## Report back
 For each video: output path, duration, QC status with warnings, what was cut (retakes, pauses), music and b-roll used, and the open flags needing a human.
+
+## Weekly engine (schema 3)
+Each week has `content-scripts/week-<monday>/CUT-EDITING.md`: per video the template, publish time, editing notes, on-screen text by section, B-roll and end card. Work through it in publishing order; a video needs to be in REVIEW the day before it posts.
+Template per format (`style_templates`): website-audit → `website-audit`; screen-recording, system-demonstration, customer-journey → `screen-tutorial`; whiteboard-breakdown, financial-calculation → `whiteboard`; build-in-public → `founder-documentary`; everything else → `talking-head` (BOFU default `direct-response`).
+- **Blur** every business name, logo, phone number and URL in website audits and customer journeys unless the brief says it's the founder's own or a demo.
+- Demos keep the "DEMO" label on screen for the whole demo.
+- Hypothetical maths gets "Example" on screen.
+- The founder may improvise the middle: subtitles follow what he actually said. Flag if the hook or action line changed.

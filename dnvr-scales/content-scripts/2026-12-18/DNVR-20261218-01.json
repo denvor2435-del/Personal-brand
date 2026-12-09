@@ -1,0 +1,144 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261218-01",
+ "date": "2026-12-18",
+ "slot": 1,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "07:00",
+ "publish_window": "morning",
+ "awareness_level": "unaware",
+ "segment": "auto-services",
+ "delivery_style": "storytelling",
+ "delivery_notes": "Tell it as someone else's story; it's not yours.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of an independent auto repair shop with a small front desk.",
+ "service": "customer-reactivation",
+ "pain": {
+  "pain_point_id": "PP-auto-lapsed-customers",
+  "pain_point": "Customers who haven't been in for a year quietly drift to other shops.",
+  "root_cause": "No one checks the list of lapsed customers or contacts them.",
+  "financial_consequence": "Lost lifetime value from people who already trusted the shop.",
+  "operational_consequence": "New-customer marketing costs more than reactivating old ones.",
+  "personal_consequence": "Feeling the shop is always chasing new people.",
+  "seasonal_urgency": "Year-end is when people book before holidays and travel."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-auto-lapsed-customers",
+   "summary": "Mitchell 1 ShopConnection: shop owner describes calling lapsed customers to ask if they're still in the area; many come back.",
+   "level": "search_snippet",
+   "url": "https://mitchell1.com/shopconnection/bringing-back-lost-customers"
+  },
+  {
+   "pain_point_id": "PP-auto-lapsed-customers",
+   "summary": "Messaging vendor: lapsed service customers can be won back with a direct text, often the same week.",
+   "level": "search_snippet",
+   "url": "https://www.kenect.com/blog/how-to-get-lapsed-service-customers-back-this-week"
+  },
+  {
+   "url": "https://mitchell1.com/shopconnection/bringing-back-lost-customers",
+   "summary": "Mitchell 1 ShopConnection: calling lapsed customers.",
+   "level": "search_snippet"
+  }
+ ],
+ "psychological_shift": "From 'they left' to 'they drifted, and I can ask'.",
+ "format": "talking-head",
+ "title": "The 'still in the area?' call",
+ "hook": {
+  "spoken": "One shop owner got customers back with one question: 'Are you still in the area?'",
+  "on_screen_text": "'Are you still in the area?'",
+  "visual_hook": "You hold up your phone as if making a call."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "One shop owner got customers back with one question: 'Are you still in the area?'"
+  },
+  {
+   "section": "loss",
+   "line": "He wrote about it in a trade publication. He called customers who hadn't been in for a year. No discount. Just: still in the area? A lot of them came back."
+  },
+  {
+   "section": "cause",
+   "line": "Most shops never contact lapsed customers. They assume they've gone. Often they just drifted."
+  },
+  {
+   "section": "urgency",
+   "line": "Before holiday travel, people want their car checked. It's the right reason to call."
+  },
+  {
+   "section": "action",
+   "line": "So this morning, pull everyone who hasn't been in for twelve months. Call or text five of them."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "'Are you still in the area?'"
+  },
+  {
+   "section": "loss",
+   "text": "No discount. One question."
+  },
+  {
+   "section": "cause",
+   "text": "Lapsed ≠ lost"
+  },
+  {
+   "section": "action",
+   "text": "Contact 5 lapsed customers today"
+  }
+ ],
+ "broll": [
+  "Stock: dark house at night, thermostat close-up"
+ ],
+ "recording_instructions": "Sit down, closer framing, lower energy. Tell it like you're telling a mate. Pause before the turn in the story.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 35,
+ "caption": "A lapsed customer isn't a lost one. Ask five of them today: 'Still in the area?' Story from Mitchell 1 ShopConnection.",
+ "hashtags": [
+  "#autorepair",
+  "#autoshop",
+  "#mechanicshop",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and call five today",
+ "end_card_text": "Still in the area?",
+ "business_outcome": "Auto shop owners reactivating customers; positions reactivation campaigns.",
+ "claims": [
+  {
+   "claim": "A shop owner called lapsed customers asking if they were still in the area; many returned",
+   "source": "Mitchell 1 ShopConnection, 'Bringing back lost customers': https://mitchell1.com/shopconnection/bringing-back-lost-customers"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 12,
+   "credibility": 9,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of an independent auto repair shop with a small front desk.: the customers who haven't been in for a year quietly drift to other shops"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

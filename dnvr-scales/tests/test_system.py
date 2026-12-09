@@ -478,3 +478,76 @@ class TestStrategyV2(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+WEEK = "2026-12-14"
+WEEK_DAYS = ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+
+
+def v3(**over):
+    b = json.loads((SRC / "content-scripts" / WEEK / "DNVR-20261214-01.json").read_text())
+    b.update(over)
+    return b
+
+
+class WeeklyEngineTests(unittest.TestCase):
+    """Schema 3, rubric v2, repetitive hooks, archive search and the weekly import."""
+
+    def test_v3_brief_valid(self):
+        errors, _ = briefs.validate(v3())
+        self.assertEqual(errors, [])
+
+    def test_v3_requires_recording_fields(self):
+        b = v3()
+        del b["recording_instructions"]
+        self.assertTrue(any("recording_instructions" in e for e in briefs.validate(b)[0]))
+        self.assertTrue(any("publish_window" in e for e in briefs.validate(v3(publish_window="midnight"))[0]))
+        self.assertTrue(any("recording_date" in e for e in briefs.validate(v3(recording_date="2026-12-20"))[0]))
+        self.assertTrue(any("b-roll" in e for e in briefs.validate(v3(broll=[]))[0]))
+
+    def test_rubric_v2_needs_all_auto_reject_keys(self):
+        b = v3()
+        b["qc"] = dict(b["qc"], auto_reject={"generic_motivational": False})
+        self.assertTrue(any("every v2 check" in e for e in briefs.validate(b)[0]))
+        b = v3()
+        b["qc"] = dict(b["qc"], auto_reject=dict(b["qc"]["auto_reject"], targets_agency_owners=True))
+        self.assertTrue(any("auto-reject triggered" in e for e in briefs.validate(b)[0]))
+
+    def test_rubric_v2_max_scores(self):
+        b = v3()
+        sc = dict(b["qc"]["scores"], natural_delivery=9)
+        b["qc"] = dict(b["qc"], scores=sc, total=sum(sc.values()))
+        self.assertTrue(any("natural_delivery" in e for e in briefs.validate(b)[0]))
+
+    def test_week_plan(self):
+        from dnvr import week
+        p = week.plan(date(2026, 12, 16))
+        self.assertEqual(p["week_of"], WEEK)
+        self.assertEqual(len(p["days"]), 5)
+        s1 = p["days"][0]["slots"][0]
+        self.assertEqual(s1["times"]["ET"], "07:00")
+        self.assertEqual(s1["times"]["UK"], "12:00")   # December: UK = ET + 5 (zoneinfo)
+        self.assertEqual(s1["times"]["PT"], "04:00")
+        self.assertIn("(+1d)", p["days"][0]["slots"][7]["times"]["UK"])
+
+    def test_week_import_packs_archive_and_repeated_hook(self):
+        from dnvr import week
+        for d in WEEK_DAYS:
+            shutil.copytree(SRC / "content-scripts" / d, TMP / "content-scripts" / d,
+                            ignore=shutil.ignore_patterns("*.md"), dirs_exist_ok=True)
+        r = week.import_week(date.fromisoformat(WEEK))
+        self.assertEqual(r["imported"], 40, r)
+        self.assertEqual(r["week_errors"], [])
+        self.assertEqual(r["counts"]["funnel"], {"TOFU": 20, "MOFU": 15, "BOFU": 5})
+        for f in ("WEEK-PACK.md", "CUT-EDITING.md", "OPS-PUBLISHING.md"):
+            self.assertTrue((TMP / "content-scripts" / f"week-{WEEK}" / f).exists())
+        self.assertTrue((TMP / "content-scripts" / "ARCHIVE.md").exists())
+        hits = briefs.search_archive("rubber gloves")
+        self.assertTrue(any(h["id"] == "DNVR-20261215-03" for h in hits))
+        # a near-copy of an archived hook is rejected
+        clone = v3(video_id="DNVR-20261221-01", date="2026-12-21")
+        clone["hook"] = dict(clone["hook"], spoken="It's nine on Monday. Your crew is in the shop, waiting for the phone.")
+        self.assertIsNotNone(briefs.repeated_hook(clone))
+        fresh = v3(video_id="DNVR-20261221-01", date="2026-12-21")
+        fresh["hook"] = dict(fresh["hook"], spoken="Your van insurance renews in January and nobody priced it.")
+        self.assertIsNone(briefs.repeated_hook(fresh))

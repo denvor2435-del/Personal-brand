@@ -1,0 +1,143 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261217-06",
+ "date": "2026-12-17",
+ "slot": 6,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-13",
+ "publish_time_et": "17:00",
+ "publish_window": "afternoon",
+ "awareness_level": "solution-aware",
+ "segment": "auto-services",
+ "delivery_style": "objection-response",
+ "delivery_notes": "Agree first. Say clearly the data is from home services, not auto specifically.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of an independent auto repair shop with a small front desk.",
+ "service": "website-funnel",
+ "pain": {
+  "pain_point_id": "PP-call-only-website",
+  "pain_point": "The website's only option is 'call us'.",
+  "root_cause": "Site built as a brochure; no text, form or booking.",
+  "financial_consequence": "Lose customers who'd rather text or book, especially when you can't pick up.",
+  "operational_consequence": "All enquiries funnel to one overloaded phone.",
+  "personal_consequence": "Doesn't know these customers exist.",
+  "seasonal_urgency": "Peak seasons push visitors after hours."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-call-only-website",
+   "summary": "Modernize homeowner research: 51% prefer text for first contact (2026, up from 29% in 2025); online booking as first contact only 7%.",
+   "level": "search_snippet",
+   "url": "https://modernize.com/homeowner-insights/2025-communication-preferences"
+  },
+  {
+   "pain_point_id": "PP-call-only-website",
+   "summary": "Housecall Pro survey of 1,040 homeowners: 80% factor in online booking when choosing a pro.",
+   "level": "search_snippet",
+   "url": "https://www.housecallpro.com/resources/home-service-customer-service-report-trends-statistics/"
+  }
+ ],
+ "psychological_shift": "From 'online doesn't matter' to 'one way in loses people'.",
+ "format": "talking-head",
+ "title": "'My customers don't book online'",
+ "hook": {
+  "spoken": "'My customers don't book online, they just call.' Partly true. Here's the catch.",
+  "on_screen_text": "'My customers don't book online'",
+  "visual_hook": "You read the comment off your phone, nod, then look up."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "'My customers don't book online, they just call.' Partly true. Here's the catch."
+  },
+  {
+   "section": "loss",
+   "line": "Tinuiti found 58% of people booking home services chose the phone. But Modernize found 51% of homeowners now prefer a text for first contact."
+  },
+  {
+   "section": "cause",
+   "line": "Your site only offers one way in. If they don't feel like calling, or it's after hours, there's nothing else."
+  },
+  {
+   "section": "urgency",
+   "line": "Holidays mean people sort things on their phones at odd hours. A call-only site is closed then."
+  },
+  {
+   "section": "action",
+   "line": "So add a text button and a simple booking request to your site. Keep the phone number big. Give them both."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "'My customers don't book online'"
+  },
+  {
+   "section": "loss",
+   "text": "58% phone (Tinuiti) · 51% prefer text (Modernize)"
+  },
+  {
+   "section": "cause",
+   "text": "One way in"
+  },
+  {
+   "section": "action",
+   "text": "Add text + booking request"
+  }
+ ],
+ "broll": [
+  "Screenshot-style comment card with the objection (typed by you, no real names)"
+ ],
+ "recording_instructions": "Start by reading the objection off your phone as if it's a comment, then look up and answer. Tripod, mid-shot.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "Customers still call. But many want to text first. Give them both. Data from Tinuiti and Modernize (home services).",
+ "hashtags": [
+  "#autorepair",
+  "#autoshop",
+  "#mechanicshop",
+  "#smallbusiness"
+ ],
+ "cta": "Check your site, then visit the profile",
+ "end_card_text": "Phone AND text",
+ "business_outcome": "Auto shop owners adding text/booking; positions websites and funnels.",
+ "claims": [
+  {
+   "claim": "58% chose phone to book, nearly 3x online",
+   "source": "Tinuiti home services marketing study: https://reports.tinuiti.com/tinuiti-home-services-marketing-study/page-4.html"
+  },
+  {
+   "claim": "51% of homeowners prefer text for first contact",
+   "source": "Modernize 2026 communication preferences: https://modernize.com/homeowner-insights/2025-communication-preferences"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 12,
+   "credibility": 9,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of an independent auto repair shop with a small front desk.: the the website's only option is 'call us'"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

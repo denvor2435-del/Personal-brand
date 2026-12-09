@@ -74,3 +74,9 @@ Inputs, in order of weight: **closed deals > lost deals > booked appointments > 
 - Objections go into `OBJECTION_DATABASE.md`; the exact phrases owners use go into `CUSTOMER_LANGUAGE.md`.
 - OPS adds weekly: which segment, service and pain point produced DMs, appointments and revenue (`analytics/insights.json` → `by_service`, `by_segment`).
 - Monthly: re-rank segments here by appointments and closed revenue, not views.
+
+## Broadened ICP (2026-12-09, weekly engine)
+The weekly engine speaks to any US service business that runs on calls, enquiries, estimates, appointments and jobs. Home services stay tier 1; two tier-2 segments added:
+- **Residential cleaning** (owner-operators, 2–15 cleaners): recurring clients, cancellations, quotes by email, churn (ZenMaid: 2–5% a month). Pains: last-minute cancellations, emailed quotes unseen, no time (Swept: ~71%). [source: snippets]
+- **Independent auto repair shops**: one service writer on phone and counter, calls on hold (Marchex 2019), declined work never followed up, lapsed customers. [source: snippets]
+Both are **[hypothesis]** for buying intent: no calls with them yet. Test with the BOFU CTAs and log in `research/call-notes/`.

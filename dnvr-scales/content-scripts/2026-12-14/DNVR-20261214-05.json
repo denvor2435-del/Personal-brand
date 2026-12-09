@@ -1,0 +1,135 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261214-05",
+ "date": "2026-12-14",
+ "slot": 5,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-12",
+ "publish_time_et": "15:00",
+ "publish_window": "afternoon",
+ "awareness_level": "problem-aware",
+ "segment": "electrical",
+ "delivery_style": "walk-and-talk",
+ "delivery_notes": "Keep walking; sound like you're on your way to a job. Read the text out naturally.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential electrical contracting business (1-10 electricians).",
+ "service": "quote-follow-up",
+ "pain": {
+  "pain_point_id": "PP-quotes-no-follow-up",
+  "pain_point": "Quotes sent, never followed up; prospects hire whoever followed up first.",
+  "root_cause": "Quoting happens between storms; follow-up depends on the owner remembering.",
+  "financial_consequence": "Time spent estimating is wasted; the job goes elsewhere.",
+  "operational_consequence": "Conversations buried in texts; no pipeline view.",
+  "personal_consequence": "Midnight 'I forgot to text them back' moments.",
+  "seasonal_urgency": "An open quote loses value fast once they hire someone else."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-quotes-no-follow-up",
+   "summary": "Contractor sales guide (roofing/exterior, adjacent): customers often get several quotes at once; consistent follow-up matters.",
+   "level": "search_snippet",
+   "url": "https://www.jobnimbus.com/blog/overcoming-the-top-sales-follow-up-mistakes-contractors-make"
+  },
+  {
+   "pain_point_id": "PP-quotes-no-follow-up",
+   "summary": "SIMA (search summary): follow up persistently, tailored to reliability concerns.",
+   "level": "search_snippet",
+   "url": "https://resources.sima.org/snow-and-ice-resource-center/outbound-sales-for-snow-removal-companies"
+  }
+ ],
+ "psychological_shift": "From 'they'll call if they want it' to 'my follow-up decides it'.",
+ "format": "talking-head",
+ "title": "That panel upgrade quote is going cold",
+ "hook": {
+  "spoken": "That panel upgrade you quoted two weeks ago? It's going cold while you wait.",
+  "on_screen_text": "Your biggest quote is going cold",
+  "visual_hook": "You walk and hold up your phone with a half-written text."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "That panel upgrade you quoted two weeks ago? It's going cold while you wait."
+  },
+  {
+   "section": "loss",
+   "line": "It's one of your bigger jobs. If they don't hear from you, they assume you're busy, or they go with the electrician who checked in."
+  },
+  {
+   "section": "cause",
+   "line": "Most owners send the quote and wait. No reminder, no second message. Silence feels like 'no', so nobody follows up."
+  },
+  {
+   "section": "urgency",
+   "line": "Before Christmas, people put decisions off. If you don't check in now, your quote gets forgotten over the holidays."
+  },
+  {
+   "section": "action",
+   "line": "So pick your three biggest open quotes and text each one today: 'Any questions on the quote? Happy to walk you through it.'"
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Your biggest quote is going cold"
+  },
+  {
+   "section": "loss",
+   "text": "No reply ≠ no"
+  },
+  {
+   "section": "cause",
+   "text": "Send it, then silence"
+  },
+  {
+   "section": "action",
+   "text": "Text your top 3 open quotes today"
+  }
+ ],
+ "broll": [
+  "Wide shot of you walking",
+  "Close-up of typing a text on your phone"
+ ],
+ "recording_instructions": "Walk outside in daylight, phone hand-held at arm's length or on a gimbal, wide lens, clip mic on. Keep walking through the cuts.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 39,
+ "caption": "Most quotes aren't lost on price. They're lost to silence. Text your three biggest open quotes today.",
+ "hashtags": [
+  "#electrician",
+  "#electricalcontractor",
+  "#electrical",
+  "#smallbusiness"
+ ],
+ "cta": "Do it today, then check the profile for the full follow-up texts",
+ "end_card_text": "Silence isn't a no",
+ "business_outcome": "Electricians following up open quotes; primes automated quote follow-up.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential electrical contracting business: the quotes sent, never followed up; prospects hire whoever followed up first"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

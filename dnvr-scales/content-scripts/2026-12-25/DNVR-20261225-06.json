@@ -1,0 +1,128 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261225-06",
+ "date": "2026-12-25",
+ "slot": 6,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-20",
+ "publish_time_et": "17:00",
+ "publish_window": "afternoon",
+ "awareness_level": "solution-aware",
+ "segment": "roofing",
+ "delivery_style": "myth-vs-reality",
+ "delivery_notes": "Swap the cards on 'reality'.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential roofing company (crew of 3-15) relying on calls and inspections.",
+ "service": "website-funnel",
+ "pain": {
+  "pain_point_id": "PP-ads-to-homepage",
+  "pain_point": "Paid ads send people to a general homepage instead of a page for what they searched.",
+  "root_cause": "No landing pages; agency or DIY setup.",
+  "financial_consequence": "Higher cost per enquiry.",
+  "operational_consequence": "Mixed enquiries.",
+  "personal_consequence": "Unaware.",
+  "seasonal_urgency": "Peak seasons cost most."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-ads-to-homepage",
+   "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+   "level": "unverified",
+   "source": "hypothesis"
+  }
+ ],
+ "psychological_shift": "From 'homepage is fine' to 'every ad needs its own page'.",
+ "format": "talking-head",
+ "title": "Don't send roofing ads to your homepage",
+ "hook": {
+  "spoken": "Myth: send your roofing ads to your homepage so people see everything.",
+  "on_screen_text": "Myth: ads → homepage",
+  "visual_hook": "You hold up a card 'HOMEPAGE', then swap it for 'ONE PAGE PER AD'."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Myth: send your roofing ads to your homepage so people see everything."
+  },
+  {
+   "section": "loss",
+   "line": "Reality: someone who clicked an ad about storm damage lands on a page about gutters, siding and your company history. They can't find what they came for, so they leave, and you paid for the click."
+  },
+  {
+   "section": "cause",
+   "line": "Homepages are built to say everything. Ads need a page that says one thing."
+  },
+  {
+   "section": "urgency",
+   "line": "Winter leak and storm ads are running now. Every click to the wrong page is wasted."
+  },
+  {
+   "section": "action",
+   "line": "So make one page for each ad: the problem, what you do about it, and a button to book an inspection."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Myth: ads → homepage"
+  },
+  {
+   "section": "loss",
+   "text": "Storm ad → gutters page → gone"
+  },
+  {
+   "section": "cause",
+   "text": "Homepages say everything"
+  },
+  {
+   "section": "action",
+   "text": "One page per ad · one button"
+  }
+ ],
+ "broll": [
+  "Text card 'MYTH' / 'REALITY'"
+ ],
+ "recording_instructions": "Tripod, mid-shot. Step to your left for 'myth', to your right for 'reality' (or hold up two cards). Keep it punchy.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 38,
+ "caption": "If your ad is about storm damage, the page should be too. One page per ad, one button to book an inspection.",
+ "hashtags": [
+  "#roofing",
+  "#roofer",
+  "#roofingcontractor",
+  "#smallbusiness"
+ ],
+ "cta": "Check where your ads land, then visit the profile",
+ "end_card_text": "One ad, one page",
+ "business_outcome": "Roofers fixing ad landing pages; positions websites and funnels.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 12,
+   "credibility": 6,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 86,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential roofing company: the paid ads send people to a general homepage instead of a page for what they searched"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

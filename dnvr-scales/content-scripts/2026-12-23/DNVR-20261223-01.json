@@ -1,0 +1,139 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261223-01",
+ "date": "2026-12-23",
+ "slot": 1,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "07:00",
+ "publish_window": "morning",
+ "awareness_level": "problem-aware",
+ "segment": "electrical",
+ "delivery_style": "uncomfortable-truth",
+ "delivery_notes": "Blunt, morning delivery.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential electrical contracting business (1-10 electricians).",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-competing-on-price",
+  "pain_point": "Losing jobs to cheaper competitors.",
+  "root_cause": "Nothing communicates why you're worth more: reviews, proof, speed.",
+  "financial_consequence": "Discounting erodes margin.",
+  "operational_consequence": "More jobs for the same profit.",
+  "personal_consequence": "Resentment.",
+  "seasonal_urgency": "Not seasonal."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-competing-on-price",
+   "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+   "level": "unverified",
+   "source": "hypothesis"
+  }
+ ],
+ "psychological_shift": "From 'cheap wins work' to 'cheap picks the wrong customers'.",
+ "format": "talking-head",
+ "title": "'Cheapest electrician in town'",
+ "hook": {
+  "spoken": "If your marketing says 'cheapest electrician in town', you've chosen your customers already.",
+  "on_screen_text": "'Cheapest' picks your customers",
+  "visual_hook": "You point at a printed flyer that says 'CHEAPEST IN TOWN', then put it down."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "If your marketing says 'cheapest electrician in town', you've chosen your customers already."
+  },
+  {
+   "section": "loss",
+   "line": "Say you net ten percent on a job. Knock ten percent off to win it, and you've done that job for free. Then those same customers leave for whoever's cheaper next time."
+  },
+  {
+   "section": "cause",
+   "line": "Price is the easiest thing to advertise. But when it's the only reason to pick you, it's the only reason they stay."
+  },
+  {
+   "section": "urgency",
+   "line": "Costs are up going into the new year. Cutting price to win work cuts straight into margin."
+  },
+  {
+   "section": "action",
+   "line": "So this morning, write down three reasons customers pick you that aren't price. Put them in your next ad instead."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "'Cheapest' picks your customers"
+  },
+  {
+   "section": "loss",
+   "text": "Example: 10% net − 10% discount = free job"
+  },
+  {
+   "section": "cause",
+   "text": "Price is the only reason they stay"
+  },
+  {
+   "section": "action",
+   "text": "3 reasons that aren't price"
+  }
+ ],
+ "broll": [
+  "Stock: a quiet van yard or workshop early morning",
+  "Phone face-down on a table, not ringing"
+ ],
+ "recording_instructions": "Phone on a tripod at eye level, tight head-and-shoulders, window light in front. Slow and calm; no smile on the hook. One take per section is fine.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 40,
+ "caption": "Lead with price and you get price shoppers. Write three reasons customers pick you that aren't price.",
+ "hashtags": [
+  "#electrician",
+  "#electricalcontractor",
+  "#electrical",
+  "#smallbusiness"
+ ],
+ "cta": "Comment one reason customers pick you",
+ "end_card_text": "Sell the reason, not the price",
+ "business_outcome": "Electricians rethinking their message; positions lead generation.",
+ "claims": [
+  {
+   "claim": "Netting ten percent and discounting ten percent leaves no profit on the job",
+   "source": "Hypothetical arithmetic, said with 'say'",
+   "hypothetical": true
+  },
+  {
+   "claim": "Costs (e.g. insurance) rising for small businesses",
+   "source": "NFIB 2026 (insurance cost concern highest since 2018); not spoken as a number"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 23,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 12,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential electrical contracting business: the losing jobs to cheaper competitors"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261221-02",
+ "date": "2026-12-21",
+ "slot": 2,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "09:00",
+ "publish_window": "morning",
+ "awareness_level": "unaware",
+ "segment": "plumbing",
+ "delivery_style": "uncomfortable-truth",
+ "delivery_notes": "Flat, serious delivery. Let the number land.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential plumbing company (1-10 plumbers) that takes emergency calls.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-after-hours-emergency-calls",
+  "pain_point": "Night and weekend emergency calls go to voicemail.",
+  "root_cause": "Nobody is on call or the owner switches off to sleep; no system catches the call.",
+  "financial_consequence": "Emergency jobs carry premium rates; one lost no-heat or burst-pipe call can be the most valuable job of the week.",
+  "operational_consequence": "Morning starts with callbacks to people already fixed by someone else.",
+  "personal_consequence": "Choice between never switching off and feeling like you're throwing money away.",
+  "seasonal_urgency": "Heating season and freeze-thaw cycles create after-hours emergencies now."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-after-hours-emergency-calls",
+   "summary": "Plumbing forum thread 'Anyone else losing jobs to missed calls?'; owners describe auto-texts like 'on a job, will call back within 2 hours'. Page blocked here; seen in search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.plumbingzone.com/threads/anyone-else-losing-jobs-to-missed-calls.91027/"
+  },
+  {
+   "pain_point_id": "PP-after-hours-emergency-calls",
+   "summary": "CBS local reports: plumbers expect burst-pipe calls when pipes thaw; heating repair demand rises alongside; some homeowners wait days in big freezes.",
+   "level": "search_snippet",
+   "url": "https://www.cbsnews.com/philadelphia/news/deep-freeze-places-plumbers-in-high-demand"
+  }
+ ],
+ "psychological_shift": "From 'I'll call them back' to 'they're already calling someone else'.",
+ "format": "talking-head",
+ "title": "A burst pipe won't wait for your callback",
+ "hook": {
+  "spoken": "A burst pipe can cost a homeowner thirty grand. They're not waiting for your callback.",
+  "on_screen_text": "A burst pipe won't wait for your callback",
+  "visual_hook": "Close-up of water pooling on a kitchen floor (stock), then you, unblinking."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "A burst pipe can cost a homeowner thirty grand. They're not waiting for your callback."
+  },
+  {
+   "section": "loss",
+   "line": "State Farm says its average frozen-pipe claim was about $30,000. When water's coming through the ceiling, people ring plumbers until someone answers. If that isn't you, the job's gone in minutes."
+  },
+  {
+   "section": "cause",
+   "line": "You're on another job, or it's late, or you're with family. The phone rings out and nothing catches it."
+  },
+  {
+   "section": "urgency",
+   "line": "Christmas week means freezes, guests and full houses. It's the worst week of the year to miss that call."
+  },
+  {
+   "section": "action",
+   "line": "So before Christmas, set up something that answers or texts back every missed call. Even if it just says: we've got you, we'll call in five minutes."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "A burst pipe won't wait for your callback"
+  },
+  {
+   "section": "loss",
+   "text": "Avg frozen-pipe claim ~$30,000 (State Farm)"
+  },
+  {
+   "section": "cause",
+   "text": "Rings out. Nothing catches it."
+  },
+  {
+   "section": "action",
+   "text": "Answer or text back every missed call"
+  }
+ ],
+ "broll": [
+  "Stock: water dripping through a ceiling / pooling on a floor",
+  "Your own phone ringing out on a table"
+ ],
+ "recording_instructions": "Phone on a tripod at eye level, tight head-and-shoulders, window light in front. Slow and calm; no smile on the hook. One take per section is fine.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 43,
+ "caption": "To the homeowner, a burst pipe is a $30,000 problem. To you, it's a missed call. Set up something that catches it before Christmas.",
+ "hashtags": [
+  "#plumbing",
+  "#plumber",
+  "#plumbingbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Share this with a plumber who's on call this Christmas",
+ "end_card_text": "Catch every emergency call",
+ "business_outcome": "Plumbers setting up missed-call cover; primes AI receptionist.",
+ "claims": [
+  {
+   "claim": "Average frozen-pipe claim about $30,000",
+   "source": "State Farm frozen-pipe claim data via Money Talks News (search snippet): https://www.moneytalksnews.com/a-burst-pipe-averages-a-claim-fall-chores-stop-it/"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 23,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 8,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 91,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential plumbing company: the night and weekend emergency calls go to voicemail"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

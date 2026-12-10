@@ -1,0 +1,128 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261222-05",
+ "date": "2026-12-22",
+ "slot": 5,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "15:00",
+ "publish_window": "afternoon",
+ "awareness_level": "problem-aware",
+ "segment": "roofing",
+ "delivery_style": "owner-checklist",
+ "delivery_notes": "Count the three on your fingers.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential roofing company (crew of 3-15) relying on calls and inspections.",
+ "service": "quote-follow-up",
+ "pain": {
+  "pain_point_id": "PP-slow-quote-turnaround",
+  "pain_point": "Quotes go out days after the visit.",
+  "root_cause": "Quoting happens at night after field work.",
+  "financial_consequence": "Customers sign with whoever quoted first.",
+  "operational_consequence": "Backlog of quotes to write.",
+  "personal_consequence": "Late nights at the kitchen table.",
+  "seasonal_urgency": "Busy seasons stretch turnaround most."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-slow-quote-turnaround",
+   "summary": "CallTrackingMetrics/Dynata consumer survey: a speedy response was the #1 deciding factor for 60% of customers hiring a home services company (vendor-commissioned).",
+   "level": "search_snippet",
+   "url": "https://my.calltrackingmetrics.com/hubfs/CTM%20for%20Home%20Services%20%5BDynata%20Data%5D.pdf"
+  }
+ ],
+ "psychological_shift": "From 'quality takes time' to 'speed wins the quote'.",
+ "format": "talking-head",
+ "title": "How long do your roof quotes take?",
+ "hook": {
+  "spoken": "How long after a roof inspection does your quote actually go out? Be honest.",
+  "on_screen_text": "How long do your quotes take?",
+  "visual_hook": "You hold up a stopwatch app, then three fingers."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "How long after a roof inspection does your quote actually go out? Be honest."
+  },
+  {
+   "section": "loss",
+   "line": "If it's a week, the homeowner's already had two other quotes. The first clear number they get sets the bar everyone else is judged against."
+  },
+  {
+   "section": "cause",
+   "line": "Usually it's because the owner writes every quote at night, from scratch, after a full day on roofs."
+  },
+  {
+   "section": "urgency",
+   "line": "Winter leak and ice-dam jobs are coming in now. Slow quotes lose those fast."
+  },
+  {
+   "section": "action",
+   "line": "So this week, check three things: when your quotes go out, whether you've got a template, and who follows up. Aim to send every quote within a day."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "How long do your quotes take?"
+  },
+  {
+   "section": "loss",
+   "text": "A week = two other quotes first"
+  },
+  {
+   "section": "cause",
+   "text": "Written at night, from scratch"
+  },
+  {
+   "section": "action",
+   "text": "Timing · template · follow-up"
+  }
+ ],
+ "broll": [
+  "Animated tick boxes (template)"
+ ],
+ "recording_instructions": "Tripod, mid-shot. Count the points on your fingers. Leave a beat after each point for the on-screen tick.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 38,
+ "caption": "The first clear quote sets the bar. Check three things this week: timing, template, follow-up.",
+ "hashtags": [
+  "#roofing",
+  "#roofer",
+  "#roofingcontractor",
+  "#smallbusiness"
+ ],
+ "cta": "Check yours, then check the profile",
+ "end_card_text": "Quote within a day",
+ "business_outcome": "Roofers speeding up quotes; positions quote follow-up automation.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential roofing company: the quotes go out days after the visit"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

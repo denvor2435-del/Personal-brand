@@ -1,0 +1,136 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261223-06",
+ "date": "2026-12-23",
+ "slot": 6,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-20",
+ "publish_time_et": "17:00",
+ "publish_window": "afternoon",
+ "awareness_level": "problem-aware",
+ "segment": "auto-services",
+ "delivery_style": "website-audit",
+ "delivery_notes": "Fair, not mocking.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of an independent auto repair shop with a small front desk.",
+ "service": "website-funnel",
+ "pain": {
+  "pain_point_id": "PP-call-only-website",
+  "pain_point": "The website's only option is 'call us'.",
+  "root_cause": "Site built as a brochure; no text, form or booking.",
+  "financial_consequence": "Lose customers who'd rather text or book, especially when you can't pick up.",
+  "operational_consequence": "All enquiries funnel to one overloaded phone.",
+  "personal_consequence": "Doesn't know these customers exist.",
+  "seasonal_urgency": "Peak seasons push visitors after hours."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-call-only-website",
+   "summary": "Modernize homeowner research: 51% prefer text for first contact (2026, up from 29% in 2025); online booking as first contact only 7%.",
+   "level": "search_snippet",
+   "url": "https://modernize.com/homeowner-insights/2025-communication-preferences"
+  },
+  {
+   "pain_point_id": "PP-call-only-website",
+   "summary": "Housecall Pro survey of 1,040 homeowners: 80% factor in online booking when choosing a pro.",
+   "level": "search_snippet",
+   "url": "https://www.housecallpro.com/resources/home-service-customer-service-report-trends-statistics/"
+  }
+ ],
+ "psychological_shift": "From 'people just call' to 'people check first'.",
+ "format": "website-audit",
+ "title": "Three things sending customers to the dealership",
+ "hook": {
+  "spoken": "Three things on this auto shop's website that send customers to the dealership.",
+  "on_screen_text": "3 things sending customers away",
+  "visual_hook": "Your face, then a blurred auto shop site on the iPad."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Three things on this auto shop's website that send customers to the dealership."
+  },
+  {
+   "section": "loss",
+   "line": "One: no way to book or request a slot, just a phone number. Two: no list of services, so I can't tell if they do my brakes. Three: hours that don't mention the holidays."
+  },
+  {
+   "section": "cause",
+   "line": "Shop websites often get made once and left. Customers check them on their phone in a car park and leave if it's unclear."
+  },
+  {
+   "section": "urgency",
+   "line": "Holiday week means people trying to fit a repair in before travel. They need an answer fast."
+  },
+  {
+   "section": "action",
+   "line": "So check yours on your phone: can I see your services, book or request a slot, and know when you're open? Fix whichever's missing first."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "3 things sending customers away"
+  },
+  {
+   "section": "loss",
+   "text": "No booking · no services list · no holiday hours"
+  },
+  {
+   "section": "cause",
+   "text": "Made once, then left"
+  },
+  {
+   "section": "action",
+   "text": "Services · booking · hours"
+  }
+ ],
+ "broll": [
+  "Zoom into each problem area on the screen recording",
+  "Thumb tapping a phone screen"
+ ],
+ "recording_instructions": "Screen-record the site on the iPad (Control Centre > Screen Recording, mic on). Use a public site that is NOT a prospect; blur name, logo, phone number and URL in the edit. Face-cam clip for the hook and action.",
+ "editing_instructions": "website-audit template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second. Blur all identifying details.",
+ "estimated_duration_s": 43,
+ "caption": "Customers check your site in a car park. Services, booking and hours, all on a phone. No business named in this video.",
+ "hashtags": [
+  "#autorepair",
+  "#autoshop",
+  "#mechanicshop",
+  "#smallbusiness"
+ ],
+ "cta": "Check yours, then visit the profile",
+ "end_card_text": "Services. Booking. Hours.",
+ "business_outcome": "Auto shop owners fixing sites; positions websites and booking.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of an independent auto repair shop with a small front desk.: the the website's only option is 'call us'"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "A public auto shop website that is NOT a prospect; blur identifying details. Adjust the three problems to what it shows."
+}

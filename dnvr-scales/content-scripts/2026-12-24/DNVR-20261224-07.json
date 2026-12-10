@@ -1,0 +1,139 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261224-07",
+ "date": "2026-12-24",
+ "slot": 7,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-20",
+ "publish_time_et": "19:00",
+ "publish_window": "evening",
+ "awareness_level": "problem-aware",
+ "segment": "snow-removal",
+ "delivery_style": "myth-vs-reality",
+ "delivery_notes": "Flip the card on 'reality'.",
+ "niche": "us-home-services",
+ "target_audience": "Owner-operator of a snow removal company with residential and commercial routes.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-contract-mix-risk",
+  "pain_point": "Relying on one contract type: flat-rate hurts in heavy winters, per-push in light ones.",
+  "root_cause": "Revenue model chosen once, not balanced against weather risk.",
+  "financial_consequence": "Heavy winter: flat-rate loses money; light winter: per-push revenue dries up while costs don't.",
+  "operational_consequence": "Scrambling for extra work mid-season.",
+  "personal_consequence": "Income at the mercy of the weather.",
+  "seasonal_urgency": "This winter's revenue depends on the mix already sold."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-contract-mix-risk",
+   "summary": "Guide: in big snow years, plow operators can lose money on flat-rate contracts.",
+   "level": "search_snippet",
+   "url": "https://durable.com/guides/how-to-start-a-snow-removal-business"
+  },
+  {
+   "pain_point_id": "PP-contract-mix-risk",
+   "summary": "Contractor advice: mix per-event and seasonal so revenue holds up in a light-snow year.",
+   "level": "search_snippet",
+   "url": "https://golmn.com/blog/unbillable-time-how-to-set-up-your-snow-operations-for-success-this-season-part-3-of-3"
+  }
+ ],
+ "psychological_shift": "From 'I need more snow' to 'I need more contracts'.",
+ "format": "talking-head",
+ "title": "A big snow year isn't a good year",
+ "hook": {
+  "spoken": "Myth: a big snow year makes a good year for your snow business.",
+  "on_screen_text": "Myth: more snow = more money",
+  "visual_hook": "You hold up a card 'MORE SNOW = MORE MONEY'."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Myth: a big snow year makes a good year for your snow business."
+  },
+  {
+   "section": "loss",
+   "line": "Reality: if you're all per-push, a light winter means almost no income, and you've still paid for trucks, salt and insurance."
+  },
+  {
+   "section": "cause",
+   "line": "Per-push customers pay when it snows. Seasonal contracts pay either way. Most operators don't watch the mix."
+  },
+  {
+   "section": "urgency",
+   "line": "The mix you'll live with next winter gets decided before it starts. You can see this year's problem right now."
+  },
+  {
+   "section": "action",
+   "line": "So tonight, count your accounts: how many seasonal, how many per-push. Next season, aim to move more onto seasonal contracts."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Myth: more snow = more money"
+  },
+  {
+   "section": "loss",
+   "text": "All per-push = no snow, no income"
+  },
+  {
+   "section": "cause",
+   "text": "Watch the mix"
+  },
+  {
+   "section": "action",
+   "text": "Count seasonal vs per-push tonight"
+  }
+ ],
+ "broll": [
+  "Text card 'MYTH' / 'REALITY'"
+ ],
+ "recording_instructions": "Tripod, mid-shot. Step to your left for 'myth', to your right for 'reality' (or hold up two cards). Keep it punchy.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 35,
+ "caption": "Snow pays you when it falls. Contracts pay you anyway. Count your mix tonight.",
+ "hashtags": [
+  "#snowremoval",
+  "#snowplowing",
+  "#snowbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Save this for contract season",
+ "end_card_text": "Watch your contract mix",
+ "business_outcome": "Snow operators rethinking contracts; positions lead generation for seasonal contracts.",
+ "claims": [
+  {
+   "claim": "Seasonal contracts vs per-push income risk",
+   "source": "Jobber snow removal contract guide (search snippet); RESEARCH_SOURCES"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 12,
+   "credibility": 8,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner-operator of a snow removal company with residential and commercial routes.: the relying on one contract type: flat-rate hurts in heavy winters, per-push in light ones"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

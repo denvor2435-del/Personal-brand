@@ -1,0 +1,139 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261225-04",
+ "date": "2026-12-25",
+ "slot": 4,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-20",
+ "publish_time_et": "12:30",
+ "publish_window": "lunch",
+ "awareness_level": "problem-aware",
+ "segment": "plumbing",
+ "delivery_style": "owner-checklist",
+ "delivery_notes": "Count on your fingers.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential plumbing company (1-10 plumbers) that takes emergency calls.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-competitors-outrank-on-google",
+  "pain_point": "Newer or worse competitors show up above you on Google.",
+  "root_cause": "More and fresher reviews, active Google profiles, paid placement.",
+  "financial_consequence": "Fewer calls from the highest-intent searches.",
+  "operational_consequence": "Relying on older channels.",
+  "personal_consequence": "Feels unfair; 'we've been here 20 years'.",
+  "seasonal_urgency": "Peak search seasons matter most."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-competitors-outrank-on-google",
+   "summary": "Summary of BrightLocal 2026 survey: 74% only care about reviews from the last three months; 47% won't use a business with fewer than 20 reviews; replies expected.",
+   "level": "search_snippet",
+   "url": "https://www.pinmeto.com/news/brightlocal-local-consumer-review-survey-2026/"
+  },
+  {
+   "pain_point_id": "PP-competitors-outrank-on-google",
+   "summary": "BrightLocal 2026: 41% 'always' read reviews; share using AI tools for local recommendations rose from 6% (2025) to 45%.",
+   "level": "search_snippet",
+   "url": "https://www.brightlocal.com/research/local-consumer-review-survey/"
+  }
+ ],
+ "psychological_shift": "From 'my profile exists' to 'my profile competes'.",
+ "format": "talking-head",
+ "title": "Fix your Google profile before January",
+ "hook": {
+  "spoken": "Three things to fix on your Google profile before January's frozen-pipe calls.",
+  "on_screen_text": "3 Google profile fixes before January",
+  "visual_hook": "You hold up three fingers, iPad showing a blurred Google profile."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Three things to fix on your Google profile before January's frozen-pipe calls."
+  },
+  {
+   "section": "loss",
+   "line": "When someone searches 'emergency plumber', the top few profiles get the calls. If yours is half filled in, you're not in that group."
+  },
+  {
+   "section": "cause",
+   "line": "Most plumbers set the profile up once and never touch it again, while competitors keep adding reviews, photos and services."
+  },
+  {
+   "section": "urgency",
+   "line": "BrightLocal's 2026 survey says most people only care about recent reviews. January's searches will judge you on December's."
+  },
+  {
+   "section": "action",
+   "line": "So today: list every service including emergencies, ask your last five customers for a review, and check your hours, including after hours."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "3 Google profile fixes before January"
+  },
+  {
+   "section": "loss",
+   "text": "Top profiles get the calls"
+  },
+  {
+   "section": "cause",
+   "text": "Set up once, never touched"
+  },
+  {
+   "section": "action",
+   "text": "Services · reviews · hours"
+  }
+ ],
+ "broll": [
+  "Animated tick boxes (template)"
+ ],
+ "recording_instructions": "Tripod, mid-shot. Count the points on your fingers. Leave a beat after each point for the on-screen tick.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "January's emergency searches go to the top Google profiles. Fix three things: services, recent reviews, hours.",
+ "hashtags": [
+  "#plumbing",
+  "#plumber",
+  "#plumbingbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Fix yours, then visit the profile",
+ "end_card_text": "Services. Reviews. Hours.",
+ "business_outcome": "Plumbers improving Google profiles; positions local lead generation.",
+ "claims": [
+  {
+   "claim": "Most consumers only care about reviews from the last three months (74%)",
+   "source": "BrightLocal 2026 survey summary (pinmeto, search snippet)"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential plumbing company: the newer or worse competitors show up above you on Google"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261223-07",
+ "date": "2026-12-23",
+ "slot": 7,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "19:00",
+ "publish_window": "evening",
+ "awareness_level": "unaware",
+ "segment": "roofing",
+ "delivery_style": "humorous-skit",
+ "delivery_notes": "Ham up the caller; play the roofer deadpan. Then drop the act for the last two lines.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential roofing company (crew of 3-15) relying on calls and inspections.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-repair-not-replacement-leads",
+  "pain_point": "Getting small repair calls but not the replacements and installs that pay.",
+  "root_cause": "Marketing targets everything; replacement buyers search and compare differently.",
+  "financial_consequence": "Revenue per tech stays low; margins thin.",
+  "operational_consequence": "Trucks full of low-value jobs.",
+  "personal_consequence": "Working hard for little.",
+  "seasonal_urgency": "Heating replacements cluster in cold months."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-repair-not-replacement-leads",
+   "summary": "ServiceTitan: 10-20% net is healthy for HVAC, many fall below 10%, some as low as 2-3%.",
+   "level": "search_snippet",
+   "url": "https://www.servicetitan.com/blog/hvac-profit-margins"
+  },
+  {
+   "pain_point_id": "PP-repair-not-replacement-leads",
+   "summary": "Ratio of repair vs replacement leads not measured.",
+   "level": "unverified",
+   "source": "founder reasoning, test on calls"
+  }
+ ],
+ "psychological_shift": "From 'that's just what comes in' to 'my marketing invites it'.",
+ "format": "talking-head",
+ "title": "'Can you just look at one shingle?'",
+ "hook": {
+  "spoken": "Every roofer's phone in December: 'Can you just pop up and look at one shingle?'",
+  "on_screen_text": "'Just one shingle?'",
+  "visual_hook": "You answer the phone in a hard hat; the caller (also you, in a dressing gown) points at the sky."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Every roofer's phone in December: 'Can you just pop up and look at one shingle?'"
+  },
+  {
+   "section": "loss",
+   "line": "One shingle. One gutter. One drip. You drive out, climb up, and it's a forty-dollar job, if they pay at all. Meanwhile the full replacements go to the company that markets them."
+  },
+  {
+   "section": "cause",
+   "line": "If all your marketing says is 'roofing, call us', you get every small call there is."
+  },
+  {
+   "section": "urgency",
+   "line": "Replacement customers start researching in winter, before spring. They need to see you doing replacements."
+  },
+  {
+   "section": "action",
+   "line": "So tonight, look at your website, your Google profile and your last five posts. Do any of them show a full replacement? Start there."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "'Just one shingle?'"
+  },
+  {
+   "section": "loss",
+   "text": "Small jobs in, big jobs elsewhere"
+  },
+  {
+   "section": "cause",
+   "text": "'Roofing, call us' = every small call"
+  },
+  {
+   "section": "action",
+   "text": "Show full replacements everywhere"
+  }
+ ],
+ "broll": [
+  "Hard hat and dressing gown props",
+  "Stock: roofer on a full replacement job"
+ ],
+ "recording_instructions": "Play both roles; change one prop per character. Film each character's lines as separate clips, then face-cam for the lesson and action.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 39,
+ "caption": "Market small jobs, get small jobs. Check whether your site, Google profile and posts show full replacements.",
+ "hashtags": [
+  "#roofing",
+  "#roofer",
+  "#roofingcontractor",
+  "#smallbusiness"
+ ],
+ "cta": "Tag a roofer who's had this call",
+ "end_card_text": "Show the work you want",
+ "business_outcome": "Roofers repositioning; positions targeted lead generation.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 15,
+   "seasonal_urgency": 12,
+   "credibility": 6,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 86,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential roofing company: the getting small repair calls but not the replacements and installs that pay"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

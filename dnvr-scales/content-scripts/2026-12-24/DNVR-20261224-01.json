@@ -1,0 +1,128 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261224-01",
+ "date": "2026-12-24",
+ "slot": 1,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-20",
+ "publish_time_et": "07:00",
+ "publish_window": "morning",
+ "awareness_level": "unaware",
+ "segment": "home-services",
+ "delivery_style": "direct-to-camera",
+ "delivery_notes": "Practical, quick.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a US home service business (2-15 staff) who still answers the phone and does the estimates.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-out-of-area-leads",
+  "pain_point": "Leads from too far away waste drive time.",
+  "root_cause": "Campaigns and listings aren't fenced to the profitable service area.",
+  "financial_consequence": "Fuel and unpaid hours on the road.",
+  "operational_consequence": "Fewer jobs per day.",
+  "personal_consequence": "Long days.",
+  "seasonal_urgency": "Matters most when days are short (winter)."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-out-of-area-leads",
+   "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
+   "level": "unverified",
+   "source": "hypothesis"
+  }
+ ],
+ "psychological_shift": "From 'leads are leads' to 'out-of-area leads are a settings problem'.",
+ "format": "talking-head",
+ "title": "Leads from towns you'd never drive to",
+ "hook": {
+  "spoken": "Some of your leads might be from towns you'd never drive to.",
+  "on_screen_text": "Leads from towns you won't drive to",
+  "visual_hook": "You hold up a map on your phone and zoom way out."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Some of your leads might be from towns you'd never drive to."
+  },
+  {
+   "section": "loss",
+   "line": "Every out-of-area call is ad money spent, plus five minutes of your morning saying 'sorry, we don't go there'."
+  },
+  {
+   "section": "cause",
+   "line": "If your location settings are loose, ads reach people outside your area, or people who are only interested in it."
+  },
+  {
+   "section": "urgency",
+   "line": "January budgets are tighter. Every wasted click hurts more."
+  },
+  {
+   "section": "action",
+   "line": "So this morning, open your ad settings. Check the location matches where you'll actually drive, and set it to people in your area, not people interested in it."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Leads from towns you won't drive to"
+  },
+  {
+   "section": "loss",
+   "text": "Wasted spend + wasted mornings"
+  },
+  {
+   "section": "cause",
+   "text": "Loose location settings"
+  },
+  {
+   "section": "action",
+   "text": "People IN your area, not interested in it"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone screen with missed calls (your own phone, no real names)"
+ ],
+ "recording_instructions": "Tripod at eye level, mid-shot, window light in front. Talk to one owner, not 'guys'. Natural pace.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 34,
+ "caption": "Out-of-area leads cost you twice: the click and your time. Check your ad location settings this morning.",
+ "hashtags": [
+  "#homeservices",
+  "#smallbusinessowner",
+  "#contractor",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and check your settings",
+ "end_card_text": "Target where you drive",
+ "business_outcome": "Owners checking ad settings; positions managed lead generation.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 12,
+   "credibility": 6,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 85,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a us home service business: the leads from too far away waste drive time"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

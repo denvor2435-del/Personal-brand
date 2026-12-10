@@ -1,0 +1,145 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261224-04",
+ "date": "2026-12-24",
+ "slot": 4,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-20",
+ "publish_time_et": "12:30",
+ "publish_window": "lunch",
+ "awareness_level": "problem-aware",
+ "segment": "cleaning",
+ "delivery_style": "whiteboard-breakdown",
+ "delivery_notes": "Draw as you talk.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential cleaning company (2-15 cleaners) with recurring clients.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-price-shoppers",
+  "pain_point": "Enquiries are mostly 'how much?' price shoppers.",
+  "root_cause": "Marketing and website attract bargain hunters; nothing pre-qualifies.",
+  "financial_consequence": "Time spent on quotes that never close; discounting to win.",
+  "operational_consequence": "Driving out to estimate for tyre-kickers.",
+  "personal_consequence": "Resentment; feeling undervalued.",
+  "seasonal_urgency": "Not seasonal."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-price-shoppers",
+   "summary": "PlumbingZone 'SEO companies': plumber described the calls as 'time wasters and tire kickers' and 'a huge waste of money'. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.plumbingzone.com/threads/seo-companies.18749/"
+  },
+  {
+   "pain_point_id": "PP-price-shoppers",
+   "summary": "LawnSite 'Price shoppers= annoying': stating a minimum price on the first call makes price shoppers decide quickly. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.lawnsite.com/threads/price-shoppers-annoying.39136/"
+  }
+ ],
+ "psychological_shift": "From 'discounts fill the diary' to 'discounts fill it with the wrong people'.",
+ "format": "whiteboard",
+ "title": "Discount ads bring discount clients",
+ "hook": {
+  "spoken": "Discount ads fill your diary with cleaning clients who leave for the next discount.",
+  "on_screen_text": "Discounts bring discount clients",
+  "visual_hook": "You draw an arrow from '20% OFF' to a door marked 'EXIT'."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Discount ads fill your diary with cleaning clients who leave for the next discount."
+  },
+  {
+   "section": "loss",
+   "line": "Say you run twenty percent off. It brings bargain hunters. They book once, haggle, and leave when someone else is cheaper. You've filled slots that don't stay filled."
+  },
+  {
+   "section": "cause",
+   "line": "Who you attract depends on what you lead with. Lead with price, and price is the only reason they stay."
+  },
+  {
+   "section": "urgency",
+   "line": "January is when people choose a regular cleaner for the year. Attract the ones who'll stay."
+  },
+  {
+   "section": "action",
+   "line": "So write your offer around what keeps clients: the same cleaner every time, a checklist, easy rebooking. Save discounts for referrals from existing clients."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Discounts bring discount clients"
+  },
+  {
+   "section": "loss",
+   "text": "Example: 20% off → one-off bargain hunters"
+  },
+  {
+   "section": "cause",
+   "text": "Lead with price, keep price shoppers"
+  },
+  {
+   "section": "action",
+   "text": "Same cleaner · checklist · easy rebooking"
+  }
+ ],
+ "broll": [
+  "Close-up of the marker writing each point"
+ ],
+ "recording_instructions": "Whiteboard or A3 paper on a wall; write no more than three words per point. Film wide enough to see the board and your face.",
+ "editing_instructions": "whiteboard template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 39,
+ "caption": "Discount clients leave for the next discount. Lead with what keeps clients: same cleaner, a checklist, easy rebooking.",
+ "hashtags": [
+  "#cleaningbusiness",
+  "#housecleaning",
+  "#cleaningcompany",
+  "#smallbusiness"
+ ],
+ "cta": "Save this for your January ads, and check the profile",
+ "end_card_text": "Attract clients who stay",
+ "business_outcome": "Cleaning owners reworking offers; positions lead generation.",
+ "claims": [
+  {
+   "claim": "A twenty percent discount offer",
+   "source": "Hypothetical example, said with 'say'",
+   "hypothetical": true
+  },
+  {
+   "claim": "Recurring clients churn 2-5% a month",
+   "source": "ZenMaid (search snippet); background only, not spoken"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential cleaning company: the enquiries are mostly 'how much?' price shoppers"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Whiteboard or A3 paper and marker."
+}

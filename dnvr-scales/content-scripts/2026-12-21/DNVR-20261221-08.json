@@ -1,0 +1,135 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261221-08",
+ "date": "2026-12-21",
+ "slot": 8,
+ "funnel_stage": "BOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "21:00",
+ "publish_window": "before-bed",
+ "awareness_level": "product-aware",
+ "segment": "hvac",
+ "delivery_style": "objection-response",
+ "delivery_notes": "Take the objection seriously first.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential HVAC company (2-15 techs) in a cold-winter market.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-ai-confusion",
+  "pain_point": "Knows AI could help but doesn't know where to start or who to trust.",
+  "root_cause": "Overwhelming tools and hype; no time to test.",
+  "financial_consequence": "Falling behind competitors who adopt simple tools.",
+  "operational_consequence": "Manual work continues.",
+  "personal_consequence": "Feels behind; scepticism of hype.",
+  "seasonal_urgency": "Not seasonal."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-ai-confusion",
+   "summary": "ServiceTitan 2026 Residential report (1,000 contractors): 74% see AI as important for efficiency but over half unsure where to begin; 66% name revenue growth as main goal, 53% customer retention.",
+   "level": "search_snippet",
+   "url": "https://servicetitan.com/press/servicetitan-report-finds-74-of-residential-contractors-see-ai-as-key"
+  },
+  {
+   "pain_point_id": "PP-ai-confusion",
+   "summary": "Housecall Pro AI reports: biggest barrier to AI isn't cost, it's clarity; faster customer response and fewer lost leads most-cited change from AI.",
+   "level": "search_snippet",
+   "url": "https://www.housecallpro.com/resources/ai-in-the-trades/"
+  }
+ ],
+ "psychological_shift": "From 'AI will put customers off' to 'silence puts them off more'.",
+ "format": "direct-response",
+ "title": "'An AI receptionist will sound like a robot'",
+ "hook": {
+  "spoken": "'An AI receptionist will sound like a robot to my customers.' Here's the test.",
+  "on_screen_text": "'It'll sound like a robot'",
+  "visual_hook": "You read the comment off your phone, then put the phone on speaker."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "'An AI receptionist will sound like a robot to my customers.' Here's the test."
+  },
+  {
+   "section": "loss",
+   "line": "Meanwhile, the calls you miss get no answer at all. A voicemail beep is more robotic than anything I'd put on your line."
+  },
+  {
+   "section": "cause",
+   "line": "Most owners picture old phone menus: press one, press two. Today's AI receptionists hold a normal conversation, take the job details and text them to you."
+  },
+  {
+   "section": "urgency",
+   "line": "Cold snaps over the holidays mean calls when your office is closed. That's when it matters most."
+  },
+  {
+   "section": "action",
+   "line": "Don't take my word for it. DM me 'DEMO' and I'll let you call one and hear it for yourself."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "'It'll sound like a robot'"
+  },
+  {
+   "section": "loss",
+   "text": "A voicemail beep is more robotic"
+  },
+  {
+   "section": "cause",
+   "text": "Not 'press one': a real conversation"
+  },
+  {
+   "section": "action",
+   "text": "DM 'DEMO' and call it yourself"
+  }
+ ],
+ "broll": [
+  "Screenshot-style comment card with the objection (typed by you, no real names)"
+ ],
+ "recording_instructions": "Start by reading the objection off your phone as if it's a comment, then look up and answer. Tripod, mid-shot.",
+ "editing_instructions": "direct-response template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 38,
+ "caption": "Worried an AI receptionist sounds robotic? Fair. DM 'DEMO' and call one yourself before you decide.",
+ "hashtags": [
+  "#hvac",
+  "#hvaclife",
+  "#hvacbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "DM 'DEMO'",
+ "end_card_text": "DM 'DEMO'",
+ "business_outcome": "DEMO DMs from HVAC owners; books AI receptionist calls.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 13,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 10,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential hvac company: the knows AI could help but doesn't know where to start or who to trust"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "An AI receptionist demo line people can call (resources/demo-requirements.md)."
+}

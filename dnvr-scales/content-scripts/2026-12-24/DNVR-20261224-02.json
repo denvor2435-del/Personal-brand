@@ -1,0 +1,135 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261224-02",
+ "date": "2026-12-24",
+ "slot": 2,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-20",
+ "publish_time_et": "09:00",
+ "publish_window": "morning",
+ "awareness_level": "unaware",
+ "segment": "electrical",
+ "delivery_style": "pov-scenario",
+ "delivery_notes": "Play the homeowner as stressed but polite.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential electrical contracting business (1-10 electricians).",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-after-hours-emergency-calls",
+  "pain_point": "Night and weekend emergency calls go to voicemail.",
+  "root_cause": "Nobody is on call or the owner switches off to sleep; no system catches the call.",
+  "financial_consequence": "Emergency jobs carry premium rates; one lost no-heat or burst-pipe call can be the most valuable job of the week.",
+  "operational_consequence": "Morning starts with callbacks to people already fixed by someone else.",
+  "personal_consequence": "Choice between never switching off and feeling like you're throwing money away.",
+  "seasonal_urgency": "Heating season and freeze-thaw cycles create after-hours emergencies now."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-after-hours-emergency-calls",
+   "summary": "Plumbing forum thread 'Anyone else losing jobs to missed calls?'; owners describe auto-texts like 'on a job, will call back within 2 hours'. Page blocked here; seen in search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.plumbingzone.com/threads/anyone-else-losing-jobs-to-missed-calls.91027/"
+  },
+  {
+   "pain_point_id": "PP-after-hours-emergency-calls",
+   "summary": "CBS local reports: plumbers expect burst-pipe calls when pipes thaw; heating repair demand rises alongside; some homeowners wait days in big freezes.",
+   "level": "search_snippet",
+   "url": "https://www.cbsnews.com/philadelphia/news/deep-freeze-places-plumbers-in-high-demand"
+  }
+ ],
+ "psychological_shift": "From 'nobody calls on Christmas Eve' to 'the ones who do remember who answered'.",
+ "format": "talking-head",
+ "title": "Christmas Eve, the breaker trips",
+ "hook": {
+  "spoken": "It's Christmas Eve, the lights trip the breaker, and half the house goes dark.",
+  "on_screen_text": "Christmas Eve. Breaker trips.",
+  "visual_hook": "POV: a hand flicking a dead light switch, fairy lights off (stock or your own)."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "It's Christmas Eve, the lights trip the breaker, and half the house goes dark."
+  },
+  {
+   "section": "loss",
+   "line": "I'm the homeowner. Family's arriving. I call an electrician. Voicemail. The next one. Voicemail. The third one texts back in a minute. They get the job, and they're who I call for the next five years."
+  },
+  {
+   "section": "cause",
+   "line": "Most electricians switch off for the holidays, which is fair. But they leave nothing in place to catch the call."
+  },
+  {
+   "section": "urgency",
+   "line": "Tonight and tomorrow are when people are home, using everything, and calling for help."
+  },
+  {
+   "section": "action",
+   "line": "So before you sign off for Christmas, set up a missed-call text. Even 'Off today, back on Monday. Urgent? Reply here' keeps the customer."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Christmas Eve. Breaker trips."
+  },
+  {
+   "section": "loss",
+   "text": "Voicemail. Voicemail. Third one texts back."
+  },
+  {
+   "section": "cause",
+   "text": "Off for the holidays, nothing catching calls"
+  },
+  {
+   "section": "action",
+   "text": "Set up a missed-call text before you sign off"
+  }
+ ],
+ "broll": [
+  "Fairy lights switching off",
+  "Your own phone with a missed call (no names)"
+ ],
+ "recording_instructions": "Film it as a POV: hand-held phone, you playing the caller. Then switch to tripod face-cam for the cause and action lines.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 42,
+ "caption": "Take Christmas off. Just leave something to catch the call. A missed-call text keeps the customer until you're back.",
+ "hashtags": [
+  "#electrician",
+  "#electricalcontractor",
+  "#electrical",
+  "#smallbusiness"
+ ],
+ "cta": "Share with an electrician signing off for Christmas",
+ "end_card_text": "Catch the Christmas Eve call",
+ "business_outcome": "Electricians adding text-back; primes AI receptionist.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 15,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential electrical contracting business: the night and weekend emergency calls go to voicemail"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

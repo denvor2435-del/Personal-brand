@@ -1,0 +1,139 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261223-02",
+ "date": "2026-12-23",
+ "slot": 2,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "09:00",
+ "publish_window": "morning",
+ "awareness_level": "unaware",
+ "segment": "hvac",
+ "delivery_style": "storytelling",
+ "delivery_notes": "Tell it slowly, like it's happening.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential HVAC company (2-15 techs) in a cold-winter market.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-peak-call-wave-overflow",
+  "pain_point": "Calls arrive in a wave after a freeze, storm or thaw and you can only take one.",
+  "root_cause": "Demand is event-driven; a one- or two-person company has no overflow.",
+  "financial_consequence": "The biggest revenue days of the year leak the most calls.",
+  "operational_consequence": "Phone rings constantly; scheduling becomes chaos; the wrong jobs get booked first.",
+  "personal_consequence": "Overwhelm: the best weeks feel like the worst.",
+  "seasonal_urgency": "Cold snaps and storms happen every winter; the next wave is the one to prepare for (no forecast claimed)."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-peak-call-wave-overflow",
+   "summary": "CBS local reports: plumbers expect burst-pipe calls when pipes thaw; heating repair demand rises alongside; some homeowners wait days in big freezes.",
+   "level": "search_snippet",
+   "url": "https://www.cbsnews.com/philadelphia/news/deep-freeze-places-plumbers-in-high-demand"
+  },
+  {
+   "pain_point_id": "PP-peak-call-wave-overflow",
+   "summary": "West Michigan plumbing company took as many as 60 calls in a single day during a sub-freezing stretch.",
+   "level": "search_snippet",
+   "url": "https://www.aol.com/articles/plumbers-see-more-frozen-pipes-031607928.html"
+  }
+ ],
+ "psychological_shift": "From 'we'll cope' to 'one person can't take ten calls'.",
+ "format": "talking-head",
+ "title": "The coldest morning of Christmas week",
+ "hook": {
+  "spoken": "Imagine the coldest morning of Christmas week, and half your team's on holiday.",
+  "on_screen_text": "Coldest morning. Half the team off.",
+  "visual_hook": "Frosted window, then you, sitting, mug in hand."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Imagine the coldest morning of Christmas week, and half your team's on holiday."
+  },
+  {
+   "section": "loss",
+   "line": "The phone starts at six. Ten calls by eight. You're on one, your one tech's on a job, and the rest go to voicemail. Each of those is a family with no heat, calling the next company."
+  },
+  {
+   "section": "cause",
+   "line": "ServiceTitan says winter storm calls spike right when holiday schedules cut staff. One person can't answer ten calls at once."
+  },
+  {
+   "section": "urgency",
+   "line": "That morning could be any day in the next two weeks."
+  },
+  {
+   "section": "action",
+   "line": "So before the holidays, set up overflow: when you can't pick up, something else answers, takes the details and texts them to you."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Coldest morning. Half the team off."
+  },
+  {
+   "section": "loss",
+   "text": "Ten calls. One person."
+  },
+  {
+   "section": "cause",
+   "text": "Storm calls spike as staff drop (ServiceTitan)"
+  },
+  {
+   "section": "action",
+   "text": "Set up overflow before the holidays"
+  }
+ ],
+ "broll": [
+  "Stock: dark house at night, thermostat close-up"
+ ],
+ "recording_instructions": "Sit down, closer framing, lower energy. Tell it like you're telling a mate. Pause before the turn in the story.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 40,
+ "caption": "When the calls stack up, the ones you can't answer go to the next company. Set up overflow before the holidays.",
+ "hashtags": [
+  "#hvac",
+  "#hvaclife",
+  "#hvacbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Share with an HVAC owner short-staffed this week",
+ "end_card_text": "Set up overflow",
+ "business_outcome": "HVAC owners adding overflow answering; primes AI receptionist.",
+ "claims": [
+  {
+   "claim": "Winter storm call volumes spike as holiday schedules reduce staff",
+   "source": "ServiceTitan winter readiness playbook (search snippet): https://www.servicetitan.com/blog/winter-readiness-playbook"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 8,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential hvac company: the calls arrive in a wave after a freeze, storm or thaw and you can only take one"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

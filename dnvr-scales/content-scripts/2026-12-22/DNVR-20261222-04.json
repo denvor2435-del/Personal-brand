@@ -1,0 +1,145 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261222-04",
+ "date": "2026-12-22",
+ "slot": 4,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "12:30",
+ "publish_window": "lunch",
+ "awareness_level": "problem-aware",
+ "segment": "lawn-landscaping",
+ "delivery_style": "whiteboard-breakdown",
+ "delivery_notes": "Draw the two buckets as you talk.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a lawn care or landscaping company (2-15 people) planning spring now.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-word-of-mouth-ceiling",
+  "pain_point": "Relying on word of mouth, so growth depends on luck.",
+  "root_cause": "Referrals come from past jobs; volume can't be turned up when you need it.",
+  "financial_consequence": "Can't plan hiring, trucks or cash; slow months follow slow months.",
+  "operational_consequence": "Schedule swings between too much and too little.",
+  "personal_consequence": "Anxiety about next month.",
+  "seasonal_urgency": "Shoulder and slow seasons expose it first."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-word-of-mouth-ceiling",
+   "summary": "Secondhand summary of Jobber research: 34% of service pros cite weather/seasonality as a top growth limit, 28% rising competition, 20% margin pressure.",
+   "level": "search_snippet",
+   "url": "https://hookagency.com/blog/home-service-company-challenges-faq/"
+  },
+  {
+   "pain_point_id": "PP-word-of-mouth-ceiling",
+   "summary": "Owner reliance on referrals is widely observed in vendor content; not measured here.",
+   "level": "unverified",
+   "source": "founder reasoning, test on calls"
+  }
+ ],
+ "psychological_shift": "From 'referrals are enough' to 'referrals can't be scheduled'.",
+ "format": "whiteboard",
+ "title": "Referrals won't fill your spring route",
+ "hook": {
+  "spoken": "Referrals got you here. They won't fill your spring route on their own.",
+  "on_screen_text": "Referrals won't fill spring",
+  "visual_hook": "You draw a small bucket labelled 'referrals' next to a big one labelled 'spring'."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Referrals got you here. They won't fill your spring route on their own."
+  },
+  {
+   "section": "loss",
+   "line": "Referrals are great, but you can't turn them up. If you need twenty new weekly customers by April, word of mouth won't deliver that on schedule."
+  },
+  {
+   "section": "cause",
+   "line": "Most lawn companies only add marketing when referrals dry up. By then, spring customers have already signed with someone."
+  },
+  {
+   "section": "urgency",
+   "line": "Spring pre-booking happens in winter. Jobber's landscaper playbook pushes early-bird offers and deposits now."
+  },
+  {
+   "section": "action",
+   "line": "So write two numbers down: how many new customers you need by April, and how many referrals you got last spring. The gap is what marketing has to fill."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Referrals won't fill spring"
+  },
+  {
+   "section": "loss",
+   "text": "Can't turn referrals up"
+  },
+  {
+   "section": "cause",
+   "text": "Marketing starts too late"
+  },
+  {
+   "section": "action",
+   "text": "Need by April − referrals = the gap"
+  }
+ ],
+ "broll": [
+  "Close-up of the marker writing each point"
+ ],
+ "recording_instructions": "Whiteboard or A3 paper on a wall; write no more than three words per point. Film wide enough to see the board and your face.",
+ "editing_instructions": "whiteboard template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 39,
+ "caption": "Referrals are a bonus, not a plan. Work out the gap between what you need by April and what referrals bring.",
+ "hashtags": [
+  "#lawncare",
+  "#landscaping",
+  "#lawncarebusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Do the two numbers, then visit the profile",
+ "end_card_text": "Find your gap",
+ "business_outcome": "Lawn owners planning spring marketing; positions lead generation.",
+ "claims": [
+  {
+   "claim": "Twenty new weekly customers by April",
+   "source": "Hypothetical, phrased 'if you need'",
+   "hypothetical": true
+  },
+  {
+   "claim": "Early-bird offers and deposits in winter",
+   "source": "Jobber 2026 landscaper playbook (search snippet)"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a lawn care or landscaping company: the relying on word of mouth, so growth depends on luck"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Whiteboard or A3 paper and marker."
+}

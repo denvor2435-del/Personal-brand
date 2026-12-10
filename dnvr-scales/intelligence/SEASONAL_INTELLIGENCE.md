@@ -43,3 +43,9 @@
 - **Holiday closures (Christmas Eve – New Year):** offices close; pipes freeze and furnaces fail anyway. ServiceTitan puts ~10.7–12.1% of calls after hours in normal weeks [source: call-trends guide, snippet]. Honest urgency: "if you're closed Christmas week, who's answering?"
 - **January furnace searches:** Stacker reports furnace repair searches rising sharply in January (+137%) [source: snippet]; roof leak searches cluster Nov–Jan.
 - **Year-end lapsed customers:** auto shops and cleaners can text last year's customers before holiday travel and New Year deep cleans.
+
+## Added 2026-12-10: Christmas week and January
+- Jobber Q1 2026: January new bookings dipped ~5% but average invoices rose ~8% [source: snippet]. Honest angle: January is quieter, not dead; the jobs are bigger.
+- State Farm: average frozen-pipe claim ~$30,000 [source: snippet]: homeowners won't wait for callbacks.
+- Holiday staffing gaps + cold snaps = calls stacking up while offices are closed (ServiceTitan).
+- Christmas Day posts: expect lower reach [hypothesis]; keep them short, relevant (who's answering today?) and test.

@@ -1,0 +1,135 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261224-08",
+ "date": "2026-12-24",
+ "slot": 8,
+ "funnel_stage": "BOFU",
+ "recording_date": "2026-12-20",
+ "publish_time_et": "21:00",
+ "publish_window": "before-bed",
+ "awareness_level": "solution-aware",
+ "segment": "garage-floor-coating",
+ "delivery_style": "direct-to-camera",
+ "delivery_notes": "Calm. It's Christmas Eve night: gentle, not salesy.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a garage floor coating / epoxy company doing in-home estimates.",
+ "service": "quote-follow-up",
+ "pain": {
+  "pain_point_id": "PP-quotes-no-follow-up",
+  "pain_point": "Quotes sent, never followed up; prospects hire whoever followed up first.",
+  "root_cause": "Quoting happens between storms; follow-up depends on the owner remembering.",
+  "financial_consequence": "Time spent estimating is wasted; the job goes elsewhere.",
+  "operational_consequence": "Conversations buried in texts; no pipeline view.",
+  "personal_consequence": "Midnight 'I forgot to text them back' moments.",
+  "seasonal_urgency": "An open quote loses value fast once they hire someone else."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-quotes-no-follow-up",
+   "summary": "Contractor sales guide (roofing/exterior, adjacent): customers often get several quotes at once; consistent follow-up matters.",
+   "level": "search_snippet",
+   "url": "https://www.jobnimbus.com/blog/overcoming-the-top-sales-follow-up-mistakes-contractors-make"
+  },
+  {
+   "pain_point_id": "PP-quotes-no-follow-up",
+   "summary": "SIMA (search summary): follow up persistently, tailored to reliability concerns.",
+   "level": "search_snippet",
+   "url": "https://resources.sima.org/snow-and-ice-resource-center/outbound-sales-for-snow-removal-companies"
+  }
+ ],
+ "psychological_shift": "From 'they went cold' to 'I never warmed them up again'.",
+ "format": "direct-response",
+ "title": "Quotes you never chased once",
+ "hook": {
+  "spoken": "How many epoxy quotes did you send this year that you never chased once?",
+  "on_screen_text": "Quotes you never chased",
+  "visual_hook": "You hold up a thick stack of paper (blank) and let it drop on the table."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "How many epoxy quotes did you send this year that you never chased once?"
+  },
+  {
+   "section": "loss",
+   "line": "Each one was a homeowner who wanted it enough to let you measure their garage. No follow-up turns that into nothing."
+  },
+  {
+   "section": "cause",
+   "line": "It's not laziness. You're on jobs all day, and nothing reminds you."
+  },
+  {
+   "section": "urgency",
+   "line": "People plan garage projects for the new year. That's your chance to get back in touch."
+  },
+  {
+   "section": "action",
+   "line": "DM me 'FOLLOWUP' and I'll send you the three texts I'd use. Copy them and send them this week."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Quotes you never chased"
+  },
+  {
+   "section": "loss",
+   "text": "They let you measure the garage"
+  },
+  {
+   "section": "cause",
+   "text": "Nothing reminds you"
+  },
+  {
+   "section": "action",
+   "text": "DM 'FOLLOWUP'"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone screen with missed calls (your own phone, no real names)"
+ ],
+ "recording_instructions": "Tripod at eye level, mid-shot, window light in front. Talk to one owner, not 'guys'. Natural pace.",
+ "editing_instructions": "direct-response template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 32,
+ "caption": "Every unchased quote is a homeowner who already said 'maybe'. DM 'FOLLOWUP' for the three texts I'd use.",
+ "hashtags": [
+  "#epoxyfloors",
+  "#garagefloor",
+  "#epoxybusiness",
+  "#smallbusiness"
+ ],
+ "cta": "DM 'FOLLOWUP'",
+ "end_card_text": "DM 'FOLLOWUP'",
+ "business_outcome": "FOLLOWUP DMs from epoxy owners; positions quote follow-up automation.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 13,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 10,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a garage floor coating / epoxy company doing in-home estimates.: the quotes sent, never followed up; prospects hire whoever followed up first"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "resources/follow-up-texts.md."
+}

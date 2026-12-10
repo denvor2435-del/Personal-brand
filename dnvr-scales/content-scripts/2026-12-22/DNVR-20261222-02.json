@@ -1,0 +1,135 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261222-02",
+ "date": "2026-12-22",
+ "slot": 2,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "09:00",
+ "publish_window": "morning",
+ "awareness_level": "unaware",
+ "segment": "auto-services",
+ "delivery_style": "uncomfortable-truth",
+ "delivery_notes": "Matter-of-fact.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of an independent auto repair shop with a small front desk.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-auto-calls-on-hold",
+  "pain_point": "Callers to the shop are put on hold or never answered while the front desk is busy.",
+  "root_cause": "One service writer handles counter, phone and parts; the phone loses.",
+  "financial_consequence": "Callers who can't get through mostly don't call back (Marchex, 2019: 68%).",
+  "operational_consequence": "Repeat calls, irritated customers, lost bookings no one sees.",
+  "personal_consequence": "Front desk stress at peak times.",
+  "seasonal_urgency": "Winter brings batteries, tyres and breakdowns: call volume peaks."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-auto-calls-on-hold",
+   "summary": "Marchex (2019 auto services report): up to 21% of service calls unanswered; holds over 2 minutes raise hang-ups by about 40%; 68% of callers who couldn't get through didn't call back.",
+   "level": "search_snippet",
+   "url": "https://www.marchex.com/up-to-21-percent-of-automotive-service-customer-calls-go-unanswered-creating-significant-revenue-leakage/"
+  },
+  {
+   "pain_point_id": "PP-auto-calls-on-hold",
+   "summary": "Trade press on CallRevu's mid-2026 benchmark: hang-ups and hold time are a revenue issue for auto shops.",
+   "level": "search_snippet",
+   "url": "https://www.ratchetandwrench.com/news/researchreports/article/55396841/callrevu-releases-mid-year-2026-benchmark-report-3-takeaways-for-auto-shop-owners-can-take-to-reduce-hangups-and-increase-revenue"
+  }
+ ],
+ "psychological_shift": "From 'we'll manage' to 'we need a plan for the phone'.",
+ "format": "talking-head",
+ "title": "Who answers when your service writer's off?",
+ "hook": {
+  "spoken": "When your service writer's off for Christmas, who's answering your shop phone?",
+  "on_screen_text": "Who answers when they're off?",
+  "visual_hook": "An empty front desk, phone ringing."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "When your service writer's off for Christmas, who's answering your shop phone?"
+  },
+  {
+   "section": "loss",
+   "line": "Holiday week is breakdowns, dead batteries and people trying to get the car sorted before a long drive. If the phone just rings, they ring the next shop on the map."
+  },
+  {
+   "section": "cause",
+   "line": "Small shops have one person on the phone. When they're off, the phone's off too, and nobody plans for it."
+  },
+  {
+   "section": "urgency",
+   "line": "This week and next are when your best person is most likely to be away."
+  },
+  {
+   "section": "action",
+   "line": "So before Christmas, decide who covers the phone each day, or set up a text-back so nobody gets silence."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Who answers when they're off?"
+  },
+  {
+   "section": "loss",
+   "text": "Breakdowns, batteries, long drives"
+  },
+  {
+   "section": "cause",
+   "text": "One person = one point of failure"
+  },
+  {
+   "section": "action",
+   "text": "Cover the phone or set up text-back"
+  }
+ ],
+ "broll": [
+  "Stock: a quiet van yard or workshop early morning",
+  "Phone face-down on a table, not ringing"
+ ],
+ "recording_instructions": "Phone on a tripod at eye level, tight head-and-shoulders, window light in front. Slow and calm; no smile on the hook. One take per section is fine.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "Your front desk takes holidays. Your customers' cars don't. Decide who covers the phone this week.",
+ "hashtags": [
+  "#autorepair",
+  "#autoshop",
+  "#mechanicshop",
+  "#smallbusiness"
+ ],
+ "cta": "Share with a shop owner",
+ "end_card_text": "Cover the phone",
+ "business_outcome": "Auto shop owners planning phone cover; primes AI receptionist.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of an independent auto repair shop with a small front desk.: the callers to the shop are put on hold or never answered while the front desk is busy"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

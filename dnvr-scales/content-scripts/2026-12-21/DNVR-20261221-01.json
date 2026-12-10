@@ -1,0 +1,139 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261221-01",
+ "date": "2026-12-21",
+ "slot": 1,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "07:00",
+ "publish_window": "morning",
+ "awareness_level": "problem-aware",
+ "segment": "hvac",
+ "delivery_style": "direct-to-camera",
+ "delivery_notes": "Calm, practical, Monday-morning energy.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential HVAC company (2-15 techs) in a cold-winter market.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-seasonal-cash-gap",
+  "pain_point": "Slow months don't cover payroll, trucks and insurance.",
+  "root_cause": "Revenue is seasonal; fixed costs aren't; no recurring revenue or off-season offer.",
+  "financial_consequence": "Borrowing or draining savings every winter or shoulder season.",
+  "operational_consequence": "Laying off good people and rehiring in spring.",
+  "personal_consequence": "Dread of the slow months.",
+  "seasonal_urgency": "January and February for many exterior trades."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-seasonal-cash-gap",
+   "summary": "Field-service guide: the gap between lowest monthly cash and payroll/fixed costs is the reserve needed; recurring service agreements smooth it; frozen-pipe callouts rise in January.",
+   "level": "search_snippet",
+   "url": "https://fieldmotion.com/blog/seasonal-cash-flow-field-service/"
+  },
+  {
+   "pain_point_id": "PP-seasonal-cash-gap",
+   "summary": "Housecall Pro: lines of credit to cover payroll in lean months; promotions to keep work flowing.",
+   "level": "search_snippet",
+   "url": "https://www.housecallpro.com/resources/slow-business-season-survival"
+  }
+ ],
+ "psychological_shift": "From 'January's always slow' to 'January is decided in December'.",
+ "format": "talking-head",
+ "title": "January is being booked right now",
+ "hook": {
+  "spoken": "January's being booked right now. By you, or by the company down the road.",
+  "on_screen_text": "January is being booked right now",
+  "visual_hook": "You flip a wall calendar from December to an empty January page."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "January's being booked right now. By you, or by the company down the road."
+  },
+  {
+   "section": "loss",
+   "line": "Jobber's data showed new bookings dipped about 5% last January. For a small HVAC shop, that's a quiet week you still pay wages through."
+  },
+  {
+   "section": "cause",
+   "line": "Most owners spend December flat out on no-heat calls and don't think about January until it's here."
+  },
+  {
+   "section": "urgency",
+   "line": "Once the holidays end, the emergency calls slow down. Whatever you planned before then is what you'll have."
+  },
+  {
+   "section": "action",
+   "line": "So this week, block one hour. Text your past customers about a January tune-up, and put your ads on a January budget, not zero."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "January is being booked right now"
+  },
+  {
+   "section": "loss",
+   "text": "New bookings dipped ~5% last January (Jobber)"
+  },
+  {
+   "section": "cause",
+   "text": "Flat out in December, no plan for January"
+  },
+  {
+   "section": "action",
+   "text": "1 hour: tune-up texts + a January ad budget"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone screen with missed calls (your own phone, no real names)"
+ ],
+ "recording_instructions": "Tripod at eye level, mid-shot, window light in front. Talk to one owner, not 'guys'. Natural pace.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "Busy December, empty January? It's usually the plan, not the weather. One hour this week: tune-up texts and a January ad budget.",
+ "hashtags": [
+  "#hvac",
+  "#hvaclife",
+  "#hvacbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and block the hour this week",
+ "end_card_text": "Plan January in December",
+ "business_outcome": "HVAC owners planning January; positions steady lead generation.",
+ "claims": [
+  {
+   "claim": "New bookings dipped about 5% in January 2026",
+   "source": "Jobber Q1 2026 Home Service Economic Report (search snippet): https://www.getjobber.com/home-service-reports-2/february-2026/"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 8,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential hvac company: the slow months don't cover payroll, trucks and insurance"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

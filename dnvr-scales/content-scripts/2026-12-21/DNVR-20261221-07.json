@@ -1,0 +1,141 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261221-07",
+ "date": "2026-12-21",
+ "slot": 7,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "19:00",
+ "publish_window": "evening",
+ "awareness_level": "problem-aware",
+ "segment": "home-services",
+ "delivery_style": "build-in-public",
+ "delivery_notes": "Plain and honest. This is you, not a pitch.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a US home service business (2-15 staff) who still answers the phone and does the estimates.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-agency-lock-in-ownership",
+  "pain_point": "The agency owns your website, Google profile or ad account, and you're locked into a long contract.",
+  "root_cause": "Contracts signed without reading term, renewal and ownership clauses.",
+  "financial_consequence": "Paying to rebuild what you thought you owned; cancellation fees.",
+  "operational_consequence": "Can't switch providers without losing your online presence.",
+  "personal_consequence": "Trapped; angry.",
+  "seasonal_urgency": "Check before the next renewal date."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-agency-lock-in-ownership",
+   "summary": "ContractorTalk: warning that after cancelling, the agency kept ownership of the profiles it built; go month to month. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.contractortalk.com/threads/some-advice-for-contractors-looking-for-seo-services.461023/"
+  },
+  {
+   "pain_point_id": "PP-agency-lock-in-ownership",
+   "summary": "BBB complaints against a large home-services marketing agency: an HVAC business disputes an undisclosed 12-month commitment; agency disputes claims.",
+   "level": "search_snippet",
+   "url": "https://www.bbb.org/us/ca/valencia/profile/digital-marketing/scorpion-llc-1216-13207426/complaints"
+  }
+ ],
+ "psychological_shift": "From 'agencies are all the same' to 'here's how to tell them apart'.",
+ "format": "founder-documentary",
+ "title": "What I'll never promise a business owner",
+ "hook": {
+  "spoken": "I'm building a lead generation agency. Here's what I'll never promise a business owner.",
+  "on_screen_text": "What I'll never promise you",
+  "visual_hook": "You at your desk, call list face-down, looking straight at camera."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "I'm building a lead generation agency. Here's what I'll never promise a business owner."
+  },
+  {
+   "section": "loss",
+   "line": "Guaranteed leads. Twelve-month contracts. Reports full of clicks that never turn into a booked job. That's what a lot of owners have already paid for."
+  },
+  {
+   "section": "cause",
+   "line": "Contractors on trade forums describe paying for months, seeing no jobs, and not even getting their accounts back when they left."
+  },
+  {
+   "section": "urgency",
+   "line": "This is when owners set next year's budget. Don't sign anything you can't walk away from."
+  },
+  {
+   "section": "action",
+   "line": "Whoever you work with, ask three things. Do I own the ad accounts and website? Can I leave month to month? Will you report booked jobs, not clicks?"
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "What I'll never promise you"
+  },
+  {
+   "section": "loss",
+   "text": "Guaranteed leads · 12-month lock-ins · click reports"
+  },
+  {
+   "section": "cause",
+   "text": "Owners paid and couldn't leave"
+  },
+  {
+   "section": "action",
+   "text": "Own your accounts · month to month · booked jobs"
+  }
+ ],
+ "broll": [
+  "Your own desk / laptop / call list (no prospect names visible)",
+  "Close-up of you writing notes"
+ ],
+ "recording_instructions": "Tripod, mid-shot, at your own desk or wherever you make calls. Honest and plain: this is you, not a performance.",
+ "editing_instructions": "founder-documentary template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 40,
+ "caption": "I'm building DNVR Leads in public. Three questions to ask any marketing company before you sign: do I own the accounts, can I leave month to month, will you report booked jobs?",
+ "hashtags": [
+  "#homeservices",
+  "#smallbusinessowner",
+  "#contractor",
+  "#smallbusiness"
+ ],
+ "cta": "Save the three questions for your next sales call",
+ "end_card_text": "Ask the three questions",
+ "business_outcome": "Trust with sceptical owners; positions DNVR Leads' terms.",
+ "claims": [
+  {
+   "claim": "Contractors report paying for months without results and losing account ownership after cancelling",
+   "source": "ContractorTalk threads (search snippets); Trustpilot/BBB complaints about a large home-services agency (see RESEARCH_SOURCES seo_ownership, scorpion_tp, scorpion_bbb)"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 9,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a us home service business: the the agency owns your website, Google profile or ad account, and you're locked into a long contract"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Only post if it's true for DNVR Leads: clients own their accounts, month-to-month terms, booked-job reporting (still an open decision)."
+}

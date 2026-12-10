@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "pain_points": [
   {
    "id": "PP-missed-calls-plowing",
@@ -642,6 +642,13 @@
      "level": "search_snippet",
      "checked": "2026-12-09",
      "source_type": "news"
+    },
+    {
+     "url": "https://www.moneytalksnews.com/a-burst-pipe-averages-a-claim-fall-chores-stop-it/",
+     "summary": "State Farm data (via Money Talks News): average frozen-pipe claim about $30,000 (2024 to mid-2025).",
+     "level": "search_snippet",
+     "checked": "2026-12-10",
+     "source_type": "consumer media citing insurer data"
     }
    ],
    "date_verified": "2026-12-09",
@@ -699,6 +706,13 @@
      "level": "search_snippet",
      "checked": "2026-12-09",
      "source_type": "news"
+    },
+    {
+     "url": "https://www.servicetitan.com/blog/winter-readiness-playbook",
+     "summary": "ServiceTitan: winter storm call spikes coincide with reduced holiday staffing.",
+     "level": "search_snippet",
+     "checked": "2026-12-10",
+     "source_type": "software vendor"
     }
    ],
    "date_verified": "2026-12-09",
@@ -1670,6 +1684,13 @@
      "level": "search_snippet",
      "checked": "2026-12-09",
      "source_type": "agency summary of vendor survey"
+    },
+    {
+     "url": "https://www.getjobber.com/home-service-reports-2/february-2026/",
+     "summary": "Jobber Q1 2026 Home Service Economic Report: new bookings dipped about 5% in January, average invoice up about 8%; recovery Feb-Mar.",
+     "level": "search_snippet",
+     "checked": "2026-12-10",
+     "source_type": "software vendor data"
     }
    ],
    "date_verified": "2026-12-09",
@@ -1769,6 +1790,13 @@
      "level": "search_snippet",
      "checked": "2026-12-09",
      "source_type": "vendor"
+    },
+    {
+     "url": "https://www.getjobber.com/home-service-reports-2/february-2026/",
+     "summary": "Jobber Q1 2026: January new bookings down ~5%, invoices up ~8% (bigger jobs, fewer of them).",
+     "level": "search_snippet",
+     "checked": "2026-12-10",
+     "source_type": "software vendor data"
     }
    ],
    "date_verified": "2026-12-09",
@@ -2225,7 +2253,7 @@
     "purchase_intent": 4,
     "solvability": 5
    },
-   "status": "hypothesis",
+   "status": "partly-verified",
    "evidence": [
     {
      "url": "https://chiirp.com/glossary/maintenance-plan",
@@ -2254,6 +2282,13 @@
      "level": "search_snippet",
      "checked": "2026-12-09",
      "source_type": "vendor"
+    },
+    {
+     "url": "https://extrememaids.mediaroom.app/media-room/407818-",
+     "summary": "Cleaning company press release: January among the busiest months for residential cleaning, with deep cleans after holiday gatherings (company claim).",
+     "level": "search_snippet",
+     "checked": "2026-12-10",
+     "source_type": "company press release"
     }
    ],
    "date_verified": "2026-12-09",
@@ -2934,6 +2969,20 @@
      "level": "search_snippet",
      "checked": "2026-12-09",
      "source_type": "syndicated research"
+    },
+    {
+     "url": "https://www.servicetitan.com/blog/winter-readiness-playbook",
+     "summary": "ServiceTitan winter readiness playbook: severe-weather call volume spikes as holiday schedules cut field and office staff.",
+     "level": "search_snippet",
+     "checked": "2026-12-10",
+     "source_type": "software vendor"
+    },
+    {
+     "url": "https://www.answerforce.com/blog/call-answering-holiday-checklist-home-services/",
+     "summary": "Answering-service vendor holiday checklist: test your own line, check listed hours and phone routing before the holidays.",
+     "level": "search_snippet",
+     "checked": "2026-12-10",
+     "source_type": "vendor"
     }
    ],
    "date_verified": "2026-12-09",

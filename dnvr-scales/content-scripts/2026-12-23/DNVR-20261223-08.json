@@ -1,0 +1,140 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261223-08",
+ "date": "2026-12-23",
+ "slot": 8,
+ "funnel_stage": "BOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "21:00",
+ "publish_window": "before-bed",
+ "awareness_level": "solution-aware",
+ "segment": "home-services",
+ "delivery_style": "direct-to-camera",
+ "delivery_notes": "Quiet, late-evening tone. No pressure.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a US home service business (2-15 staff) who still answers the phone and does the estimates.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-agency-retainer-no-results",
+  "pain_point": "Paid a marketing company every month and can't point to booked jobs.",
+  "root_cause": "Agency paid regardless of results; reports clicks and impressions; nothing tracks calls to jobs.",
+  "financial_consequence": "Thousands a year with no measurable return.",
+  "operational_consequence": "Owner can't tell what's working.",
+  "personal_consequence": "Feels taken for a fool; distrusts every agency after.",
+  "seasonal_urgency": "Contracts auto-renew."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-agency-retainer-no-results",
+   "summary": "ContractorTalk thread 'tired of lead and seo fees': paid several lead/SEO companies a few hundred a month, got promises but no results. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.contractortalk.com/threads/tired-of-lead-and-seo-fees.248529/"
+  },
+  {
+   "pain_point_id": "PP-agency-retainer-no-results",
+   "summary": "PlumbingZone 'SEO companies': plumber described the calls as 'time wasters and tire kickers' and 'a huge waste of money'. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.plumbingzone.com/threads/seo-companies.18749/"
+  }
+ ],
+ "psychological_shift": "From 'marketing doesn't work' to 'I can't see what it's doing'.",
+ "format": "direct-response",
+ "title": "Spending on ads but can't say what came back?",
+ "hook": {
+  "spoken": "Spending on ads but can't say how many jobs they booked? Let's look together.",
+  "on_screen_text": "Can't say what your ads booked?",
+  "visual_hook": "You sit down, laptop open, calm."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Spending on ads but can't say how many jobs they booked? Let's look together."
+  },
+  {
+   "section": "loss",
+   "line": "If you can't say, you might be paying for clicks, wrong areas, or calls nobody answered. And you'll set next year's budget on a guess."
+  },
+  {
+   "section": "cause",
+   "line": "Most reports show impressions and clicks because they're easy to measure. Booked jobs are what matter."
+  },
+  {
+   "section": "urgency",
+   "line": "Budgets for the new year get set in the next few weeks."
+  },
+  {
+   "section": "action",
+   "line": "Book fifteen minutes at dnvrleads.com. Bring your last three months of spend. I'll show you what to check and what I'd change. No contract talk unless you ask."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Can't say what your ads booked?"
+  },
+  {
+   "section": "loss",
+   "text": "Clicks, wrong areas, missed calls"
+  },
+  {
+   "section": "cause",
+   "text": "Reports show clicks, not jobs"
+  },
+  {
+   "section": "action",
+   "text": "Book 15 min: dnvrleads.com"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone screen with missed calls (your own phone, no real names)"
+ ],
+ "recording_instructions": "Tripod at eye level, mid-shot, window light in front. Talk to one owner, not 'guys'. Natural pace.",
+ "editing_instructions": "direct-response template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "If you can't say how many jobs your ads booked, let's look. Book fifteen minutes at dnvrleads.com. No contract talk unless you ask.",
+ "hashtags": [
+  "#homeservices",
+  "#smallbusinessowner",
+  "#contractor",
+  "#smallbusiness"
+ ],
+ "cta": "Book 15 minutes at dnvrleads.com",
+ "end_card_text": "Book 15 min: dnvrleads.com",
+ "business_outcome": "Booked calls about ad spend; positions managed lead generation.",
+ "claims": [
+  {
+   "claim": "Owners report paying retainers without results",
+   "source": "ContractorTalk 'tired of lead and seo fees' (search snippet); RESEARCH_SOURCES seo_fees"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 13,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 10,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a us home service business: the paid a marketing company every month and can't point to booked jobs"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Booking link live on dnvrleads.com."
+}

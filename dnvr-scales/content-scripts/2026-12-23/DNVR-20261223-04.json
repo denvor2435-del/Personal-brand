@@ -1,0 +1,141 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261223-04",
+ "date": "2026-12-23",
+ "slot": 4,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "12:30",
+ "publish_window": "lunch",
+ "awareness_level": "problem-aware",
+ "segment": "hvac",
+ "delivery_style": "financial-calculation",
+ "delivery_notes": "Say 'one owner reported' clearly; it's their story, not a study.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential HVAC company (2-15 techs) in a cold-winter market.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-shared-marketplace-leads",
+  "pain_point": "Paying for leads that were sold to several competitors.",
+  "root_cause": "Marketplaces make more by selling one homeowner to multiple pros.",
+  "financial_consequence": "Low close rates and price wars; high-ticket installs against several bidders often lose money.",
+  "operational_consequence": "Racing to call first; quoting people who are shopping five companies.",
+  "personal_consequence": "Feels like paying to be in an auction.",
+  "seasonal_urgency": "Peak seasons raise competition for each lead."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-shared-marketplace-leads",
+   "summary": "Blog summarising contractor Reddit posts: one Texas HVAC owner reported about $3,400 on ~60 Angi leads, 7 jobs, and found the same leads went to four other HVAC companies; shared leads are the most common complaint.",
+   "level": "search_snippet",
+   "url": "https://www.bytesimple.io/blog/angi-leads-worth-it-reddit"
+  },
+  {
+   "pain_point_id": "PP-shared-marketplace-leads",
+   "summary": "Trustpilot reviews of Angi from contractors: fake or unresponsive leads, hard to get refunds, 'a waste of both time and money'.",
+   "level": "search_snippet",
+   "url": "https://ch.trustpilot.com/review/angi.com"
+  }
+ ],
+ "psychological_shift": "From 'leads are leads' to 'shared leads cost more than they look'.",
+ "format": "whiteboard",
+ "title": "Sixty leads, four competitors",
+ "hook": {
+  "spoken": "One HVAC owner paid for sixty leads. The same leads went to four competitors.",
+  "on_screen_text": "Same leads, four competitors",
+  "visual_hook": "You write '$3,400 ÷ 7 jobs' on the board."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "One HVAC owner paid for sixty leads. The same leads went to four competitors."
+  },
+  {
+   "section": "loss",
+   "line": "He reported spending about $3,400 on roughly sixty leads and getting seven jobs. That's nearly five hundred dollars a job, racing four other companies for every one."
+  },
+  {
+   "section": "cause",
+   "line": "Shared lead sites sell the same homeowner to several contractors. Whoever calls first wins, and the rest paid for nothing."
+  },
+  {
+   "section": "urgency",
+   "line": "Budgets for January get set this month. Before you renew, look at your real cost per job."
+  },
+  {
+   "section": "action",
+   "line": "So take last quarter's lead spend and divide it by jobs actually booked. If it's more than you'd pay for your own ads, it's time to test them."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Same leads, four competitors"
+  },
+  {
+   "section": "loss",
+   "text": "~$3,400 ÷ 7 jobs ≈ $486 a job"
+  },
+  {
+   "section": "cause",
+   "text": "Sold to several contractors"
+  },
+  {
+   "section": "action",
+   "text": "Spend ÷ booked jobs"
+  }
+ ],
+ "broll": [
+  "Close-up of the numbers being written",
+  "Calculator app on your iPad"
+ ],
+ "recording_instructions": "Write the numbers on A3 paper or a whiteboard as you say them (film over your shoulder). Face-cam for the problem and action lines.",
+ "editing_instructions": "whiteboard template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 41,
+ "caption": "Shared leads mean racing four companies for every job. Divide last quarter's lead spend by jobs booked before you renew.",
+ "hashtags": [
+  "#hvac",
+  "#hvaclife",
+  "#hvacbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Do the maths, then visit the profile",
+ "end_card_text": "Cost per booked job",
+ "business_outcome": "HVAC owners measuring cost per job; positions own-ads lead generation.",
+ "claims": [
+  {
+   "claim": "About $3,400 on ~60 leads, 7 jobs; same leads went to four other HVAC companies",
+   "source": "One owner's report summarised by a blog on contractor Reddit posts (bytesimple, search snippet); said as 'one owner reported'"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential hvac company: the paying for leads that were sold to several competitors"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Whiteboard or A3 paper and marker."
+}

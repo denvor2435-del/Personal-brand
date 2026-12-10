@@ -1,0 +1,146 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261221-04",
+ "date": "2026-12-21",
+ "slot": 4,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "12:30",
+ "publish_window": "lunch",
+ "awareness_level": "problem-aware",
+ "segment": "roofing",
+ "delivery_style": "financial-calculation",
+ "delivery_notes": "Write the numbers as you say them.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential roofing company (crew of 3-15) relying on calls and inspections.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-feast-or-famine",
+  "pain_point": "Busy months then dead months.",
+  "root_cause": "Marketing stops when the owner is busy, so the pipeline empties for the following month.",
+  "financial_consequence": "Uneven cash flow; payroll pressure in slow months.",
+  "operational_consequence": "Over-hiring then laying off; burnout in peaks.",
+  "personal_consequence": "Constant stress about the next month.",
+  "seasonal_urgency": "Seasonality is the top cited growth limit for service pros (secondhand Jobber figure)."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-feast-or-famine",
+   "summary": "Secondhand summary of Jobber research: 34% of service pros cite weather/seasonality as a top growth limit, 28% rising competition, 20% margin pressure.",
+   "level": "search_snippet",
+   "url": "https://hookagency.com/blog/home-service-company-challenges-faq/"
+  },
+  {
+   "pain_point_id": "PP-feast-or-famine",
+   "summary": "Field-service guide: the gap between lowest monthly cash and payroll/fixed costs is the reserve needed; recurring service agreements smooth it; frozen-pipe callouts rise in January.",
+   "level": "search_snippet",
+   "url": "https://fieldmotion.com/blog/seasonal-cash-flow-field-service/"
+  }
+ ],
+ "psychological_shift": "From 'January ads are wasted' to 'January ads feed spring'.",
+ "format": "whiteboard",
+ "title": "The real cost of switching ads off in January",
+ "hook": {
+  "spoken": "Switching your roofing ads off in January might be the most expensive saving you make.",
+  "on_screen_text": "Pausing ads can cost more than it saves",
+  "visual_hook": "You write '-$1,500' on the board, then '-$12,000' underneath it."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Switching your roofing ads off in January might be the most expensive saving you make."
+  },
+  {
+   "section": "loss",
+   "line": "Say you save fifteen hundred dollars by pausing ads for a month. Say that month would have brought one replacement worth twelve thousand to you. You didn't save fifteen hundred. You lost ten and a half."
+  },
+  {
+   "section": "cause",
+   "line": "Roofing software company JobNimbus says spring promotions should be planned in January. People start shopping before the weather turns."
+  },
+  {
+   "section": "urgency",
+   "line": "Winter leaks and ice dams are bringing calls now, and spring replacements get researched in the new year."
+  },
+  {
+   "section": "action",
+   "line": "So don't go to zero. Drop to a budget you can hold, keep the tracking on, and judge it by booked inspections, not clicks."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Pausing ads can cost more than it saves"
+  },
+  {
+   "section": "loss",
+   "text": "Example: save $1,500, miss a $12,000 job"
+  },
+  {
+   "section": "cause",
+   "text": "Spring gets planned in January"
+  },
+  {
+   "section": "action",
+   "text": "Cut, don't kill. Judge by inspections."
+  }
+ ],
+ "broll": [
+  "Close-up of the numbers being written",
+  "Calculator app on your iPad"
+ ],
+ "recording_instructions": "Write the numbers on A3 paper or a whiteboard as you say them (film over your shoulder). Face-cam for the problem and action lines.",
+ "editing_instructions": "whiteboard template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 43,
+ "caption": "Pausing ads in January feels like saving money. Do the maths first. Cut, don't kill, and judge it by booked inspections.",
+ "hashtags": [
+  "#roofing",
+  "#roofer",
+  "#roofingcontractor",
+  "#smallbusiness"
+ ],
+ "cta": "Do the maths, then visit the profile",
+ "end_card_text": "Cut, don't kill",
+ "business_outcome": "Roofers keeping a January budget; positions managed lead generation.",
+ "claims": [
+  {
+   "claim": "Save $1,500 of ads, miss one $12,000 replacement",
+   "source": "Hypothetical example, said with 'say' on camera; 'Example' on screen",
+   "hypothetical": true
+  },
+  {
+   "claim": "Plan spring promotions in January",
+   "source": "JobNimbus roofing marketing timing (search snippet)"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential roofing company: the busy months then dead months"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Whiteboard or A3 paper and marker."
+}

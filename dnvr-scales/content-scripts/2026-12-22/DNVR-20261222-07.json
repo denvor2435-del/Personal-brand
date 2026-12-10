@@ -1,0 +1,143 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261222-07",
+ "date": "2026-12-22",
+ "slot": 7,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-19",
+ "publish_time_et": "19:00",
+ "publish_window": "evening",
+ "awareness_level": "problem-aware",
+ "segment": "plumbing",
+ "delivery_style": "myth-vs-reality",
+ "delivery_notes": "Tear the card on 'reality'.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential plumbing company (1-10 plumbers) that takes emergency calls.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-idle-techs-shoulder-season",
+  "pain_point": "Techs on the clock with nothing booked in shoulder season.",
+  "root_cause": "No maintenance agreements or reactivation to fill quiet weeks.",
+  "financial_consequence": "Paying wages on idle time.",
+  "operational_consequence": "Busywork; morale drops.",
+  "personal_consequence": "Pressure to cut hours or lay off.",
+  "seasonal_urgency": "Shoulder months between heating and cooling."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-idle-techs-shoulder-season",
+   "summary": "Vendor: best maintenance-plan leads are existing customers; SMS to past customers converts better than cold outreach; call every member 30 days before expiry.",
+   "level": "search_snippet",
+   "url": "https://chiirp.com/glossary/maintenance-plan"
+  },
+  {
+   "pain_point_id": "PP-idle-techs-shoulder-season",
+   "summary": "Housecall Pro: maintenance customers likely call you first for service and replacement.",
+   "level": "search_snippet",
+   "url": "https://www.housecallpro.com/resources/marketing/value-of-hvac-maintenance-contracts/"
+  }
+ ],
+ "psychological_shift": "From 'January's a write-off' to 'January's jobs are bigger'.",
+ "format": "talking-head",
+ "title": "January isn't dead",
+ "hook": {
+  "spoken": "Myth: January's dead, so cut marketing and wait for spring. Here's the reality.",
+  "on_screen_text": "Myth: January is dead",
+  "visual_hook": "You hold up a card 'JANUARY = DEAD', then tear it in half."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Myth: January's dead, so cut marketing and wait for spring. Here's the reality."
+  },
+  {
+   "section": "loss",
+   "line": "Reality: Jobber's data showed new bookings dipped last January, but the average invoice went up about 8%. The work that comes in is bigger. If you're invisible, someone else gets it."
+  },
+  {
+   "section": "cause",
+   "line": "Owners cut marketing in quiet months because cash is tight. Then their plumbers sit idle on wages."
+  },
+  {
+   "section": "urgency",
+   "line": "Frozen-pipe callouts rise in January. Those are urgent, high-value calls."
+  },
+  {
+   "section": "action",
+   "line": "So tonight, decide your January marketing budget before the slowdown decides it for you."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Myth: January is dead"
+  },
+  {
+   "section": "loss",
+   "text": "Fewer bookings, bigger invoices (~8%, Jobber)"
+  },
+  {
+   "section": "cause",
+   "text": "Cut marketing, idle plumbers"
+  },
+  {
+   "section": "action",
+   "text": "Set your January budget tonight"
+  }
+ ],
+ "broll": [
+  "Text card 'MYTH' / 'REALITY'"
+ ],
+ "recording_instructions": "Tripod, mid-shot. Step to your left for 'myth', to your right for 'reality' (or hold up two cards). Keep it punchy.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 33,
+ "caption": "January isn't dead. It's quieter, with bigger jobs. Set your marketing budget before the slowdown sets it for you.",
+ "hashtags": [
+  "#plumbing",
+  "#plumber",
+  "#plumbingbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and decide tonight",
+ "end_card_text": "Decide before January does",
+ "business_outcome": "Plumbers keeping January marketing; positions lead generation.",
+ "claims": [
+  {
+   "claim": "January 2026: new bookings dipped, average invoice up about 8%",
+   "source": "Jobber Q1 2026 Home Service Economic Report (search snippet): https://www.getjobber.com/home-service-reports-2/february-2026/"
+  },
+  {
+   "claim": "Frozen-pipe callouts rise in January",
+   "source": "Field-service guide on seasonal cash flow (fieldmotion, search snippet)"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential plumbing company: the techs on the clock with nothing booked in shoulder season"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

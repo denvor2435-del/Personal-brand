@@ -151,3 +151,11 @@ All search-snippet level unless stated; pages not read in full (the network poli
 - [Cleanfax carpet and floor survey](https://cleanfax.com/2025-carpet-floor-survey/): retention rated most important (~89%, 2019 figure via snippet).
 - [ZenMaid: keep cleaning clients for life](https://www.zenmaid.com/magazine/keep-cleaning-business-clients-for-life/): 2–5% monthly churn typical.
 - [Swept: state of the janitorial business](https://learn.sweptworks.com/state-of-janitorial-business): ~71% of owners short on time.
+
+## Added 2026-12-10 (week of 21 Dec: holiday week, January)
+Search-snippet level.
+- [Jobber Q1 2026 Home Service Economic Report](https://www.getjobber.com/home-service-reports-2/february-2026/): January new bookings dipped ~5%; average invoice up ~8%.
+- [Money Talks News on State Farm frozen-pipe claims](https://www.moneytalksnews.com/a-burst-pipe-averages-a-claim-fall-chores-stop-it/): average frozen-pipe claim ~$30,000 (2024 to mid-2025).
+- [ServiceTitan winter readiness playbook](https://www.servicetitan.com/blog/winter-readiness-playbook): storm call spikes hit when holiday schedules cut staff.
+- [AnswerForce holiday call-answering checklist](https://www.answerforce.com/blog/call-answering-holiday-checklist-home-services/): test your own line, check listed hours.
+- [Extreme Maids press release](https://extrememaids.mediaroom.app/media-room/407818-): January busy for deep cleans after holidays (company claim).

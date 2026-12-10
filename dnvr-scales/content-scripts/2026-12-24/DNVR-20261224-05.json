@@ -1,0 +1,146 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261224-05",
+ "date": "2026-12-24",
+ "slot": 5,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-20",
+ "publish_time_et": "15:00",
+ "publish_window": "afternoon",
+ "awareness_level": "problem-aware",
+ "segment": "electrical",
+ "delivery_style": "financial-calculation",
+ "delivery_notes": "Write the sum while talking.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential electrical contracting business (1-10 electricians).",
+ "service": "quote-follow-up",
+ "pain": {
+  "pain_point_id": "PP-estimate-drive-time-wasted",
+  "pain_point": "Driving out to estimates for people who were never going to buy.",
+  "root_cause": "No pre-qualification by phone or online before the visit.",
+  "financial_consequence": "Unpaid hours and fuel every week.",
+  "operational_consequence": "Evenings and weekends lost to estimates.",
+  "personal_consequence": "Exhausted; time away from family.",
+  "seasonal_urgency": "Spring estimate season is the busiest."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-estimate-drive-time-wasted",
+   "summary": "ContractorTalk: contractors charge a small, credited estimate fee or pre-qualify by phone to screen out tyre-kickers. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.contractortalk.com/threads/charging-for-estimates.74657/"
+  },
+  {
+   "pain_point_id": "PP-estimate-drive-time-wasted",
+   "summary": "LawnSite 'Price shoppers= annoying': stating a minimum price on the first call makes price shoppers decide quickly. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.lawnsite.com/threads/price-shoppers-annoying.39136/"
+  }
+ ],
+ "psychological_shift": "From 'every estimate is a chance' to 'some estimates are a cost'.",
+ "format": "whiteboard",
+ "title": "A ten-minute call saves a wasted estimate",
+ "hook": {
+  "spoken": "Electricians: a ten-minute phone call can save you a two-hour wasted estimate.",
+  "on_screen_text": "A 10-minute call saves a 2-hour trip",
+  "visual_hook": "You write '4 × 2 hrs = 8 hrs' on the board."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Electricians: a ten-minute phone call can save you a two-hour wasted estimate."
+  },
+  {
+   "section": "loss",
+   "line": "Say you drive out to four estimates a week that were never going to go ahead. Two hours each. That's eight hours, a full working day, gone every week."
+  },
+  {
+   "section": "cause",
+   "line": "There's no screening before the visit. No rough price, no budget check, no 'is this the right job for us'."
+  },
+  {
+   "section": "urgency",
+   "line": "January is quieter. It's the time to fix how estimates work before spring gets busy."
+  },
+  {
+   "section": "action",
+   "line": "So before booking any estimate, ask three things on the phone: what's the job, when do you want it done, and does this rough price range work for you?"
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "A 10-minute call saves a 2-hour trip"
+  },
+  {
+   "section": "loss",
+   "text": "Example: 4 × 2 hrs = a lost day a week"
+  },
+  {
+   "section": "cause",
+   "text": "No screening before the visit"
+  },
+  {
+   "section": "action",
+   "text": "Job · timing · price range"
+  }
+ ],
+ "broll": [
+  "Close-up of the numbers being written",
+  "Calculator app on your iPad"
+ ],
+ "recording_instructions": "Write the numbers on A3 paper or a whiteboard as you say them (film over your shoulder). Face-cam for the problem and action lines.",
+ "editing_instructions": "whiteboard template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 40,
+ "caption": "Screen on the phone before you drive. Three questions save a day a week.",
+ "hashtags": [
+  "#electrician",
+  "#electricalcontractor",
+  "#electrical",
+  "#smallbusiness"
+ ],
+ "cta": "Save this, then check the profile",
+ "end_card_text": "Screen before you drive",
+ "business_outcome": "Electricians screening estimates; positions quote process automation.",
+ "claims": [
+  {
+   "claim": "Four wasted estimates a week at two hours each",
+   "source": "Hypothetical, said with 'say'; 'Example' on screen",
+   "hypothetical": true
+  },
+  {
+   "claim": "Contractors pre-qualify by phone or charge credited estimate fees to screen out tyre-kickers",
+   "source": "ContractorTalk 'charging for estimates' (search snippet)"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 12,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential electrical contracting business: the driving out to estimates for people who were never going to buy"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Whiteboard or A3 paper and marker."
+}

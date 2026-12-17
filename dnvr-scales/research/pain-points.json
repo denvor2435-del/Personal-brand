@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-17",
  "pain_points": [
   {
    "id": "PP-missed-calls-plowing",
@@ -1017,6 +1017,13 @@
      "level": "search_snippet",
      "checked": "2026-12-09",
      "source_type": "owner forum"
+    },
+    {
+     "url": "https://www.finmkt.io/blog-posts/the-2026-contractor-scorecard-12-metrics-to-track-weekly-and-benchmarks-to-aim-for",
+     "summary": "Contractor scorecard guide: call volume, booking rate, close rate, average ticket, cost per lead and missed calls as core numbers.",
+     "level": "search_snippet",
+     "checked": "2026-12-17",
+     "source_type": "vendor blog"
     }
    ],
    "date_verified": "2026-12-09",
@@ -1532,6 +1539,13 @@
      "level": "search_snippet",
      "checked": "2026-12-09",
      "source_type": "vendor"
+    },
+    {
+     "url": "https://www.finmkt.io/blog-posts/the-2026-contractor-scorecard-12-metrics-to-track-weekly-and-benchmarks-to-aim-for",
+     "summary": "Contractor scorecard guide: call volume, booking rate, close rate, average ticket, cost per lead and missed calls as core numbers.",
+     "level": "search_snippet",
+     "checked": "2026-12-17",
+     "source_type": "vendor blog"
     }
    ],
    "date_verified": "2026-12-09",
@@ -2126,13 +2140,20 @@
     "purchase_intent": 3,
     "solvability": 4
    },
-   "status": "hypothesis",
+   "status": "partly-verified",
    "evidence": [
     {
      "summary": "No external evidence yet. Hypothesis from the pattern in related evidence; test on calls.",
      "level": "unverified",
      "checked": "2026-12-09",
      "source": "hypothesis"
+    },
+    {
+     "url": "https://www.simprogroup.com/blog/estimate-close-rate",
+     "summary": "Simpro: estimate close rate = estimates accepted ÷ estimates issued (count) or accepted $ ÷ issued $ (value).",
+     "level": "search_snippet",
+     "checked": "2026-12-17",
+     "source_type": "software vendor"
     }
    ],
    "date_verified": "2026-12-09",
@@ -2477,6 +2498,13 @@
      "level": "search_snippet",
      "checked": "2026-12-09",
      "source_type": "software vendor survey"
+    },
+    {
+     "url": "https://www.cpapracticeadvisor.com/2026/04/28/84-of-smb-owners-are-happy-and-advancing-with-ai-resilience-and-autonomy/182363/",
+     "summary": "2026 Small Business Happiness Report (610 US owners, via search summary): poor work/life balance (40%) ranked second among what owners dislike most, behind income uncertainty (41%).",
+     "level": "search_snippet",
+     "checked": "2026-12-17",
+     "source_type": "survey coverage"
     }
    ],
    "date_verified": "2026-12-09",
@@ -2615,6 +2643,13 @@
      "level": "search_snippet",
      "checked": "2026-12-09",
      "source_type": "vendor"
+    },
+    {
+     "url": "https://www.bluevine.com/blog/business-owner-success-survey-2026",
+     "summary": "Bluevine 2026 business owner survey: only 30% finished the year with profitability above expectations, down from 57% at end of 2024.",
+     "level": "search_snippet",
+     "checked": "2026-12-17",
+     "source_type": "fintech vendor survey"
     }
    ],
    "date_verified": "2026-12-09",
@@ -3190,6 +3225,59 @@
    },
    "content_angles": [
     "Are you coming today? calls"
+   ],
+   "status": "partly-verified"
+  },
+  {
+   "id": "PP-wrong-hours-online",
+   "service": "website-funnel",
+   "pain_point": "Holiday and opening hours online are wrong or missing, so customers turn up to a closed shop or assume you're shut.",
+   "root_cause": "Hours set once on Google and the website, never updated for holidays.",
+   "financial_consequence": "Customers who hit a closed door or a 'hours may differ' warning go elsewhere, often for good.",
+   "operational_consequence": "Angry calls, wasted trips, bad reviews.",
+   "personal_consequence": "Embarrassment; reviews about being 'closed when Google said open'.",
+   "competitive_consequence": "Shops with accurate hours get the holiday-week customers.",
+   "seasonal_urgency": "Holiday weeks (Christmas to New Year).",
+   "if_ignored_one_week": "Holiday-week customers turned away.",
+   "if_ignored_winter": "Bad reviews linger.",
+   "cost_of_inaction": "One week: Holiday-week customers turned away. Whole season: Bad reviews linger.",
+   "owner_language": [
+    "Google says we're open",
+    "hours are wrong"
+   ],
+   "evidence": [
+    {
+     "url": "https://support.google.com/business/answer/6303076?hl=en",
+     "summary": "Google Business Profile help: set special hours for holidays, and confirm them even when they match regular hours.",
+     "level": "search_snippet",
+     "checked": "2026-12-17",
+     "source_type": "official help page"
+    },
+    {
+     "url": "https://www.yext.com/blog/new-listings-findings-underscore-the-importance-of-setting-holiday-hours",
+     "summary": "Yext survey: 73% of consumers won't give a business a second chance after arriving at a closed storefront; 52% less confident when Google warns hours may differ (vendor survey).",
+     "level": "search_snippet",
+     "checked": "2026-12-17",
+     "source_type": "vendor survey"
+    }
+   ],
+   "date_verified": "2026-12-17",
+   "validated_on_calls": false,
+   "segments": [
+    "auto-services",
+    "home-services"
+   ],
+   "awareness_level": "unaware",
+   "purchase_likelihood": "medium",
+   "scores": {
+    "severity": 3,
+    "frequency": 3,
+    "urgency": 4,
+    "purchase_intent": 2,
+    "solvability": 5
+   },
+   "content_angles": [
+    "Google says you're open on New Year's Day. Are you?"
    ],
    "status": "partly-verified"
   }

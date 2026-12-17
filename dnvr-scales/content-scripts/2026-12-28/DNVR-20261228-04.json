@@ -1,0 +1,142 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261228-04",
+ "date": "2026-12-28",
+ "slot": 4,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-26",
+ "publish_time_et": "12:30",
+ "publish_window": "lunch",
+ "awareness_level": "problem-aware",
+ "segment": "hvac",
+ "delivery_style": "financial-calculation",
+ "delivery_notes": "Write the sums as you say them.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential HVAC company (2-15 techs) in a cold-winter market.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-no-call-tracking",
+  "pain_point": "Don't know which marketing actually makes the phone ring.",
+  "root_cause": "No call tracking or source tagging; 'how did you hear about us' is guesswork.",
+  "financial_consequence": "Money keeps going to channels that don't work.",
+  "operational_consequence": "Decisions made on gut feel.",
+  "personal_consequence": "Distrust of all marketing.",
+  "seasonal_urgency": "Before the next season's budget is set."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-no-call-tracking",
+   "summary": "ContractorTalk: a contractor reported an SEO service sending fake bot clicks; advice to track results with third-party software. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.contractortalk.com/threads/signs-your-seo-company-is-cheating.433105/"
+  },
+  {
+   "pain_point_id": "PP-no-call-tracking",
+   "summary": "Contractor scorecard guide: call volume, booking rate, close rate, average ticket, cost per lead and missed calls as core numbers.",
+   "level": "search_snippet",
+   "url": "https://www.finmkt.io/blog-posts/the-2026-contractor-scorecard-12-metrics-to-track-weekly-and-benchmarks-to-aim-for"
+  }
+ ],
+ "psychological_shift": "From 'marketing costs X' to 'each channel costs X per job'.",
+ "format": "whiteboard",
+ "title": "Cost per job by channel",
+ "hook": {
+  "spoken": "Your cheapest marketing channel might be the one you're about to cut.",
+  "on_screen_text": "The cheapest channel might be the one you cut",
+  "visual_hook": "You draw two columns on the board: 'GOOGLE' and 'FACEBOOK'."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Your cheapest marketing channel might be the one you're about to cut."
+  },
+  {
+   "section": "loss",
+   "line": "Say Google brought thirty jobs for three thousand dollars. That's a hundred a job. Say Facebook brought five jobs for two thousand. That's four hundred a job. Without tracking, both just feel like 'marketing'."
+  },
+  {
+   "section": "cause",
+   "line": "When every call goes to one number, you can't tell which channel booked which job. So you cut by feel."
+  },
+  {
+   "section": "urgency",
+   "line": "This week is when you set January's budget. Cut the wrong one, and you'll feel it by February."
+  },
+  {
+   "section": "action",
+   "line": "So before you change anything, split your spend by channel and divide by booked jobs. Then cut the expensive one, not the quiet one."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "The cheapest channel might be the one you cut"
+  },
+  {
+   "section": "loss",
+   "text": "Example: $100 a job vs $400 a job"
+  },
+  {
+   "section": "cause",
+   "text": "One number = no idea what works"
+  },
+  {
+   "section": "action",
+   "text": "Spend ÷ booked jobs, by channel"
+  }
+ ],
+ "broll": [
+  "Close-up of the numbers being written",
+  "Calculator app on your iPad"
+ ],
+ "recording_instructions": "Write the numbers on A3 paper or a whiteboard as you say them (film over your shoulder). Face-cam for the problem and action lines.",
+ "editing_instructions": "whiteboard template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 42,
+ "caption": "Don't cut marketing by feel. Work out cost per booked job for each channel, then cut the expensive one.",
+ "hashtags": [
+  "#hvac",
+  "#hvaclife",
+  "#hvacbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Do the maths, then visit the profile",
+ "end_card_text": "Cost per job, by channel",
+ "business_outcome": "HVAC owners measuring channels; positions lead generation with tracking.",
+ "claims": [
+  {
+   "claim": "Google 30 jobs for $3,000; Facebook 5 jobs for $2,000",
+   "source": "Hypothetical example, said with 'say'; 'Example' on screen",
+   "hypothetical": true
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential hvac company: the don't know which marketing actually makes the phone ring"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Whiteboard or A3 paper and marker."
+}

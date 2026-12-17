@@ -1,0 +1,140 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261229-05",
+ "date": "2026-12-29",
+ "slot": 5,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-26",
+ "publish_time_et": "15:00",
+ "publish_window": "afternoon",
+ "awareness_level": "problem-aware",
+ "segment": "cleaning",
+ "delivery_style": "walk-and-talk",
+ "delivery_notes": "Casual walk.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential cleaning company (2-15 cleaners) with recurring clients.",
+ "service": "quote-follow-up",
+ "pain": {
+  "pain_point_id": "PP-quotes-no-follow-up",
+  "pain_point": "Quotes sent, never followed up; prospects hire whoever followed up first.",
+  "root_cause": "Quoting happens between storms; follow-up depends on the owner remembering.",
+  "financial_consequence": "Time spent estimating is wasted; the job goes elsewhere.",
+  "operational_consequence": "Conversations buried in texts; no pipeline view.",
+  "personal_consequence": "Midnight 'I forgot to text them back' moments.",
+  "seasonal_urgency": "An open quote loses value fast once they hire someone else."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-quotes-no-follow-up",
+   "summary": "Contractor sales guide (roofing/exterior, adjacent): customers often get several quotes at once; consistent follow-up matters.",
+   "level": "search_snippet",
+   "url": "https://www.jobnimbus.com/blog/overcoming-the-top-sales-follow-up-mistakes-contractors-make"
+  },
+  {
+   "pain_point_id": "PP-quotes-no-follow-up",
+   "summary": "SIMA (search summary): follow up persistently, tailored to reliability concerns.",
+   "level": "search_snippet",
+   "url": "https://resources.sima.org/snow-and-ice-resource-center/outbound-sales-for-snow-removal-companies"
+  }
+ ],
+ "psychological_shift": "From 'they didn't book' to 'they didn't book yet'.",
+ "format": "talking-head",
+ "title": "The holiday deep clean quotes that never booked",
+ "hook": {
+  "spoken": "Holiday deep clean quotes that never booked? They still want the clean.",
+  "on_screen_text": "Unbooked holiday quotes",
+  "visual_hook": "Walking past houses with Christmas lights still up."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Holiday deep clean quotes that never booked? They still want the clean."
+  },
+  {
+   "section": "loss",
+   "line": "They asked before Christmas, got busy, and forgot. In January, they'll book whoever messages them first."
+  },
+  {
+   "section": "cause",
+   "line": "Most cleaning owners send the quote and wait. When it goes quiet, they assume it's a no."
+  },
+  {
+   "section": "urgency",
+   "line": "The first weeks of January are when people book their post-holiday reset."
+  },
+  {
+   "section": "action",
+   "line": "So this week, text every December quote that didn't book: 'Still want that deep clean? I can do the first week of January.'"
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Unbooked holiday quotes"
+  },
+  {
+   "section": "loss",
+   "text": "Busy, not 'no'"
+  },
+  {
+   "section": "cause",
+   "text": "Quiet ≠ no"
+  },
+  {
+   "section": "action",
+   "text": "Text every unbooked December quote"
+  }
+ ],
+ "broll": [
+  "Wide shot of you walking",
+  "Close-up of typing a text on your phone"
+ ],
+ "recording_instructions": "Walk outside in daylight, phone hand-held at arm's length or on a gimbal, wide lens, clip mic on. Keep walking through the cuts.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 31,
+ "caption": "A quote that went quiet over Christmas isn't a no. Text every unbooked December quote this week.",
+ "hashtags": [
+  "#cleaningbusiness",
+  "#housecleaning",
+  "#cleaningcompany",
+  "#smallbusiness"
+ ],
+ "cta": "Send the texts, then check the profile",
+ "end_card_text": "Quiet isn't no",
+ "business_outcome": "Cleaning owners following up quotes; positions quote follow-up automation.",
+ "claims": [
+  {
+   "claim": "January busy for deep cleans after the holidays",
+   "source": "Cleaning company press release (Extreme Maids), company claim, search snippet"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential cleaning company: the quotes sent, never followed up; prospects hire whoever followed up first"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

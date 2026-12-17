@@ -1,0 +1,128 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261229-01",
+ "date": "2026-12-29",
+ "slot": 1,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-26",
+ "publish_time_et": "07:00",
+ "publish_window": "morning",
+ "awareness_level": "unaware",
+ "segment": "plumbing",
+ "delivery_style": "direct-to-camera",
+ "delivery_notes": "Warm, morning tone.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential plumbing company (1-10 plumbers) that takes emergency calls.",
+ "service": "customer-reactivation",
+ "pain": {
+  "pain_point_id": "PP-one-and-done-no-ask",
+  "pain_point": "Jobs end without asking for a review, referral or next booking.",
+  "root_cause": "No post-job follow-up.",
+  "financial_consequence": "Lost referrals and reviews.",
+  "operational_consequence": "Growth depends on luck.",
+  "personal_consequence": "Unaware.",
+  "seasonal_urgency": "Busy seasons produce the most jobs."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-one-and-done-no-ask",
+   "summary": "Summary of BrightLocal 2026 survey: 74% only care about reviews from the last three months; 47% won't use a business with fewer than 20 reviews; replies expected.",
+   "level": "search_snippet",
+   "url": "https://www.pinmeto.com/news/brightlocal-local-consumer-review-survey-2026/"
+  }
+ ],
+ "psychological_shift": "From 'job done' to 'relationship started'.",
+ "format": "talking-head",
+ "title": "Everyone you saved this month",
+ "hook": {
+  "spoken": "Everyone whose frozen pipe you fixed this month should hear from you again in January.",
+  "on_screen_text": "Everyone you saved this month",
+  "visual_hook": "You scroll a blurred list of December jobs on your iPad."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Everyone whose frozen pipe you fixed this month should hear from you again in January."
+  },
+  {
+   "section": "loss",
+   "line": "Right now they think you're brilliant. In six months, they won't remember your name, and they'll Google again next time."
+  },
+  {
+   "section": "cause",
+   "line": "The job ends at the invoice. Nobody asks for a review, and nobody offers to check the rest of the pipes before the next freeze."
+  },
+  {
+   "section": "urgency",
+   "line": "That gratitude fades fast. The first weeks of January are when they still remember you."
+  },
+  {
+   "section": "action",
+   "line": "So this morning, text every emergency customer from December: thank them, ask for a review, and offer a quick check before the next cold snap."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Everyone you saved this month"
+  },
+  {
+   "section": "loss",
+   "text": "Brilliant now, forgotten in 6 months"
+  },
+  {
+   "section": "cause",
+   "text": "The job ends at the invoice"
+  },
+  {
+   "section": "action",
+   "text": "Thank · review · offer a check"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone screen with missed calls (your own phone, no real names)"
+ ],
+ "recording_instructions": "Tripod at eye level, mid-shot, window light in front. Talk to one owner, not 'guys'. Natural pace.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 38,
+ "caption": "The customers you rescued this month are the easiest reviews and repeat jobs you'll get. Text them in January while they remember you.",
+ "hashtags": [
+  "#plumbing",
+  "#plumber",
+  "#plumbingbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and text them this week",
+ "end_card_text": "Ask while they remember you",
+ "business_outcome": "Plumbers following up December jobs; positions retention and reviews.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 6,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential plumbing company: the jobs end without asking for a review, referral or next booking"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

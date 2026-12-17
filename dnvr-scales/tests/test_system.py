@@ -255,7 +255,7 @@ class T05EndToEnd(unittest.TestCase):
         self.assertTrue(out.exists())
 
         publishing.approve_video(vid)
-        ids = publishing.build_queue(start=D)
+        ids = publishing.build_queue()  # from today: a fixed past date leaves no future slots
         self.assertEqual(ids, [vid])
         q = json.loads((TMP / "calendar" / "publishing-queue.json").read_text())
         self.assertEqual(q["items"][0]["video_id"], vid)

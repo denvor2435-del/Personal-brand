@@ -1,0 +1,135 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261231-06",
+ "date": "2026-12-31",
+ "slot": 6,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-27",
+ "publish_time_et": "17:00",
+ "publish_window": "afternoon",
+ "awareness_level": "problem-aware",
+ "segment": "garage-floor-coating",
+ "delivery_style": "screen-recording",
+ "delivery_notes": "Calm walk-through.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a garage floor coating / epoxy company doing in-home estimates.",
+ "service": "website-funnel",
+ "pain": {
+  "pain_point_id": "PP-no-quote-path-website",
+  "pain_point": "Website can't take a quote request; visitors who won't call just leave.",
+  "root_cause": "Sites built as a business card (number + photos), not for capturing requests out of hours.",
+  "financial_consequence": "Invisible lost enquiries: the owner never knows they visited.",
+  "operational_consequence": "All enquiries forced onto the phone the owner can't answer.",
+  "personal_consequence": "Business looks less professional than it is.",
+  "seasonal_urgency": "Snow searches happen when snow is on the ground: now."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-no-quote-path-website",
+   "summary": "Audit advice: a visible customer-path gap is harder for an owner to dismiss than design taste.",
+   "level": "search_snippet",
+   "url": "https://ecommerceparadise.com/how-to-turn-a-local-business-website-audit-into-a-sales-conversation/"
+  },
+  {
+   "pain_point_id": "PP-no-quote-path-website",
+   "summary": "Vendor: storm searches happen on phones.",
+   "level": "search_snippet",
+   "url": "https://99calls.com/learn/snow-removal-google-ads"
+  }
+ ],
+ "psychological_shift": "From 'my gallery does the work' to 'my gallery needs a next step'.",
+ "format": "screen-tutorial",
+ "title": "An epoxy site that turns lookers into quotes",
+ "hook": {
+  "spoken": "Epoxy owners: your before-and-after photos get looks. Here's how to turn looks into quote requests.",
+  "on_screen_text": "Turn looks into quote requests",
+  "visual_hook": "Screen recording of a demo page: gallery, then a short quote form underneath."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Epoxy owners: your before-and-after photos get looks. Here's how to turn looks into quote requests."
+  },
+  {
+   "section": "loss",
+   "line": "Right now, people scroll your gallery, love it, and leave, because there's nothing to do next except call."
+  },
+  {
+   "section": "cause",
+   "line": "The photos are the best thing on most epoxy sites. But they sit on their own page with no next step."
+  },
+  {
+   "section": "urgency",
+   "line": "New Year is when people plan garage projects. They're browsing now."
+  },
+  {
+   "section": "action",
+   "line": "This is a demo I built: gallery, then a form underneath asking garage size, colour and timing, with a 'get my quote' button. Copy the layout this week."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Turn looks into quote requests"
+  },
+  {
+   "section": "loss",
+   "text": "Scroll, love it, leave"
+  },
+  {
+   "section": "cause",
+   "text": "Great photos, no next step"
+  },
+  {
+   "section": "action",
+   "text": "Gallery → short form → 'get my quote'"
+  }
+ ],
+ "broll": [
+  "Zoom on the key parts of the screen recording"
+ ],
+ "recording_instructions": "Screen-record the iPad (mic on) while you talk through it. Separate face-cam clip for the hook and action.",
+ "editing_instructions": "screen-tutorial template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 36,
+ "caption": "Your photos sell. Put a short quote form right under them. This is a demo I built to show the layout.",
+ "hashtags": [
+  "#epoxyfloors",
+  "#garagefloor",
+  "#epoxybusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Copy the layout, then visit the profile",
+ "end_card_text": "Photos → form → quote",
+ "business_outcome": "Epoxy owners adding quote forms; positions websites and funnels.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a garage floor coating / epoxy company doing in-home estimates.: the website can't take a quote request; visitors who won't call just leave"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "A demo epoxy page with your own or licensed photos (no client photos without consent), labelled demo."
+}

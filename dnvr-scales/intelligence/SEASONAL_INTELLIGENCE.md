@@ -49,3 +49,8 @@
 - State Farm: average frozen-pipe claim ~$30,000 [source: snippet]: homeowners won't wait for callbacks.
 - Holiday staffing gaps + cold snaps = calls stacking up while offices are closed (ServiceTitan).
 - Christmas Day posts: expect lower reach [hypothesis]; keep them short, relevant (who's answering today?) and test.
+
+## Added 2026-12-17: the week between Christmas and New Year
+- Quiet for many offices, not for pipes, furnaces and roofs. Honest angle: this is the one week owners have time to count their numbers and fix systems before January.
+- Year-end numbers: booking rate, close rate, cost per booked job (contractor scorecards). Bluevine: only 30% of owners ended the year more profitable than expected [source: snippet].
+- New Year's Day: shops (auto especially) need correct Google special hours (Google help; Yext vendor survey).

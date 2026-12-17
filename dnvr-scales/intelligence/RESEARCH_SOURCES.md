@@ -159,3 +159,12 @@ Search-snippet level.
 - [ServiceTitan winter readiness playbook](https://www.servicetitan.com/blog/winter-readiness-playbook): storm call spikes hit when holiday schedules cut staff.
 - [AnswerForce holiday call-answering checklist](https://www.answerforce.com/blog/call-answering-holiday-checklist-home-services/): test your own line, check listed hours.
 - [Extreme Maids press release](https://extrememaids.mediaroom.app/media-room/407818-): January busy for deep cleans after holidays (company claim).
+
+## Added 2026-12-17 (week of 28 Dec: year end, New Year)
+Search-snippet level; several are vendor surveys.
+- [Bluevine 2026 business owner survey](https://www.bluevine.com/blog/business-owner-success-survey-2026): 30% ended the year with profit above expectations (57% a year earlier).
+- [2026 Small Business Happiness Report coverage (CPA Practice Advisor)](https://www.cpapracticeadvisor.com/2026/04/28/84-of-smb-owners-are-happy-and-advancing-with-ai-resilience-and-autonomy/182363/): poor work/life balance 40%, income uncertainty 41% (attribution to this page via search summary).
+- [Simpro: estimate close rate](https://www.simprogroup.com/blog/estimate-close-rate)
+- [2026 contractor scorecard (FinMkt)](https://www.finmkt.io/blog-posts/the-2026-contractor-scorecard-12-metrics-to-track-weekly-and-benchmarks-to-aim-for): booking rate, close rate, cost per lead, missed calls.
+- [Google Business Profile help: special hours](https://support.google.com/business/answer/6303076?hl=en)
+- [Yext holiday hours survey](https://www.yext.com/blog/new-listings-findings-underscore-the-importance-of-setting-holiday-hours): 73% won't give a second chance after a closed storefront (vendor survey).

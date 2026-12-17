@@ -1,0 +1,143 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261228-06",
+ "date": "2026-12-28",
+ "slot": 6,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-26",
+ "publish_time_et": "17:00",
+ "publish_window": "afternoon",
+ "awareness_level": "unaware",
+ "segment": "auto-services",
+ "delivery_style": "direct-to-camera",
+ "delivery_notes": "Quick and practical.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of an independent auto repair shop with a small front desk.",
+ "service": "website-funnel",
+ "pain": {
+  "pain_point_id": "PP-wrong-hours-online",
+  "pain_point": "Holiday and opening hours online are wrong or missing, so customers turn up to a closed shop or assume you're shut.",
+  "root_cause": "Hours set once on Google and the website, never updated for holidays.",
+  "financial_consequence": "Customers who hit a closed door or a 'hours may differ' warning go elsewhere, often for good.",
+  "operational_consequence": "Angry calls, wasted trips, bad reviews.",
+  "personal_consequence": "Embarrassment; reviews about being 'closed when Google said open'.",
+  "seasonal_urgency": "Holiday weeks (Christmas to New Year)."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-wrong-hours-online",
+   "summary": "Google Business Profile help: set special hours for holidays, and confirm them even when they match regular hours.",
+   "level": "search_snippet",
+   "url": "https://support.google.com/business/answer/6303076?hl=en"
+  },
+  {
+   "pain_point_id": "PP-wrong-hours-online",
+   "summary": "Yext survey: 73% of consumers won't give a business a second chance after arriving at a closed storefront; 52% less confident when Google warns hours may differ (vendor survey).",
+   "level": "search_snippet",
+   "url": "https://www.yext.com/blog/new-listings-findings-underscore-the-importance-of-setting-holiday-hours"
+  }
+ ],
+ "psychological_shift": "From 'everyone knows we're closed' to 'Google tells them we're open'.",
+ "format": "talking-head",
+ "title": "Google says you're open on New Year's Day",
+ "hook": {
+  "spoken": "Google says your shop's open on New Year's Day. Is it?",
+  "on_screen_text": "Google says you're open. Are you?",
+  "visual_hook": "You hold up your phone showing a (blurred) Google profile with hours."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Google says your shop's open on New Year's Day. Is it?"
+  },
+  {
+   "section": "loss",
+   "line": "If it's wrong, someone tows their car to a locked gate, or drives over and leaves. A Yext survey found most people won't give a business a second chance after turning up somewhere closed."
+  },
+  {
+   "section": "cause",
+   "line": "Hours get set once on Google and the website, then never updated for holidays."
+  },
+  {
+   "section": "urgency",
+   "line": "New Year's Eve and New Year's Day are this week. People will check Google before they set off."
+  },
+  {
+   "section": "action",
+   "line": "So today, open your Google Business Profile, set special hours for the holidays, and check your website says the same."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Google says you're open. Are you?"
+  },
+  {
+   "section": "loss",
+   "text": "Most won't give a second chance (Yext)"
+  },
+  {
+   "section": "cause",
+   "text": "Hours set once, never updated"
+  },
+  {
+   "section": "action",
+   "text": "Set holiday hours on Google today"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone screen with missed calls (your own phone, no real names)"
+ ],
+ "recording_instructions": "Tripod at eye level, mid-shot, window light in front. Talk to one owner, not 'guys'. Natural pace.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "Wrong hours on Google turn customers into one-star reviews. Set your holiday hours today.",
+ "hashtags": [
+  "#autorepair",
+  "#autoshop",
+  "#mechanicshop",
+  "#smallbusiness"
+ ],
+ "cta": "Do it today, then visit the profile",
+ "end_card_text": "Set your holiday hours",
+ "business_outcome": "Auto shop owners fixing listings; positions website and listings work.",
+ "claims": [
+  {
+   "claim": "73% of consumers won't give a business a second chance after arriving at a closed storefront",
+   "source": "Yext holiday hours survey (vendor, search snippet); said as 'most people'"
+  },
+  {
+   "claim": "Google recommends setting special hours for holidays",
+   "source": "Google Business Profile help, special hours: https://support.google.com/business/answer/6303076?hl=en"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 20,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 15,
+   "credibility": 8,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 90,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of an independent auto repair shop with a small front desk.: the holiday and opening hours online are wrong or missing, so customers turn up to a closed shop or assume you're shut"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

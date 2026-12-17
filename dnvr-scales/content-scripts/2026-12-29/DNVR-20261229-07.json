@@ -1,0 +1,134 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261229-07",
+ "date": "2026-12-29",
+ "slot": 7,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-26",
+ "publish_time_et": "19:00",
+ "publish_window": "evening",
+ "awareness_level": "problem-aware",
+ "segment": "electrical",
+ "delivery_style": "storytelling",
+ "delivery_notes": "Tell it slowly; this is a hypothetical, not a real person.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential electrical contracting business (1-10 electricians).",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-word-of-mouth-ceiling",
+  "pain_point": "Relying on word of mouth, so growth depends on luck.",
+  "root_cause": "Referrals come from past jobs; volume can't be turned up when you need it.",
+  "financial_consequence": "Can't plan hiring, trucks or cash; slow months follow slow months.",
+  "operational_consequence": "Schedule swings between too much and too little.",
+  "personal_consequence": "Anxiety about next month.",
+  "seasonal_urgency": "Shoulder and slow seasons expose it first."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-word-of-mouth-ceiling",
+   "summary": "Secondhand summary of Jobber research: 34% of service pros cite weather/seasonality as a top growth limit, 28% rising competition, 20% margin pressure.",
+   "level": "search_snippet",
+   "url": "https://hookagency.com/blog/home-service-company-challenges-faq/"
+  },
+  {
+   "pain_point_id": "PP-word-of-mouth-ceiling",
+   "summary": "Owner reliance on referrals is widely observed in vendor content; not measured here.",
+   "level": "unverified",
+   "source": "founder reasoning, test on calls"
+  }
+ ],
+ "psychological_shift": "From 'referrals are enough' to 'referrals are a risk'.",
+ "format": "talking-head",
+ "title": "The electrician who only had referrals",
+ "hook": {
+  "spoken": "Imagine an electrician who's good, honest, and booked solid. Entirely on referrals.",
+  "on_screen_text": "Good, honest, booked. On referrals.",
+  "visual_hook": "Evening, you sitting, telling it like a story."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Imagine an electrician who's good, honest, and booked solid. Entirely on referrals."
+  },
+  {
+   "section": "loss",
+   "line": "Then two big customers move away, a builder he worked for retires, and the phone goes quiet. He's no worse at the job. He just never had a way to find new people."
+  },
+  {
+   "section": "cause",
+   "line": "Referrals feel like marketing, but you can't control them. They come when they come."
+  },
+  {
+   "section": "urgency",
+   "line": "January is when quiet weeks show you how much you depend on them."
+  },
+  {
+   "section": "action",
+   "line": "So tonight, write down where your last ten jobs came from. If nearly all of them were referrals, start one other channel this month, before you need it."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Good, honest, booked. On referrals."
+  },
+  {
+   "section": "loss",
+   "text": "Two customers move. Phone goes quiet."
+  },
+  {
+   "section": "cause",
+   "text": "You can't turn referrals up"
+  },
+  {
+   "section": "action",
+   "text": "Where did your last 10 jobs come from?"
+  }
+ ],
+ "broll": [
+  "Stock: dark house at night, thermostat close-up"
+ ],
+ "recording_instructions": "Sit down, closer framing, lower energy. Tell it like you're telling a mate. Pause before the turn in the story.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 38,
+ "caption": "Referrals are a gift, not a plan. Check where your last ten jobs came from tonight.",
+ "hashtags": [
+  "#electrician",
+  "#electricalcontractor",
+  "#electrical",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and check tonight",
+ "end_card_text": "One more channel",
+ "business_outcome": "Electricians starting a second lead channel; positions lead generation.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 12,
+   "credibility": 6,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 85,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential electrical contracting business: the relying on word of mouth, so growth depends on luck"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

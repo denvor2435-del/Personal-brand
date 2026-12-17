@@ -1,0 +1,140 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20270101-03",
+ "date": "2027-01-01",
+ "slot": 3,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-27",
+ "publish_time_et": "11:00",
+ "publish_window": "mid-morning",
+ "awareness_level": "unaware",
+ "segment": "cleaning",
+ "delivery_style": "pov-scenario",
+ "delivery_notes": "Play the customer as relaxed but decisive.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential cleaning company (2-15 cleaners) with recurring clients.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-slow-callback",
+  "pain_point": "Calling back at the end of the day, after the customer has booked someone else.",
+  "root_cause": "Callbacks wait until the job is done; there's no instant response.",
+  "financial_consequence": "Lost jobs despite 'calling everyone back'.",
+  "operational_consequence": "Wasted calls to people who already hired someone.",
+  "personal_consequence": "Frustration: 'I did call them back'.",
+  "seasonal_urgency": "Constant."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-slow-callback",
+   "summary": "CallTrackingMetrics/Dynata consumer survey: a speedy response was the #1 deciding factor for 60% of customers hiring a home services company (vendor-commissioned).",
+   "level": "search_snippet",
+   "url": "https://my.calltrackingmetrics.com/hubfs/CTM%20for%20Home%20Services%20%5BDynata%20Data%5D.pdf"
+  },
+  {
+   "pain_point_id": "PP-slow-callback",
+   "summary": "Search summary: ServiceTitan's 2026 residential survey found only about half of contractors respond to new leads within the first hour (exact page not confirmed).",
+   "level": "search_snippet",
+   "url": "https://www.servicetitan.com/blog/speed-to-lead-ai-virtual-agent"
+  }
+ ],
+ "psychological_shift": "From 'I reply the same day' to 'same day is too late'.",
+ "format": "talking-head",
+ "title": "New Year's Day, booking a cleaner",
+ "hook": {
+  "spoken": "New Year's Day evening. This is the year I get a cleaner.",
+  "on_screen_text": "New Year's Day: 'this is the year'",
+  "visual_hook": "POV: on a sofa, scrolling cleaning companies on a phone."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "New Year's Day evening. This is the year I get a cleaner."
+  },
+  {
+   "section": "loss",
+   "line": "I message three companies. One replies in ten minutes with a price range and two slots. The others reply the next afternoon. By then, I've booked."
+  },
+  {
+   "section": "cause",
+   "line": "The first reply sets the bar. Most cleaning owners reply when they finish work, which feels fast to them and slow to me."
+  },
+  {
+   "section": "urgency",
+   "line": "The first week of January is when people commit to a regular cleaner."
+  },
+  {
+   "section": "action",
+   "line": "So this week, set up an instant reply for new enquiries: a price range and a link to pick a slot. Reply properly later."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "New Year's Day: 'this is the year'"
+  },
+  {
+   "section": "loss",
+   "text": "First reply in 10 minutes wins"
+  },
+  {
+   "section": "cause",
+   "text": "Fast for you, slow for them"
+  },
+  {
+   "section": "action",
+   "text": "Instant reply: range + booking link"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone ringing then going to voicemail",
+  "Stock: water dripping from a ceiling"
+ ],
+ "recording_instructions": "Film it as a POV: hand-held phone, you playing the caller. Then switch to tripod face-cam for the cause and action lines.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 38,
+ "caption": "The first reply usually wins. Set up an instant reply with a price range and a booking link this week.",
+ "hashtags": [
+  "#cleaningbusiness",
+  "#housecleaning",
+  "#cleaningcompany",
+  "#smallbusiness"
+ ],
+ "cta": "Share with a cleaning owner",
+ "end_card_text": "Reply first",
+ "business_outcome": "Cleaning owners setting instant replies; primes AI receptionist.",
+ "claims": [
+  {
+   "claim": "A speedy response was the #1 deciding factor for 60% hiring a home services company",
+   "source": "CallTrackingMetrics/Dynata (vendor-commissioned); background, not spoken"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 14,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential cleaning company: the calling back at the end of the day, after the customer has booked someone else"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

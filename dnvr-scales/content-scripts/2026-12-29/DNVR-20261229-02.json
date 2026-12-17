@@ -1,0 +1,128 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261229-02",
+ "date": "2026-12-29",
+ "slot": 2,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-26",
+ "publish_time_et": "09:00",
+ "publish_window": "morning",
+ "awareness_level": "problem-aware",
+ "segment": "hvac",
+ "delivery_style": "myth-vs-reality",
+ "delivery_notes": "Flip the card on 'reality'.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a residential HVAC company (2-15 techs) in a cold-winter market.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-cant-justify-receptionist",
+  "pain_point": "Can't justify a full-time receptionist, but can't answer the phone either.",
+  "root_cause": "Call volume is spiky and seasonal; a salary is fixed.",
+  "financial_consequence": "Either pay a salary for quiet weeks or lose calls in busy ones.",
+  "operational_consequence": "Owner keeps doing admin at night.",
+  "personal_consequence": "Stuck between two bad options.",
+  "seasonal_urgency": "Busiest seasons expose it."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-cant-justify-receptionist",
+   "summary": "Lawn owners on taking calls mid-job; one said hiring an office manager 'instantly removed 50% of my stress'. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.lawnsite.com/threads/phone-calls-while-working.367954/"
+  }
+ ],
+ "psychological_shift": "From 'that's for bigger companies' to 'that's for companies like mine'.",
+ "format": "talking-head",
+ "title": "Too small to need call answering?",
+ "hook": {
+  "spoken": "Myth: you're too small to need anything answering your calls.",
+  "on_screen_text": "Myth: too small to need it",
+  "visual_hook": "You hold up a card 'TOO SMALL', then turn it over: 'TOO BUSY'."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Myth: you're too small to need anything answering your calls."
+  },
+  {
+   "section": "loss",
+   "line": "Reality: the smaller you are, the more calls you miss, because the person who answers is the person on the job. One missed install call can cost more than a year of answering."
+  },
+  {
+   "section": "cause",
+   "line": "Small companies think call answering means hiring someone. So they do it themselves, between jobs and at night."
+  },
+  {
+   "section": "urgency",
+   "line": "Winter is your busiest call season. That's when being small hurts most."
+  },
+  {
+   "section": "action",
+   "line": "So this week, count how many calls you missed while working. If even one was a replacement, the maths is already done."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Myth: too small to need it"
+  },
+  {
+   "section": "loss",
+   "text": "Smaller = more missed calls"
+  },
+  {
+   "section": "cause",
+   "text": "Answering ≠ hiring someone"
+  },
+  {
+   "section": "action",
+   "text": "Count the calls you missed on jobs"
+  }
+ ],
+ "broll": [
+  "Text card 'MYTH' / 'REALITY'"
+ ],
+ "recording_instructions": "Tripod, mid-shot. Step to your left for 'myth', to your right for 'reality' (or hold up two cards). Keep it punchy.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "Small companies miss more calls, not fewer. Count the calls you missed on jobs this week.",
+ "hashtags": [
+  "#hvac",
+  "#hvaclife",
+  "#hvacbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Share with a small HVAC owner",
+ "end_card_text": "Too busy, not too small",
+ "business_outcome": "Small HVAC owners reconsidering call answering; primes AI receptionist.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 6,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a residential hvac company: the can't justify a full-time receptionist, but can't answer the phone either"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

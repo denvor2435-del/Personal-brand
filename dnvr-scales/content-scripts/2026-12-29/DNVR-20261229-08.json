@@ -1,0 +1,136 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261229-08",
+ "date": "2026-12-29",
+ "slot": 8,
+ "funnel_stage": "BOFU",
+ "recording_date": "2026-12-27",
+ "publish_time_et": "21:00",
+ "publish_window": "before-bed",
+ "awareness_level": "solution-aware",
+ "segment": "home-services",
+ "delivery_style": "system-demonstration",
+ "delivery_notes": "Real time, no speeding up. Say 'demo' clearly.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a US home service business (2-15 staff) who still answers the phone and does the estimates.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-missed-calls-on-the-job",
+  "pain_point": "Missing calls while on a job.",
+  "root_cause": "The owner is the technician, the salesperson and the receptionist; you can't answer from under a sink or on a roof.",
+  "financial_consequence": "Each missed call can be a whole job, plus every repeat job that customer would have given you.",
+  "operational_consequence": "Evenings spent returning voicemails to people who already hired someone.",
+  "personal_consequence": "Constant guilt and phone anxiety; never fully present on the job or at home.",
+  "seasonal_urgency": "Calls cluster in the hours you're busiest; the next busy day is never far away."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-missed-calls-on-the-job",
+   "summary": "Plumbing & Mechanical (citing Invoca): 27% of calls to home service businesses go unanswered; most of those callers then call the next contractor.",
+   "level": "search_snippet",
+   "url": "https://www.pmmag.com/articles/107694-the-hidden-cost-of-missed-calls-for-plumbers"
+  },
+  {
+   "pain_point_id": "PP-missed-calls-on-the-job",
+   "summary": "Search summary: CallRail's Jan 2025 small-business benchmark put home-services missed calls at 14%; definitions differ from Invoca's 27%.",
+   "level": "search_snippet",
+   "url": "https://www.signpost.com/blog/how-much-revenue-do-home-services-businesses-lose-from-missed-calls"
+  }
+ ],
+ "psychological_shift": "From 'I'll call them back' to 'they've already sent me the job'.",
+ "format": "screen-tutorial",
+ "title": "Demo: a missed call becomes a booked job",
+ "hook": {
+  "spoken": "Watch a missed call turn into a job request in under a minute.",
+  "on_screen_text": "DEMO: missed call → job request",
+  "visual_hook": "Two phones on the table: one rings out, the other lights up with a text."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Watch a missed call turn into a job request in under a minute."
+  },
+  {
+   "section": "loss",
+   "line": "This is a demo on my own number. I let it ring out. Within seconds, the caller gets a text asking what they need. They reply with the job and their address, and it lands with you while you're still on the tools."
+  },
+  {
+   "section": "cause",
+   "line": "Without it, a missed call is just a missed call. Most people won't leave a message."
+  },
+  {
+   "section": "urgency",
+   "line": "Start the new year with every call caught, before January's cold snaps."
+  },
+  {
+   "section": "action",
+   "line": "If you want to see it working for your business, DM me 'DEMO'."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "DEMO: missed call → job request"
+  },
+  {
+   "section": "loss",
+   "text": "Text in seconds, details in a minute"
+  },
+  {
+   "section": "cause",
+   "text": "No message = no job"
+  },
+  {
+   "section": "action",
+   "text": "DM 'DEMO'"
+  }
+ ],
+ "broll": [
+  "Second phone filming the text arriving",
+  "Zoom on the auto-text on screen"
+ ],
+ "recording_instructions": "Screen-record the demo on your own number and your own phone only. Say 'this is a demo on my own number' on camera. Face-cam for the hook and action.",
+ "editing_instructions": "screen-tutorial template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "This is a demo on my own number: a missed call becomes a job request in under a minute. DM 'DEMO' to see it for your business.",
+ "hashtags": [
+  "#homeservices",
+  "#smallbusinessowner",
+  "#contractor",
+  "#smallbusiness"
+ ],
+ "cta": "DM 'DEMO'",
+ "end_card_text": "DM 'DEMO'",
+ "business_outcome": "DEMO DMs; books AI receptionist / missed-call recovery calls.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 18,
+   "hook": 13,
+   "seasonal_urgency": 13,
+   "credibility": 8,
+   "commercial_purpose": 10,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a us home service business: the missing calls while on a job"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Missed-call text-back working on your own number (resources/demo-requirements.md)."
+}

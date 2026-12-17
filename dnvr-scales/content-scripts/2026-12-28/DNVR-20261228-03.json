@@ -1,0 +1,135 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261228-03",
+ "date": "2026-12-28",
+ "slot": 3,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-26",
+ "publish_time_et": "11:00",
+ "publish_window": "mid-morning",
+ "awareness_level": "problem-aware",
+ "segment": "auto-services",
+ "delivery_style": "humorous-skit",
+ "delivery_notes": "Make the reach genuinely clumsy. Drop the joke for the last line.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of an independent auto repair shop with a small front desk.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-missed-calls-on-the-job",
+  "pain_point": "Missing calls while on a job.",
+  "root_cause": "The owner is the technician, the salesperson and the receptionist; you can't answer from under a sink or on a roof.",
+  "financial_consequence": "Each missed call can be a whole job, plus every repeat job that customer would have given you.",
+  "operational_consequence": "Evenings spent returning voicemails to people who already hired someone.",
+  "personal_consequence": "Constant guilt and phone anxiety; never fully present on the job or at home.",
+  "seasonal_urgency": "Calls cluster in the hours you're busiest; the next busy day is never far away."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-missed-calls-on-the-job",
+   "summary": "Plumbing & Mechanical (citing Invoca): 27% of calls to home service businesses go unanswered; most of those callers then call the next contractor.",
+   "level": "search_snippet",
+   "url": "https://www.pmmag.com/articles/107694-the-hidden-cost-of-missed-calls-for-plumbers"
+  },
+  {
+   "pain_point_id": "PP-missed-calls-on-the-job",
+   "summary": "Search summary: CallRail's Jan 2025 small-business benchmark put home-services missed calls at 14%; definitions differ from Invoca's 27%.",
+   "level": "search_snippet",
+   "url": "https://www.signpost.com/blog/how-much-revenue-do-home-services-businesses-lose-from-missed-calls"
+  }
+ ],
+ "psychological_shift": "From 'it's funny' to 'that was a job'.",
+ "format": "talking-head",
+ "title": "Answering the shop phone under a car",
+ "hook": {
+  "spoken": "Ever tried answering the shop phone from underneath a car?",
+  "on_screen_text": "Answering from under a car",
+  "visual_hook": "You on a creeper (or the floor), arm stretching for a phone that's just out of reach."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Ever tried answering the shop phone from underneath a car?"
+  },
+  {
+   "section": "loss",
+   "line": "Greasy hands, phone on the bench, it rings out. That was someone wanting a battery today, and they've just called the shop down the road."
+  },
+  {
+   "section": "cause",
+   "line": "In a small shop, the person who answers is also the person fixing cars. The car wins."
+  },
+  {
+   "section": "urgency",
+   "line": "Cold mornings mean dead batteries and no-starts. The phone rings most when your hands are fullest."
+  },
+  {
+   "section": "action",
+   "line": "So keep a tally this week of every call you miss while you're working on a car. If it's more than a couple a day, you need something answering for you."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Answering from under a car"
+  },
+  {
+   "section": "loss",
+   "text": "Rings out. Next shop."
+  },
+  {
+   "section": "cause",
+   "text": "The mechanic is the receptionist"
+  },
+  {
+   "section": "action",
+   "text": "Tally the calls you miss this week"
+  }
+ ],
+ "broll": [
+  "Phone ringing on a workbench",
+  "Greasy hands close-up (washable paint)"
+ ],
+ "recording_instructions": "Play both roles; change one prop per character. Film each character's lines as separate clips, then face-cam for the lesson and action.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 38,
+ "caption": "In a small shop, the car always wins over the phone. Tally the calls you miss this week.",
+ "hashtags": [
+  "#autorepair",
+  "#autoshop",
+  "#mechanicshop",
+  "#smallbusiness"
+ ],
+ "cta": "Tag a mechanic who's done this",
+ "end_card_text": "Tally the missed calls",
+ "business_outcome": "Auto shop owners noticing missed calls; primes AI receptionist.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 15,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 88,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of an independent auto repair shop with a small front desk.: the missing calls while on a job"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

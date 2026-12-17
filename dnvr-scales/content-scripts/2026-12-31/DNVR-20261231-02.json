@@ -1,0 +1,135 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261231-02",
+ "date": "2026-12-31",
+ "slot": 2,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-27",
+ "publish_time_et": "09:00",
+ "publish_window": "morning",
+ "awareness_level": "unaware",
+ "segment": "auto-services",
+ "delivery_style": "pov-scenario",
+ "delivery_notes": "Play the driver as frustrated but polite.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of an independent auto repair shop with a small front desk.",
+ "service": "ai-receptionist",
+ "pain": {
+  "pain_point_id": "PP-holiday-closure-calls",
+  "pain_point": "Calls during holiday closures go to voicemail while emergencies happen.",
+  "root_cause": "The business closes but pipes and furnaces don't; no after-hours answering.",
+  "financial_consequence": "Emergency jobs, often the highest-ticket calls, go to whoever answers.",
+  "operational_consequence": "Backlog of voicemails after the break; many callers already hired someone.",
+  "personal_consequence": "Can't enjoy the break without checking the phone.",
+  "seasonal_urgency": "Christmas and New Year closures; frozen pipes and heating failures."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-holiday-closure-calls",
+   "summary": "ServiceTitan call-trends guide: roughly 10.7-12.1% of inbound calls arrive after hours.",
+   "level": "search_snippet",
+   "url": "https://www.servicetitan.com/guides/call-trends-in-the-trades"
+  },
+  {
+   "pain_point_id": "PP-holiday-closure-calls",
+   "summary": "Stacker: furnace repair searches rise sharply in January (reported +137%); roof leak searches cluster Nov-Jan.",
+   "level": "search_snippet",
+   "url": "https://stacker.com/stories/small-business/seasonal-search-shifts-home-services-demand-what-spikes-when-and-how-stay"
+  }
+ ],
+ "psychological_shift": "From 'we're closed, they'll understand' to 'the other shop booked them'.",
+ "format": "talking-head",
+ "title": "Car won't start on New Year's Eve",
+ "hook": {
+  "spoken": "It's New Year's Eve, my car won't start, and I'm calling your shop.",
+  "on_screen_text": "New Year's Eve. Car won't start.",
+  "visual_hook": "POV: hand turning a key, dashboard lights flicker (stock)."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "It's New Year's Eve, my car won't start, and I'm calling your shop."
+  },
+  {
+   "section": "loss",
+   "line": "It rings out. No message, no text. I call the next shop. They're shut too, but they text back: 'Closed till the 2nd. Reply and we'll book you the first slot.' I reply. They've got me."
+  },
+  {
+   "section": "cause",
+   "line": "Both shops were closed. Only one of them caught the call."
+  },
+  {
+   "section": "urgency",
+   "line": "Tonight and tomorrow, lots of people are dealing with dead batteries and cars that won't start."
+  },
+  {
+   "section": "action",
+   "line": "So before you close tonight, switch on a missed-call text with when you're back and how to grab the first slot."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "New Year's Eve. Car won't start."
+  },
+  {
+   "section": "loss",
+   "text": "Both shops closed. One texted back."
+  },
+  {
+   "section": "cause",
+   "text": "Closed isn't the problem. Silence is."
+  },
+  {
+   "section": "action",
+   "text": "Switch on a missed-call text tonight"
+  }
+ ],
+ "broll": [
+  "Stock: dashboard warning lights",
+  "Your own phone receiving a text"
+ ],
+ "recording_instructions": "Film it as a POV: hand-held phone, you playing the caller. Then switch to tripod face-cam for the cause and action lines.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 37,
+ "caption": "Being closed isn't the problem. Being silent is. Switch on a missed-call text before you close tonight.",
+ "hashtags": [
+  "#autorepair",
+  "#autoshop",
+  "#mechanicshop",
+  "#smallbusiness"
+ ],
+ "cta": "Share with a shop owner closing tonight",
+ "end_card_text": "Closed, not silent",
+ "business_outcome": "Auto shop owners adding text-back; primes AI receptionist.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 15,
+   "credibility": 6,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of an independent auto repair shop with a small front desk.: the calls during holiday closures go to voicemail while emergencies happen"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

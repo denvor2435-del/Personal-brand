@@ -1,0 +1,142 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261230-04",
+ "date": "2026-12-30",
+ "slot": 4,
+ "funnel_stage": "MOFU",
+ "recording_date": "2026-12-26",
+ "publish_time_et": "12:30",
+ "publish_window": "lunch",
+ "awareness_level": "problem-aware",
+ "segment": "garage-floor-coating",
+ "delivery_style": "financial-calculation",
+ "delivery_notes": "Write the sums slowly.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a garage floor coating / epoxy company doing in-home estimates.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-idle-capacity-fixed-costs",
+  "pain_point": "Truck, plow, insurance and loan payments continue whether or not the route is full.",
+  "root_cause": "Fixed costs are monthly; revenue only comes when trucks are working routes that are full.",
+  "financial_consequence": "Every snow event with spare capacity is revenue that can't be recovered.",
+  "operational_consequence": "Trucks and crew under-used; pressure to take bad-fit jobs.",
+  "personal_consequence": "Cash-flow stress; owner covers gaps personally.",
+  "seasonal_urgency": "Each storm passes once; unfilled capacity on that storm is gone."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-idle-capacity-fixed-costs",
+   "summary": "SIMA (search result summary): a snow business can look profitable on paper and still run out of cash. Page itself blocked from this environment.",
+   "level": "search_snippet",
+   "url": "https://resources.sima.org/snow-and-ice-resource-center/5-tips-for-managing-winter-cash-flow"
+  },
+  {
+   "pain_point_id": "PP-idle-capacity-fixed-costs",
+   "summary": "Local news (2023): Metro Detroit snow plow companies struggled in a mild winter.",
+   "level": "search_snippet",
+   "url": "https://www.clickondetroit.com/news/local/2023/01/19/snow-plow-companies-struggle-amid-mild-winter-in-metro-detroit"
+  }
+ ],
+ "psychological_shift": "From 'cutting ads saves money' to 'idle weeks cost more'.",
+ "format": "whiteboard",
+ "title": "Two empty weeks in January",
+ "hook": {
+  "spoken": "Two empty January weeks can cost an epoxy crew more than ads.",
+  "on_screen_text": "2 empty weeks vs a month of ads",
+  "visual_hook": "You write '2 weeks × crew cost' on the board."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Two empty January weeks can cost an epoxy crew more than ads."
+  },
+  {
+   "section": "loss",
+   "line": "Say your crew and fixed costs run four thousand a week. Two empty weeks is eight thousand gone. Say a month of ads costs two thousand and books three jobs. The ads were the cheap option."
+  },
+  {
+   "section": "cause",
+   "line": "Owners cut ads in winter to save money, then pay for idle weeks instead."
+  },
+  {
+   "section": "urgency",
+   "line": "January installs get booked in December and early January. That's now."
+  },
+  {
+   "section": "action",
+   "line": "So work out your real weekly running cost tonight. Compare it with what it costs to book one job. Then decide whether to keep the ads on."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "2 empty weeks vs a month of ads"
+  },
+  {
+   "section": "loss",
+   "text": "Example: $8,000 idle vs $2,000 ads"
+  },
+  {
+   "section": "cause",
+   "text": "Cut ads, pay for idle weeks"
+  },
+  {
+   "section": "action",
+   "text": "Weekly cost vs cost to book a job"
+  }
+ ],
+ "broll": [
+  "Close-up of the numbers being written",
+  "Calculator app on your iPad"
+ ],
+ "recording_instructions": "Write the numbers on A3 paper or a whiteboard as you say them (film over your shoulder). Face-cam for the problem and action lines.",
+ "editing_instructions": "whiteboard template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 38,
+ "caption": "Idle weeks cost more than ads. Compare your weekly running cost with your cost to book a job before you cut marketing.",
+ "hashtags": [
+  "#epoxyfloors",
+  "#garagefloor",
+  "#epoxybusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Do the maths, then visit the profile",
+ "end_card_text": "Idle weeks cost more",
+ "business_outcome": "Epoxy owners keeping winter marketing; positions lead generation.",
+ "claims": [
+  {
+   "claim": "$4,000 a week running cost; $2,000 a month of ads booking three jobs",
+   "source": "Hypothetical example, said with 'say'; 'Example' on screen",
+   "hypothetical": true
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 89,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a garage floor coating / epoxy company doing in-home estimates.: the truck, plow, insurance and loan payments continue whether or not the route is full"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Whiteboard or A3 paper and marker."
+}

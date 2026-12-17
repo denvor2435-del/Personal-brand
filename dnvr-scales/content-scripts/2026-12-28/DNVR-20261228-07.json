@@ -1,0 +1,134 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261228-07",
+ "date": "2026-12-28",
+ "slot": 7,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-26",
+ "publish_time_et": "19:00",
+ "publish_window": "evening",
+ "awareness_level": "unaware",
+ "segment": "home-services",
+ "delivery_style": "myth-vs-reality",
+ "delivery_notes": "Flip the card on 'reality'. Evening, reflective.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a US home service business (2-15 staff) who still answers the phone and does the estimates.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-idle-capacity-fixed-costs",
+  "pain_point": "Truck, plow, insurance and loan payments continue whether or not the route is full.",
+  "root_cause": "Fixed costs are monthly; revenue only comes when trucks are working routes that are full.",
+  "financial_consequence": "Every snow event with spare capacity is revenue that can't be recovered.",
+  "operational_consequence": "Trucks and crew under-used; pressure to take bad-fit jobs.",
+  "personal_consequence": "Cash-flow stress; owner covers gaps personally.",
+  "seasonal_urgency": "Each storm passes once; unfilled capacity on that storm is gone."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-idle-capacity-fixed-costs",
+   "summary": "SIMA (search result summary): a snow business can look profitable on paper and still run out of cash. Page itself blocked from this environment.",
+   "level": "search_snippet",
+   "url": "https://resources.sima.org/snow-and-ice-resource-center/5-tips-for-managing-winter-cash-flow"
+  },
+  {
+   "pain_point_id": "PP-idle-capacity-fixed-costs",
+   "summary": "Local news (2023): Metro Detroit snow plow companies struggled in a mild winter.",
+   "level": "search_snippet",
+   "url": "https://www.clickondetroit.com/news/local/2023/01/19/snow-plow-companies-struggle-amid-mild-winter-in-metro-detroit"
+  }
+ ],
+ "psychological_shift": "From 'quiet weeks are normal' to 'quiet weeks have a price'.",
+ "format": "talking-head",
+ "title": "The quiet week isn't free",
+ "hook": {
+  "spoken": "Myth: the quiet week between Christmas and New Year doesn't cost you anything.",
+  "on_screen_text": "Myth: a quiet week is free",
+  "visual_hook": "You hold up a card 'QUIET WEEK = FREE WEEK'."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "Myth: the quiet week between Christmas and New Year doesn't cost you anything."
+  },
+  {
+   "section": "loss",
+   "line": "Reality: the van payments, insurance, software and rent don't take the week off. A quiet week is a week of costs with nothing coming in."
+  },
+  {
+   "section": "cause",
+   "line": "Most owners accept it because 'it's always quiet'. But it's quiet because nothing was planned for it."
+  },
+  {
+   "section": "urgency",
+   "line": "January can be the same, unless something is in place before it starts."
+  },
+  {
+   "section": "action",
+   "line": "So tonight, add up what one quiet week actually costs you. Then decide what you'll do so January doesn't have three more of them."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Myth: a quiet week is free"
+  },
+  {
+   "section": "loss",
+   "text": "Costs don't take the week off"
+  },
+  {
+   "section": "cause",
+   "text": "Quiet because nothing was planned"
+  },
+  {
+   "section": "action",
+   "text": "What does one quiet week cost you?"
+  }
+ ],
+ "broll": [
+  "Text card 'MYTH' / 'REALITY'"
+ ],
+ "recording_instructions": "Tripod, mid-shot. Step to your left for 'myth', to your right for 'reality' (or hold up two cards). Keep it punchy.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 35,
+ "caption": "A quiet week is a week of costs with nothing coming in. Add up what one costs you tonight.",
+ "hashtags": [
+  "#homeservices",
+  "#smallbusinessowner",
+  "#contractor",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and do the sum tonight",
+ "end_card_text": "Price your quiet week",
+ "business_outcome": "Owners costing their quiet weeks; positions steady lead generation.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 22,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 7,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a us home service business: the truck, plow, insurance and loan payments continue whether or not the route is full"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20261231-01",
+ "date": "2026-12-31",
+ "slot": 1,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-27",
+ "publish_time_et": "07:00",
+ "publish_window": "morning",
+ "awareness_level": "problem-aware",
+ "segment": "snow-removal",
+ "delivery_style": "direct-to-camera",
+ "delivery_notes": "Practical, morning tone.",
+ "niche": "us-home-services",
+ "target_audience": "Owner-operator of a snow removal company with residential and commercial routes.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-scattered-routes",
+  "pain_point": "Customers spread across the whole area: drive time eats the route.",
+  "root_cause": "Customers come from referrals and random enquiries, not targeted to dense areas.",
+  "financial_consequence": "Unpaid drive time, fuel and wear between stops; fewer jobs per storm.",
+  "operational_consequence": "Longer routes; later service; complaints.",
+  "personal_consequence": "Longer nights in the truck.",
+  "seasonal_urgency": "Drive time during a storm is the most expensive time of the year."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-scattered-routes",
+   "summary": "No source found today; logic-based and labelled hypothetical in scripts. Validate on calls.",
+   "level": "unverified",
+   "source": "hypothesis"
+  }
+ ],
+ "psychological_shift": "From 'any customer is good' to 'customers near my route are better'.",
+ "format": "talking-head",
+ "title": "Customers scattered all over town",
+ "hook": {
+  "spoken": "If your snow customers are scattered all over town, your marketing is costing you fuel.",
+  "on_screen_text": "Scattered customers = fuel and time",
+  "visual_hook": "You hold up a map on your iPad with pins everywhere."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "If your snow customers are scattered all over town, your marketing is costing you fuel."
+  },
+  {
+   "section": "loss",
+   "line": "Every driveway across town means more drive time between pushes, slower routes, and angry calls from the customers at the end of the list."
+  },
+  {
+   "section": "cause",
+   "line": "Most marketing goes wide: anyone, anywhere. So customers sign up wherever they happen to be."
+  },
+  {
+   "section": "urgency",
+   "line": "Mid-winter is when you feel route density most, every single storm."
+  },
+  {
+   "section": "action",
+   "line": "So this morning, look at your route map. Pick the two streets or estates where you're strongest, and aim your next ads and flyers there."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "Scattered customers = fuel and time"
+  },
+  {
+   "section": "loss",
+   "text": "Slower routes, angry end-of-list calls"
+  },
+  {
+   "section": "cause",
+   "text": "Marketing to anyone, anywhere"
+  },
+  {
+   "section": "action",
+   "text": "Market around your strongest streets"
+  }
+ ],
+ "broll": [
+  "Close-up of a phone screen with missed calls (your own phone, no real names)"
+ ],
+ "recording_instructions": "Tripod at eye level, mid-shot, window light in front. Talk to one owner, not 'guys'. Natural pace.",
+ "editing_instructions": "talking-head template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 35,
+ "caption": "Dense routes beat scattered ones. Aim your next marketing at the streets where you're already strongest.",
+ "hashtags": [
+  "#snowremoval",
+  "#snowplowing",
+  "#snowbusiness",
+  "#smallbusiness"
+ ],
+ "cta": "Save this and look at your map",
+ "end_card_text": "Build dense routes",
+ "business_outcome": "Snow operators targeting marketing; positions local lead generation.",
+ "claims": [],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 19,
+   "hook": 14,
+   "seasonal_urgency": 13,
+   "credibility": 6,
+   "commercial_purpose": 8,
+   "natural_delivery": 5
+  },
+  "total": 86,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner-operator of a snow removal company with residential and commercial routes.: the customers spread across the whole area: drive time eats the route"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ }
+}

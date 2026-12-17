@@ -1,0 +1,141 @@
+{
+ "schema": 3,
+ "video_id": "DNVR-20270101-07",
+ "date": "2027-01-01",
+ "slot": 7,
+ "funnel_stage": "TOFU",
+ "recording_date": "2026-12-27",
+ "publish_time_et": "19:00",
+ "publish_window": "evening",
+ "awareness_level": "problem-aware",
+ "segment": "home-services",
+ "delivery_style": "build-in-public",
+ "delivery_notes": "Plain and honest. Only promise what you'll actually do.",
+ "niche": "us-home-services",
+ "target_audience": "Owner of a US home service business (2-15 staff) who still answers the phone and does the estimates.",
+ "service": "lead-generation",
+ "pain": {
+  "pain_point_id": "PP-distrust-of-marketing",
+  "pain_point": "Burned by agencies and lead companies, so won't trust anyone selling marketing.",
+  "root_cause": "Past contracts, shared leads, vanity reports.",
+  "financial_consequence": "Under-investing in what would work; doing nothing.",
+  "operational_consequence": "Stays dependent on referrals.",
+  "personal_consequence": "Scepticism, defensiveness.",
+  "seasonal_urgency": "Not seasonal."
+ },
+ "supporting_research": [
+  {
+   "pain_point_id": "PP-distrust-of-marketing",
+   "summary": "ContractorTalk thread 'tired of lead and seo fees': paid several lead/SEO companies a few hundred a month, got promises but no results. Search summary only.",
+   "level": "search_snippet",
+   "url": "https://www.contractortalk.com/threads/tired-of-lead-and-seo-fees.248529/"
+  },
+  {
+   "pain_point_id": "PP-distrust-of-marketing",
+   "summary": "Trustpilot reviews of the same agency: slow offboarding, little ad-spend transparency, 'they keep you in contract, they take your money', left with no website after contract.",
+   "level": "search_snippet",
+   "url": "https://ca.trustpilot.com/review/scorpion.co"
+  }
+ ],
+ "psychological_shift": "From 'another marketing guy' to 'someone showing their work'.",
+ "format": "founder-documentary",
+ "title": "My plan for this year, in public",
+ "hook": {
+  "spoken": "New Year's Day. Here's what I'm building this year. Hold me to it.",
+  "on_screen_text": "New Year's Day: my plan, in public",
+  "visual_hook": "You at your desk, call list face-down, plain background."
+ },
+ "script": [
+  {
+   "section": "problem",
+   "line": "New Year's Day. Here's what I'm building this year. Hold me to it."
+  },
+  {
+   "section": "loss",
+   "line": "Most owners have been burned by marketing companies that promised the world and vanished. I'd rather show you what I do than tell you."
+  },
+  {
+   "section": "cause",
+   "line": "So every week I'll post how owners lose jobs, to missed calls, slow quotes and websites that don't convert, and how to fix it yourself, free."
+  },
+  {
+   "section": "urgency",
+   "line": "This year, the businesses that fix those leaks first will take the work from the ones that don't."
+  },
+  {
+   "section": "action",
+   "line": "Follow along. Try the fixes. And if you'd rather someone set them up for you, that's what DNVR Leads is for."
+  }
+ ],
+ "on_screen_text": [
+  {
+   "section": "problem",
+   "text": "New Year's Day: my plan, in public"
+  },
+  {
+   "section": "loss",
+   "text": "Burned by promises before?"
+  },
+  {
+   "section": "cause",
+   "text": "Every week: the leaks and the fixes"
+  },
+  {
+   "section": "action",
+   "text": "Follow along. Try the fixes."
+  }
+ ],
+ "broll": [
+  "Your own desk / laptop / call list (no prospect names visible)",
+  "Close-up of you writing notes"
+ ],
+ "recording_instructions": "Tripod, mid-shot, at your own desk or wherever you make calls. Honest and plain: this is you, not a performance.",
+ "editing_instructions": "founder-documentary template. Burn in the on-screen text at the start of each section; subtitles throughout (UK spelling, US terms as spoken). Hook text in the first second.",
+ "estimated_duration_s": 39,
+ "caption": "I'm building DNVR Leads in public. Every week: how service businesses lose jobs and how to fix it yourself. Follow along.",
+ "hashtags": [
+  "#homeservices",
+  "#smallbusinessowner",
+  "#contractor",
+  "#smallbusiness"
+ ],
+ "cta": "Follow along and try this week's fixes",
+ "end_card_text": "Build in public",
+ "business_outcome": "Follows and trust from owners; positions DNVR Leads.",
+ "claims": [
+  {
+   "claim": "Owners report being burned by marketing companies",
+   "source": "ContractorTalk and PlumbingZone threads; Trustpilot/BBB complaints (search snippets)"
+  }
+ ],
+ "qc": {
+  "rubric": "v2",
+  "scores": {
+   "pain_depth": 21,
+   "audience_relevance": 18,
+   "hook": 14,
+   "seasonal_urgency": 12,
+   "credibility": 8,
+   "commercial_purpose": 9,
+   "natural_delivery": 5
+  },
+  "total": 87,
+  "auto_reject": {
+   "generic_motivational": false,
+   "targets_agency_owners": false,
+   "fabricated_results": false,
+   "unsupported_statistics": false,
+   "repetitive_hook": false,
+   "artificial_urgency": false,
+   "no_specific_purpose": false,
+   "unsolvable_problem": false,
+   "views_over_owners": false
+  },
+  "niche_specific_reason": "Written for owner of a us home service business: the burned by agencies and lead companies, so won't trust anyone selling marketing"
+ },
+ "inspiration": {
+  "type": "original",
+  "note": "Original script from the pain point database; no creator's script copied."
+ },
+ "requires": "Only post if you're committing to weekly content this year (it's a public promise)."
+}
